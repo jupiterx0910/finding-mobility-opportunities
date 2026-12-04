@@ -1,52 +1,52 @@
 {
   "schema_version": "1.0",
-  "started_at": "2026-12-03T00:22:53+00:00",
-  "finished_at": "2026-12-03T00:22:56+00:00",
+  "started_at": "2026-12-04T03:06:37+00:00",
+  "finished_at": "2026-12-04T03:06:41+00:00",
   "sources_configured": 5,
   "sources_succeeded": 5,
   "sources_failed": 0,
-  "items_new_this_run": 965,
+  "items_new_this_run": 721,
   "items_retained": 1200,
   "results": [
     {
       "source_id": "arxiv-cs-ai-rss",
       "source_name": "arXiv RSS — Artificial Intelligence research",
       "status": "success",
-      "items_seen": 581,
-      "items_new": 566,
-      "duration_ms": 243
+      "items_seen": 408,
+      "items_new": 395,
+      "duration_ms": 206
     },
     {
       "source_id": "arxiv-cs-ro-rss",
       "source_name": "arXiv RSS — Robotics research",
       "status": "success",
-      "items_seen": 223,
-      "items_new": 205,
-      "duration_ms": 73
+      "items_seen": 171,
+      "items_new": 150,
+      "duration_ms": 102
     },
     {
       "source_id": "google-news-ai-enterprise",
       "source_name": "Google News RSS — enterprise AI adoption",
       "status": "success",
       "items_seen": 100,
-      "items_new": 80,
-      "duration_ms": 453
+      "items_new": 75,
+      "duration_ms": 499
     },
     {
       "source_id": "google-news-robotics",
       "source_name": "Google News RSS — industrial robotics and humanoid robots",
       "status": "success",
       "items_seen": 100,
-      "items_new": 62,
-      "duration_ms": 413
+      "items_new": 77,
+      "duration_ms": 536
     },
     {
       "source_id": "google-news-crossborder",
       "source_name": "Google News RSS — cross-border trade and export services",
       "status": "success",
-      "items_seen": 62,
-      "items_new": 52,
-      "duration_ms": 423
+      "items_seen": 29,
+      "items_new": 24,
+      "duration_ms": 327
     }
   ]
 }
