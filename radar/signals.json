@@ -1,9 +1,373 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-12-05T10:37:59+00:00",
+  "as_of": "2026-12-06T10:17:08+00:00",
   "purpose": "Collected public signals for later research. These are unverified leads, not validated opportunities.",
   "signal_count": 1200,
   "signals": [
+    {
+      "id": "896f526aa8e8b0206f4c",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQkVOWUR2aGl6dHJLRWJGemQwNGt1SWtsUEVPRWVpdUxWeDh5b3pQZG9nU3k5Slk4cEI3Sk9xZUZxZERnbE5ndkF6a29jNFd4UW1talZ4Wlk0bkc5VWF1cjNubUJ6dmYwRk50Y0RybGhIaUZiMjV4SURadGxwMWxiZU1VTkhyUVd6YTVNUkJZeEtObkhleTVHczB3?oc=5",
+      "title": "How to Govern AI Agents to Combat New Security Threats - Cybersecurity Insiders",
+      "summary": "How to Govern AI Agents to Combat New Security Threats &nbsp;&nbsp; Cybersecurity Insiders",
+      "published_at": "2026-12-06T08:28:08+00:00",
+      "collected_at": "2026-12-06T10:17:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "6b7ac5a106b8a4e701b9",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaEx2Mm5WNkg4Vy0wSGJkcl96SjhTUXF0UWxlaWtSUTFqbTVMQ1FVOFlQUkhKOUxvVjFfa2pwemVpQ1ZiSm84X0EyVHp4RURvZVJzcUJ6WmdqejdRNjEtd3NMWDBKdDh6NEFHdU5lMFc1b1NCSlZKYkFRYXdUUlJMQWpSeGZZOTF4R1F5SXViaDRVeWUwNW1EckxTVjB1NkZVV3c?oc=5",
+      "title": "Nigeria’s Non-Oil Exports Hit $6.1bn as NPA Intensifies Port Modernisation - New Telegraph",
+      "summary": "Nigeria’s Non-Oil Exports Hit $6.1bn as NPA Intensifies Port Modernisation &nbsp;&nbsp; New Telegraph",
+      "published_at": "2026-12-06T05:57:31+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "3fbcc3d4abfd98cde6c4",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ldEQ3dHRFWG93bEJxWUdmaGZhRXNWd29aMjVreDFCd2lsRWpfSGFSdGtxdDJzcnVMMTRQQUxPbVJ0am1oMjNwWkN6QTItT2lxMjVOLQ?oc=5",
+      "title": "China unveils Humanoid 'robot soldiers' working alongside four-legged robotic wolves - AzerNews",
+      "summary": "China unveils Humanoid 'robot soldiers' working alongside four-legged robotic wolves &nbsp;&nbsp; AzerNews",
+      "published_at": "2026-12-06T04:00:00+00:00",
+      "collected_at": "2026-12-06T10:17:07+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "9e93463705c453e7a3a9",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTVF5a0FLN0lkdHVNSHJvU1phdDU4RERkUXlPbERQRXV4THAxZmgtd2tJYkNCa0l1Wm8wVmswWHdWc3J1YUc5ZjNJYWhraWxGTEV2TzZUaXpHQzFIWF83ODN1cFJDdnJzZnRQZS1XWEVVRUIyclh5LUF6WjFQOUoyekJLWmFXaEVBamcwTElBODNMb09YbVVjeU5yMmxmZkcwQktfZTkyOTc2S2dh?oc=5",
+      "title": "Ankle Relief Necessary but Insufficient for Simulated Humanoid Robot Gait Stability - Bioengineer.org",
+      "summary": "Ankle Relief Necessary but Insufficient for Simulated Humanoid Robot Gait Stability &nbsp;&nbsp; Bioengineer.org",
+      "published_at": "2026-12-06T00:36:58+00:00",
+      "collected_at": "2026-12-06T10:17:07+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "805f427bff8a48ad79bb",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRDdGV19KWVBES0ZWcW5tX3RxTTk3TnNMa1p5RmNEMml4aThlUF9yMFBTZlNBdTNrOUtXYnBqZ0lVZ3E4d0dwVmV2b3N6elVfakstcWtqeW9PdWlmQmZXa3AzTW4xSVAtNUJOMFVJdVFqSTN0am84YTlabmx1Z2lTLUxBNTdkSlJJOUdkOGRoNHhxWDY4bFRZRG5HZkUwLWpHeWxLcHpqaW1lR1FvbDVzcVg5RlpOZUc0SXhRLWdn?oc=5",
+      "title": "XPeng IRON humanoid robot: price and profit forecast - KarloBag.eu",
+      "summary": "XPeng IRON humanoid robot: price and profit forecast &nbsp;&nbsp; KarloBag.eu",
+      "published_at": "2026-12-06T00:18:25+00:00",
+      "collected_at": "2026-12-06T10:17:07+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "d718c83c541c437cd145",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdm1CMGIwbmFGZTNLWUZnT2NNRkxCLXRldmJuSmplMWhOa2tybDRwd09rT3d4YU9sRTFvVjhYQXljMUE5cktPRnVEdXh4T3dsRjFQMzNXZUN0ODdqcl9uSlNROWJoOHJ0T3RKLTlIbDhNcTk0S2djUmJ1dHAtc19hQnVQQnZXeHdfOWFLR3A1eGQtVTVielQ5djJJTQ?oc=5",
+      "title": "Sonnet Humanoid Robot - A smart Robot powered by Groq - Hackster.io",
+      "summary": "Sonnet Humanoid Robot - A smart Robot powered by Groq &nbsp;&nbsp; Hackster.io",
+      "published_at": "2026-12-05T22:14:35+00:00",
+      "collected_at": "2026-12-06T10:17:07+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "80b41832c95a98dcdd69",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcDFBMkJRNVQ0QUlnQzhTU1RKM3NmTGx4c1dzRjY3U3BDVExITkx3QkFqMW04WDhPbjQ5Q0tXUFFoMlZ1SGhnaWJLRE1kOXF4WUxCNTZ6SkN1R1k2dEpIc1lyYmtSQWVVSmR4MEVxM1p2VXRaeTA0SDhTQmhZLWNuV0lfaUZjMFlvTHdrcFlRT0pDbjRCSDFnNkdEbHVfdw?oc=5",
+      "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents - The Decoder",
+      "summary": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents &nbsp;&nbsp; The Decoder",
+      "published_at": "2026-12-05T20:00:14+00:00",
+      "collected_at": "2026-12-06T10:17:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "2414530812496dda4d6a",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdWhQZkJLSEZBUGYtN0NvakZvYUN1Qko1SnJGaUZudnp2OTh0T1dUVWpNRldoMjBfMjNxR3h5b3VyeUZpU0l2NUljOWtZZjJTOG0teTlSQUJDZUU3b0V0T3RZbnN1ZExJTHNhdlJEX1l3bVBodEhhS3BxQmcyZUdoMHV2YW5ZUQ?oc=5",
+      "title": "China’s Humanoid Robot Soldier Leads Robot Wolf Pack - NextGen Defense",
+      "summary": "China’s Humanoid Robot Soldier Leads Robot Wolf Pack &nbsp;&nbsp; NextGen Defense",
+      "published_at": "2026-12-05T18:10:28+00:00",
+      "collected_at": "2026-12-06T10:17:07+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "ad059fb83d616a8e383c",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeUVYM0Vfd2FNNHhfT2hzOTRjM1ZTQUNyek9VYU1jOE9CdVJmcUxOT2NlVTVxanpHZ01zNVlkLUNMbzhYQVo5cFlUY3lYZ2dxYnQtVVAyUVVCaDFjWEdEMjVCalIxdE1jUmYzWWFLMnFhb19TVHlFUmt0QkItUFExa0xtUW5GVDRrTHU4cnVaZmRQYTl4TDJJWGZhRGRHWHZBbjZfWGhXTXFvNDRreG96Mk5pQjVQYU5lWElaeG8tZ1JjTmJENm1VOUpNcDZITXYyc1VYMlZYekJSYk1WanUwc3lhTUhFdHFSRExfdFI4MDNRd2FDZUpNcGhR?oc=5",
+      "title": "The Humanoid Robot Stock Nobody Is Talking About Could Be 2027's Biggest Winner - The Globe and Mail",
+      "summary": "The Humanoid Robot Stock Nobody Is Talking About Could Be 2027's Biggest Winner &nbsp;&nbsp; The Globe and Mail",
+      "published_at": "2026-12-05T18:05:38+00:00",
+      "collected_at": "2026-12-06T10:17:07+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "7f6a8bf95487a081bf0d",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLXJLZVVOUHVVM25QSTYybnNiVno5OXIzTk45Rl9Yc01RY3M1UEVZSjVIVHpCV3UxaDdxRG9xQ1NNUk5kemI3ZnpNOXdRVkk0bTdvd1VOeEExalZPa3d5TjlWTUxpT05iNm1VOENFN3ZUWFBEVzlaQ29GM19tTDFCZGxXUF9ISVhOWmJyZUJpcy1ab2I2MnBaN0pXLWZiSEFTRk1yUmRKdDlITGJac2lseG9CVFFaUjV0cVNjNmNB?oc=5",
+      "title": "The Humanoid Robot Stock Nobody Is Talking About Could Be 2027's Biggest Winner - The Motley Fool",
+      "summary": "The Humanoid Robot Stock Nobody Is Talking About Could Be 2027's Biggest Winner &nbsp;&nbsp; The Motley Fool",
+      "published_at": "2026-12-05T17:45:02+00:00",
+      "collected_at": "2026-12-06T10:17:07+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "754bb7ec6590e24e5e45",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZlZkLXI4TlM5eU1qOG1MbWNKWXp3TzlhQ3NGVVIwVUhEMzBBdXJOcXNLYTN4bVBlbTd2VzhxWGVtZTBwektONFNYZWFXdC1mbldJS0p0cTFmOURRSTZyYmlWbWRkT3ZNNXZzLTBTcWdhcmVPcDlVVTA5TERBUldnN3BqR09FMVNySWJxZnpRTQ?oc=5",
+      "title": "FBU is seeking input on opening a new major in Logistics and Supply Chain Management. - Vietnam.vn",
+      "summary": "FBU is seeking input on opening a new major in Logistics and Supply Chain Management. &nbsp;&nbsp; Vietnam.vn",
+      "published_at": "2026-12-05T16:21:51+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "06e83fa91ef594f961cc",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObkFqWDYxRFFwT0phX1B0X0xvMnY2R1JVQ0hUWGo1TkFkT2V1MEFqV3lJUk9mYk1KbjZxMnlXTWo2Rkt3YWh0ME1HX3NzSnZrMkpPNTQxSFhaT05TazJYaGVBRlJSWlFac3FSVl9XTTMwUF9fd3ZGT0dQdUJobk9kVlVNaFRTZDZZOHl2bQ?oc=5",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips - TechCrunch",
+      "summary": "Pebble’s $75 ring puts AI agents at your fingertips &nbsp;&nbsp; TechCrunch",
+      "published_at": "2026-12-05T16:15:00+00:00",
+      "collected_at": "2026-12-06T10:17:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "bd8854b00ee4c32c7d7d",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUEJqRk1ycm4zMnhfdXhWSlo3bzByZ0ZNRzBzSFpuQWFMTFRWVGJ5LUV3ZFVodExRZmlydXctVWRTVDY5QTRYNHVDRVFFQnMxdUYtUGZ0NWphYV84Z2FyVHRZZTR5N2Z5RGFrTjFYcHFnYVdQUjFySWdPN1ZiRXJiOEZQbDNBN0xfcDJqRHRqNzYzVDZKUTBjdHc3RThuQlhmbkRKSGJvR2VHRnc5TzVidGM0bVV5cmRTODFrMGRLcTZOTk5r?oc=5",
+      "title": "AWS Is Rebuilding Enterprise Computing for AI Agents. Supply Chain Software Is Next. - Logistics Viewpoints",
+      "summary": "AWS Is Rebuilding Enterprise Computing for AI Agents. Supply Chain Software Is Next. &nbsp;&nbsp; Logistics Viewpoints",
+      "published_at": "2026-12-05T15:29:16+00:00",
+      "collected_at": "2026-12-06T10:17:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "905a234aca5933c4a3fb",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yYzJJYXVnb0RNWnlTS1lKa2pQLTJ4UnZ4T0xQd0NrRGM5X2ltRXg3ZDhNN0pGak5mU0FpWHNxYlpoRXI3NXdJbW8yYnVVTUFKQXJDNjlYRDNfMjJzdWFSRXhoQjMzaUxVc2hfQWlnWXlXVlNjQzFN?oc=5",
+      "title": "Apple @ Work: Claris brings AI agents to FileMaker, and that's how most businesses will actually use AI - 9to5Mac",
+      "summary": "Apple @ Work: Claris brings AI agents to FileMaker, and that's how most businesses will actually use AI &nbsp;&nbsp; 9to5Mac",
+      "published_at": "2026-12-05T14:10:00+00:00",
+      "collected_at": "2026-12-06T10:17:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "8cddf0f271d102b90fb4",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTGFuMHRaOHNUUTFJSnBDaUVwdlVqbnd0aWIxUkZraDhUbFVLWTRoTVV5TWFpNWtheS1WZjZleEcxdENFWm9zSkItWlFVZ0REQ295X1NRVnI3SlRKOHprVTdKamNzS0dWV2I1R1JKSnQxOFRsXzh6WmdiaFBScEwyRDZiWQ?oc=5",
+      "title": "Meta’s Muse Puts Britain’s Banks on the Offensive Over AI Agents - Yahoo! Finance Canada",
+      "summary": "Meta’s Muse Puts Britain’s Banks on the Offensive Over AI Agents &nbsp;&nbsp; Yahoo! Finance Canada",
+      "published_at": "2026-12-05T12:15:00+00:00",
+      "collected_at": "2026-12-06T10:17:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "71cfb7b97c929f63908d",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWUYxMlkzczJFNzBpbnM4T1hrUVNmS2xtODNUOU0xVHowTmJscllvVWZHTk14d3pUUmNGa0VRS3FtU2ZVdkNFLThnSUdEUnNjMmxtTWFhSDdpbUNsMkp5eE4yeW9GdE5raDhiX0xoNTN2U2NVRGpBUko2M01sMWdSWDZn?oc=5",
+      "title": "AI Agents, Encryption and the Next CX Security Challenges - CX Today",
+      "summary": "AI Agents, Encryption and the Next CX Security Challenges &nbsp;&nbsp; CX Today",
+      "published_at": "2026-12-05T12:05:55+00:00",
+      "collected_at": "2026-12-06T10:17:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "84d599447455f3f369cf",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMekppaEFDTVB2SEJ2elhrVE9zUTN6VERBQlpiMVljLWlVdlNVV0xSTHJXMFhlZ3pnVGZOZWdJNnJvbkU0U2d4d1lyVzNVcklmcUs0?oc=5",
+      "title": "Ethiopia's Red Sea Involvement Strengthen Maritime Security, Regional Stability: Political Scientist - ENA English",
+      "summary": "Ethiopia's Red Sea Involvement Strengthen Maritime Security, Regional Stability: Political Scientist &nbsp;&nbsp; ENA English",
+      "published_at": "2026-12-05T11:28:52+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "7d2c700581b13aa029f9",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZU1EX0RONXlWT0Y5VTJIbVRmLWQtbVpHNlJBei1WZTE2eloyZE1FdlE1UGtNbndkdlFfc19GcVRtSzhnX3FPVHBKV3Roa2xXc2pfeXFzOWtyVHZ5a3RzbktsOTUzaWcyUXBtTVN5bFVrNkZDVDExS1BhcUtuSktMVnRzZTFGWTA1aFl5OXBZZXNleldvYk95WGdUb3h1aE1WZUpINm9SblNhUdIBqgFBVV95cUxNZU1EX0RONXlWT0Y5VTJIbVRmLWQtbVpHNlJBei1WZTE2eloyZE1FdlE1UGtNbndkdlFfc19GcVRtSzhnX3FPVHBKV3Roa2xXc2pfeXFzOWtyVHZ5a3RzbktsOTUzaWcyUXBtTVN5bFVrNkZDVDExS1BhcUtuSktMVnRzZTFGWTA1aFl5OXBZZXNleldvYk95WGdUb3h1aE1WZUpINm9SblNhUQ?oc=5",
+      "title": "Türkiye, China seek deeper ties as Turkish exports surge 50% | Daily Sabah - Daily Sabah",
+      "summary": "Türkiye, China seek deeper ties as Turkish exports surge 50% | Daily Sabah &nbsp;&nbsp; Daily Sabah",
+      "published_at": "2026-12-05T09:56:00+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
     {
       "id": "056115543be41e565779",
       "source_id": "google-news-robotics",
@@ -15,6 +379,26 @@
       "summary": "UBTECH's Walker S3 Humanoid Robot Delivers Lighter Frame, Faster Motion, and Extended Factory Shifts &nbsp;&nbsp; TechEBlog -",
       "published_at": "2026-12-05T07:06:00+00:00",
       "collected_at": "2026-12-05T10:37:58+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "dfeaf4a98ed261234d64",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEpQZHNNQU1mUmg0R1ZNZFhEZDlMNlhPRDBhN01kNEk1YXF3Z2l1bGNpVDk0VFhSWEJZQ1V2X0Jqc1pDZDdwVjZwOThmbVpLWWVJSlo4OThCZ3VodUxiR1pFVlRCRFdCSUVHMER5T1VyMEUzQ0JRV3FvV3JrSGtzX05oTkdsTnBhclBMM3Fn?oc=5",
+      "title": "VIDEO: China reveals humanoid robot soldier - ABC News & Headlines – Australian Broadcasting Corporation",
+      "summary": "VIDEO: China reveals humanoid robot soldier &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation",
+      "published_at": "2026-12-05T06:05:19+00:00",
+      "collected_at": "2026-12-06T10:17:07+00:00",
       "region": "global",
       "topic_tags": [
         "robotics",
@@ -39,6 +423,27 @@
       "topic_tags": [
         "ai",
         "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "07048f805eb4d9e76ae5",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTNlZWNrcXppcnRqWmN4d0xiYUNsVEY3OWFhVmpWZGN4ZkE1Z0Z6Y25uQkdmNlJuQ25HZGxraG1lcmdya3JUVVRtOHdSZFlKWnJKRW1zY1JHWklxZ0VoU3hCNjd2WWdPazNuczBodTF5ZWpEQW1lcExFUTd3dVdUeV9NcFlQTFg2blRqUF9nVHl3NlNDTDFYMG03Yzd1TUluZTI3MkFxNWo2R09mLVpWeFJhWktsVFJnZlppTHVCakNVZWs?oc=5",
+      "title": "FIEO seeks 3.5% interest subvention on export credit and a higher cap of ₹1 crore - India Shipping News",
+      "summary": "FIEO seeks 3.5% interest subvention on export credit and a higher cap of ₹1 crore &nbsp;&nbsp; India Shipping News",
+      "published_at": "2026-12-05T02:06:32+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -327,6 +732,26 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "6925566d6f00510fc43c",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQk1ucmJrX3NTT3Rwb2Q2eVkxU08zVEs1NG8zV1VabFZkSTQxalBQcmtwVGVfblhiM2JxYnJXVnpVTVFsOVBKMjZuSGJpdG5HUjJwNXBGVVlKZEY1V2lCVHkwT0pJYzAwU21MaGpjUWdITXFOVUVrODhGUE5YVThxb2ptWnZFemxhRkMxU3EwMmV1SDVUZ3dxdjlPRTllMTV4VlhPUGUyR0tfeDRfWXJkSjBVOGozdw?oc=5",
+      "title": "What Banks Need Before AI Agents Can Move Money - Security Magazine",
+      "summary": "What Banks Need Before AI Agents Can Move Money &nbsp;&nbsp; Security Magazine",
+      "published_at": "2026-12-04T17:00:00+00:00",
+      "collected_at": "2026-12-06T10:17:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "e4185f20380d12d01870",
       "source_id": "google-news-crossborder",
       "source_name": "Google News RSS — cross-border trade and export services",
@@ -509,6 +934,26 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "6576186d3a810bc21e57",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84N0s2Z19oWGhlSWlMX3VTLWU0bTN3Y1hneGN5UVh5dEJWX041MExjSWZjUHFMeUM2Yl90UndjRTMtRTBLcllRU1V2NER3SjN3TVR3RXZuS01vODJYVFltTHFoUm8zNm1lU0JFVUM0RmplbWpQSS1LVkpFR2Y?oc=5",
+      "title": "Watch: 1X’s NEO humanoid robot pulls off impressive backflip on camera - Interesting Engineering",
+      "summary": "Watch: 1X’s NEO humanoid robot pulls off impressive backflip on camera &nbsp;&nbsp; Interesting Engineering",
+      "published_at": "2026-12-04T13:59:00+00:00",
+      "collected_at": "2026-12-06T10:17:07+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "c6c0f3796fc8e338dce0",
       "source_id": "google-news-ai-enterprise",
       "source_name": "Google News RSS — enterprise AI adoption",
@@ -549,6 +994,27 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "6a4988097c9ac5ffdcce",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb2dGMUJfNGY1aVprbXFqNTNldVJHMTVkejBQa2NZWklaY3BJajlvLTZ6UThKRl9rNDNUeUtNUUMtazVhZlBpOFlwbTJqOWJWT3gzbFNJZjZ4T2x3ZHllLUlydk9hSkNYR1hBT0k0dGVFWF9VeGxSS1JGc2tZc2xDWlk0em1vVkNrRjlZNnJXb3FDVGlyTTItRDh1dw?oc=5",
+      "title": "Barley Prices Black Sea, 4 Dec 2026: Risk Premiums Rise - CMB News",
+      "summary": "Barley Prices Black Sea, 4 Dec 2026: Risk Premiums Rise &nbsp;&nbsp; CMB News",
+      "published_at": "2026-12-04T12:12:03+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "cbcb8707a17b230d7ca9",
       "source_id": "google-news-ai-enterprise",
       "source_name": "Google News RSS — enterprise AI adoption",
@@ -563,6 +1029,27 @@
       "topic_tags": [
         "ai",
         "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "39ecec5a71b3b7c3fef4",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeHljSXdQbXB1dU1YZktaZEpfTEN2bEJjWGhPQWJpSzFPLTR4SVhCMXVBaUoyWk54dzJGR1pIQmd0dWVCVm5ZYzRMOE1OV0RoWERtMjE1WERwY0lXb0xvV2V5ZGNaWDRvbGpWMUVWT0Y5XzNkaE5xQUVQY1MtbzhYZEluM0IzVE9iVmJQUjZpZW94VjZs0gGaAUFVX3lxTE9aWFNOTEUycmNMMTI0VXo0dlFqN05sVjQ4QTRkVzdQWmcyTFg0ZlZvTnN1bzEydU9yanhnYkM3OWdyZEJnc0ozeXdDeXVNSklwWk9xU0FnY29xSVJWT25QUmRDSWx4bkUxUmNmM3o2RTZFMEh6SG5fanpmOVlvbGxlOFFTQXluN2w0b2s3S3ZQRjZVUURtLVRuUHc?oc=5",
+      "title": "CBIC Chairman reviews NII implementation at VOC Port - Indian Transport & Logistics News",
+      "summary": "CBIC Chairman reviews NII implementation at VOC Port &nbsp;&nbsp; Indian Transport & Logistics News",
+      "published_at": "2026-12-04T11:28:00+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -703,6 +1190,27 @@
       "topic_tags": [
         "ai",
         "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "dc8fd9fa0259200d43a4",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMm45a1ZudWdsMTVib19JcEZWcGw3SlE5YWF1Rjl5UjV2dWdILWlvQUp6djQ0ZzFWVk44b2RsSDFGUDlqZnhwR2k4MHZxNU1TRVNScVVheUowZFpkc3JTd1M0aFFjek85dkRPMXltRzU4dlotcy02Sml2MElPSGk2QVJYVHd4LWJNdTcwU0lkXzFpREw5WHfSAZsBQVVfeXFMTXNFaTRHRk9teEJzNDhybE02ZF9IZVpvWjNZM1FWNzl2NjJZOEpjWjRtckRNMWhGQWptbkdVZnR3bmU0QXZkM2JzT1d5MEdHXzZWeHUyMUFCRGNkMTZISmQ3UEJfUHlzQTRCSGRMNEVCTTh4VUI3WDdNWGZNTGlUUml6QnRuMnVjSXlKSkdTVWo1MmhOY0dpWmtGLVU?oc=5",
+      "title": "India targets $1 trillion in exports in FY27: Piyush Goyal - Indian Transport & Logistics News",
+      "summary": "India targets $1 trillion in exports in FY27: Piyush Goyal &nbsp;&nbsp; Indian Transport & Logistics News",
+      "published_at": "2026-12-04T10:07:46+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -991,6 +1499,48 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "65b248ae34ef65c69b26",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnh0NUtobm5WZFdBQVFTbXRfSU9ubW1ncFQwUldIWk1STDdwZUNETnpIdmhfa2xjVEpGbGxsNUhid0pyZlVmdHhiQzY5MnA2ZXZCR0VsMDl4b1F4anhiUno0bnBrZjlkX2dEQkV1Z09pemhkS19kQzZ5QjQzOVFjdHo3aFJlNXRDMk1OSGZkVFJTanFfMlpVZ3ZuYU5XUzNtcFN1ZjQ0cExsMjJsbU16SnY5TQ?oc=5",
+      "title": "India's export outlook bright, but more policies needed to boost trade - Awaz The Voice",
+      "summary": "India's export outlook bright, but more policies needed to boost trade &nbsp;&nbsp; Awaz The Voice",
+      "published_at": "2026-12-04T08:00:00+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "cb3aefbbc92273c91aef",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT1lvbTFiYUVVUWVXbUs5SVhDcTFoVER0R3U0OUFvZWNSQVJfZHBEMEl3cWtnOFlKRlI3anQyZ1FiRVhRbDlNekExZXA1X0h3ZGF1akcwWXFTbFRwTVk3OWRBM0VwQ0RwcC1EdzlSRjJvLXhWSkZRdzF0WFlxYVF5OV8tTVo4VmxxdVF3UXl1THlQZUxLaHhfTERSdXkzcTAtcXN6bG8zWUVuVjFKbkc4RWdJejZWRkIzM2xHamNTcVZxNG5zcFJSUk5HUEFYSVRfeG5HbkZDVQ?oc=5",
+      "title": "Ethiopia: Key Developments from the November 2026 Dutchiopia Agri Newsletter - Agroberichten Buitenland",
+      "summary": "Ethiopia: Key Developments from the November 2026 Dutchiopia Agri Newsletter &nbsp;&nbsp; Agroberichten Buitenland",
+      "published_at": "2026-12-04T07:54:09+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "ff844d0fb400d1ff4168",
       "source_id": "google-news-ai-enterprise",
       "source_name": "Google News RSS — enterprise AI adoption",
@@ -1011,6 +1561,69 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "2bc3fb6f58e0d8c4a391",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUjRfTVJlOHhMbXRCOUZPUjJDaDVsbXIzbk91QTE1SmQxUkNxSFNsSFpFVjFQYnlYNGVNRThZcTd5anQ1OHBINmFpd2tia21ia2tfRWt2MTZGS2YteVRXWDJmeGtLd3hqNTR3SFhxVHBFU0M3T2kwYVVQZ0h1QkwwVG45MFN5S1Zlcnc3Tmtn?oc=5",
+      "title": "Banana Price Ecuador, 4 Dec 2026: Stable Chips EUR 3.58/kg FOB - CMB News",
+      "summary": "Banana Price Ecuador, 4 Dec 2026: Stable Chips EUR 3.58/kg FOB &nbsp;&nbsp; CMB News",
+      "published_at": "2026-12-04T07:19:19+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "d78f3575f213893c4fab",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdFRReFpJMXhRRlBMNnd1dDJhYm5GU1hNM2pUME04V0F6NzhIUXJmRExVNXlaLXlBa1ZYZVV1ZFAxSEdVdjJ4NFhxdmJmMUtjc09PTFhWSlRDUWZHZGFHQ3AzUmV3QjNENWYwbll0d0R6YUVVYndxdVVrd2RPNXZ2QVphM0xScWt3RnVLX0o3ODczN3piN3RlNEhrQVVHTDdCa0VhWGV6UVFKTWdaWGFQU0hGZlVKZ2dBRkxHclBNRGdGU04xYlYyZmgzYlBEdUYtemhuNjdWaXRzM2h4R2hHM2tFT2Q4aWhjS0pKaDFvcXZrSFBlaG9LWdIB_gFBVV95cUxNN3ZjeC1EQnFjSWVvVERFU2dXMUg2UWl1ZWxBSEZaLVU1NnZna1JHWlNELXduanNmWFRTM0UtcW16UVZGM1R1ZjMyNWd3U2FSdnZTQ0JGNDV2U0ZRalg4aHE0X2lzVnJZZkNiQXFHYTNWY1dGOGdYX2JpX3NFRVFuRFkxWDBLYndVLW5WZUZpMHFRWXRCTk9YQkpqdUdLczZndHlybzl3OTd2Z2JlMTl5Sm53UnhxOUF0VjJ5Vl9OMDV2eVhZRG1wX3h1aGQ2WGR2VS0tcFpJVHJZWUxjZ1NSc0pjVW9oN2MtUl9OV256YzBBai1OejE1S3lHRXRCQQ?oc=5",
+      "title": "DP World wins Greater Noida (Dadri) multimodal logistics park project from GNIDA - The Economic Times",
+      "summary": "DP World wins Greater Noida (Dadri) multimodal logistics park project from GNIDA &nbsp;&nbsp; The Economic Times",
+      "published_at": "2026-12-04T07:17:19+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "4176df3ca108aa1a365b",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOckhGbTIwekFFQVJ5eDlZOERZUWVkX3YySmJLSmpIcUQ3U2ZTUGJncFVBMjNtU2d5eE1qbTNYVkFFcVFyZGNCUWs3X0Z4YlVMalVfQmMzV3gwS010R2VBb3BxYWFRakxnVEJQMDgxc3ZQb3l5c1p5OGF5bE1GMUNIdUE3YU9ZUE85a3J6dXo2YWhaTTBIY2lfSHB3?oc=5",
+      "title": "Palletline launches Palletline Global - FleetPoint",
+      "summary": "Palletline launches Palletline Global &nbsp;&nbsp; FleetPoint",
+      "published_at": "2026-12-04T07:09:19+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "940e1fc153cf2af2813d",
       "source_id": "google-news-robotics",
       "source_name": "Google News RSS — industrial robotics and humanoid robots",
@@ -1025,6 +1638,27 @@
       "topic_tags": [
         "robotics",
         "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "17419ee3ffbb16d63cf4",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNENtblgwc1ZQNUhxUVJUcXdGclo0Q2NuSC0wblI4Yk1NenFMNVVhZXhLRVpEN2F4bllTOWZsSk9ZTXFqVDdESFBLa0x3LUIxaDF0bWlWa1lvV1NObWQwd2EtMjVxT2RGNmxKOWlZbHNTb3BRQ05sYW9RMzBmdUZLSEdtTlYxUQ?oc=5",
+      "title": "NPA to Extend Full Port Services to Kano Dry Port - Ships & Ports",
+      "summary": "NPA to Extend Full Port Services to Kano Dry Port &nbsp;&nbsp; Ships & Ports",
+      "published_at": "2026-12-04T05:53:36+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -1144,6 +1778,48 @@
       "summary": "Hyundai Movekx Receives 'US$70 Million Export Tower' Award &nbsp;&nbsp; 머니투데이",
       "published_at": "2026-12-04T05:13:29+00:00",
       "collected_at": "2026-12-05T10:37:59+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "58a24f5aed5464b2b9a6",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUU1HRHZsbm84NE5LZi1kMzl2c2sxSGxKSTRoQjU5bVExQWI4MkRGR2c4bVZSalBWOHhkZUxuSWVaVE9kQTI5S0Z3MnJ5QkNpWk5GSk1hVDkxUHRWVmU5TmY1and5bENVUnpPMGJzMUhXS0QzaFVGV2FLNlNyR0QwaXR5elVrRWJvQ096NmJGVFZNSmRYQTFaUmJfNGtwVFBRNjNEaUhZUkxDQW1ldTJmNkJQQkFRQ2VRejYyeWdZZXhKdlN5MG1jbjY4dTFCY01qYmFr?oc=5",
+      "title": "Visiting US Delegation holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi - India Shipping News",
+      "summary": "Visiting US Delegation holds Discussions with India on Bilateral Trade Agreement (BTA) in New Delhi &nbsp;&nbsp; India Shipping News",
+      "published_at": "2026-12-04T03:26:13+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "ed5db6efe9f99bc8ad48",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQenRKUG55TTZDaG9tTnRwQmh3WDlOT3VDTldNOXFJbXIzYzM0OG9EcG9XNzhxeGItaGxhV2xEbTBuT2l2c0JfZ1ppTnZtaXZIUk1IR3hILWl3clR0d0VxQmlXcjR2MEZIMjB5QnVYY1hpMHU0ci1seXFNT0pxdFhTcE8yYjNFbkVQQ19BQ05yaTJ3QXpvWE8xMkZLS2VKY2R0a1lMVF9oUDZ3djZjcmNuLWUyZmZqTzdFNFJNUTYzbDBRQnRL?oc=5",
+      "title": "US trade deal may leave Indian textile exporters less competitive than 52 economies: GTRI - India Shipping News",
+      "summary": "US trade deal may leave Indian textile exporters less competitive than 52 economies: GTRI &nbsp;&nbsp; India Shipping News",
+      "published_at": "2026-12-04T03:25:45+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
       "region": "global",
       "topic_tags": [
         "crossborder",
@@ -1409,6 +2085,26 @@
       "topic_tags": [
         "robotics",
         "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "f17d7d71eb90e0c68ae1",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONHgxR1pBNmFyeDFjX0RUUFBIWWE1WWg2Vm95YkY2djEyV3cyTnVEUHdaTllwQnJIMmFuNDh3a2pzVngteTR5VzljVkF2ZE9EYmVMWGVxVUgtaUZnUi1MMEFYYUlJdmRpWENzYm5pbEdJX3dRS0trNGZEZnlIbEhaMFZ5V2hWZDdaUnB4T0JCZUlDdmF4STZXRmNUdE9pUUFldWVLUDdmcWFJWk5xRUd2OUpxdnBYN2UwbER1UVROcmg1V2JnbUVPQlJn?oc=5",
+      "title": "Microsoft Introduces IQ Platform To Bring Enterprise Knowledge to AI Agents - Redmondmag.com",
+      "summary": "Microsoft Introduces IQ Platform To Bring Enterprise Knowledge to AI Agents &nbsp;&nbsp; Redmondmag.com",
+      "published_at": "2026-12-03T20:44:30+00:00",
+      "collected_at": "2026-12-06T10:17:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -2029,6 +2725,27 @@
       "topic_tags": [
         "ai",
         "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "fad8b00e629fa09b2b13",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR2w0elQxSzdkVzFqNDlnWWRqbUFYWXB4MWQ0V1FYaEk5QVhrX0pYTS1fbU8xVjh3RjUyeUs4cVhnR0NlX3pVcnJ2aGI0MXhmajlWREJFclBla01odHAtcWsxd0lBUWhEWXd5TzZITVVvcTlQNEYxVE5aRUZJR3p2cUg2UVZFTXR2aDdJR0dB?oc=5",
+      "title": "NPA To Extend Seaport Services To Kano, Boost Northern Exports - Independent Newspaper Nigeria",
+      "summary": "NPA To Extend Seaport Services To Kano, Boost Northern Exports &nbsp;&nbsp; Independent Newspaper Nigeria",
+      "published_at": "2026-12-03T16:02:20+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -2743,6 +3460,27 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "1ac8ea9f1283da6184a7",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa25VcDVtWkQ2Vjk5Rkw4SHdGX3FCT3YwY2JfcEpwMDZ6Q25wdDliMWdLbU11ZG5iakdZTVdNVFNWSjFrY0Fvb1FLaUhha1lBMW1VWllkSkpqcjdWSGIxLVlWcmp2ZDFPV0VYbDgwMW9JX1piQWcwMktBVGllZTdrazZ1SllnekRYMTNnN1NqbHlhTjczdEVaWkw3d2w4Z0NaV1VZUjdiUUZQa2kxc1lhcGFn0gG3AUFVX3lxTFB5aHE1ektqVUY0bUpTMy1uLV9zZ0wtVmJDb1RVSGk0MHItM1pHRVZhVTFMT3pvV1Q0RUFMeWMweHlCalQxdHE2SnNVcDFDX3FPcDlDWEdDS1ZaWGN3eWlqeFNpVEFtRUxHWlI3ZzA0c2g4dnphRkxHYU0yTDh6RVZQai04MHpmcnhHaGhNOUhDaUFxT0w3ZVdjSnRUcGRFOGJ2VzQyZ2dna2U5MU5ZR1FUTUtKaTNzNA?oc=5",
+      "title": "How India’s Logistics Infrastructure Is Transforming Global Trade Efficiency - ThePrint",
+      "summary": "How India’s Logistics Infrastructure Is Transforming Global Trade Efficiency &nbsp;&nbsp; ThePrint",
+      "published_at": "2026-12-03T10:58:40+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "00099c62396e5ba02d8e",
       "source_id": "google-news-crossborder",
       "source_name": "Google News RSS — cross-border trade and export services",
@@ -3009,6 +3747,27 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "08a1dbdaec3afabfe838",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11eXhLT25oY05sTXZQWFlLWWZCSDk1SER5TlFiX0c2cTdqSDJBa0dWbzlVY1RvcmZ2WkhBU19LMjBGNmNfMlJEQ016WlFSUzkzRnBrb1RLNVBGUQ?oc=5",
+      "title": "Russian fuel export curbs reshape Central Asian and Georgian markets – Zaphar Petroleum - Trend News Agency",
+      "summary": "Russian fuel export curbs reshape Central Asian and Georgian markets – Zaphar Petroleum &nbsp;&nbsp; Trend News Agency",
+      "published_at": "2026-12-03T08:18:00+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "2c12db0bbe78a6afc082",
       "source_id": "google-news-ai-enterprise",
       "source_name": "Google News RSS — enterprise AI adoption",
@@ -3141,6 +3900,27 @@
       "summary": "NPA Moves to Cut Export Costs, Opens Kano Businesses to Global Markets &nbsp;&nbsp; the authority news",
       "published_at": "2026-12-03T05:52:00+00:00",
       "collected_at": "2026-12-04T03:06:40+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "10584ff6ec995188bffe",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdkIxOXViYVM3NEdJM05YUUR5YWtaQUpzeW9Gd3F4N3Ryckh3QkhlNWJPZ1I1ejBkckFqQ3doYzZiWms3aTlZcFk5Nzc0U21QYlgxQ2FTQWFvZ08wMHU1OFo2VERSc2I4bURUUE1rbDFXYzA1MEdOVHVoYV9GT3V1eUxsb1c3Yzg?oc=5",
+      "title": "SMEs to get cheaper shipping rates as NEPC, DHL seal deal - Daily Trust",
+      "summary": "SMEs to get cheaper shipping rates as NEPC, DHL seal deal &nbsp;&nbsp; Daily Trust",
+      "published_at": "2026-12-03T05:46:00+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
       "region": "global",
       "topic_tags": [
         "crossborder",
@@ -14979,6 +15759,27 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "57175382d885ca685116",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRmNwcWNmOEVZWVd0VmlldklfWG1MQXMxMFYzalU2NzFRR0JUTW91VHFnaFhVZThMX0o4d1U2YnlCYzVRTFktdUV1dUh2ZUs5ODJjU0VxeXIyX0FWUGhWRjBtZ0xWV3JwN2VMeS1tT0pJLVQtNy1hRVp6Y040VVZ0UGtrXzQ3RTJxd1A1b0t2bVFraUYzVjF6OTBtcEY4bDlleWM2NXhxNkFmaVAzUjJ4VjRCWXVFY2NDMHlGOWZ0QjFKdzBkSDJxZ2RveDRBWVVFUEx3SXBzUzBHcmU3?oc=5",
+      "title": "𝐊𝐞𝐧𝐲𝐚 𝐭𝐚𝐫𝐠𝐞𝐭𝐬 𝐔𝐒 𝐚𝐠𝐫𝐢𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐦𝐚𝐫𝐤𝐞𝐭 𝐭𝐨 𝐛𝐨𝐨𝐬𝐭 𝐬𝐦𝐚𝐥𝐥𝐡𝐨𝐥𝐝𝐞𝐫 𝐟𝐚𝐫𝐦𝐞𝐫𝐬’ 𝐞𝐱𝐩𝐨𝐫𝐭𝐬 Kenya is seeking to expand agricultural exports to the United States by helping small-scale farmers meet international quality and safety standards to tap into opportunities under the African Growth and Opportunity Act (AGOA). Principal Secretary in the State Department for Trade, Dr. Regina Akoth Ombam, said the government",
+      "summary": "𝐊𝐞𝐧𝐲𝐚 𝐭𝐚𝐫𝐠𝐞𝐭𝐬 𝐔𝐒 𝐚𝐠𝐫𝐢𝐜𝐮𝐥𝐭𝐮𝐫𝐚𝐥 𝐦𝐚𝐫𝐤𝐞𝐭 𝐭𝐨 𝐛𝐨𝐨𝐬𝐭 𝐬𝐦𝐚𝐥𝐥𝐡𝐨𝐥𝐝𝐞𝐫 𝐟𝐚𝐫𝐦𝐞𝐫𝐬’ 𝐞𝐱𝐩𝐨𝐫𝐭𝐬 Kenya is seeking to expand agricultural exports to the United States by helping small-scale farmers meet international quality and safety standards to tap into opportunities under the African Growth and Opportunity Act (AGOA). Principal Secretary in the State Department for Trade, Dr. Regina Akoth Ombam, said the government was working to broaden Kenya’s agricultural trade with the US, particularly in horticulture and flowers, while ensuring smallholder farmers benefit from the existing trade arrangements. Dr Ombam said the African Growth and Opportunity Act (AGOA) had largely been associated with Kenya’s textile and apparel industry, yet the agreement provides opportunities for other sectors, including agriculture. AGOA is a U.S. trade law enacted in May 2000 that gives eligible sub-Saharan African countries duty-free access to the U.S. market for thousands of products. \"For the longest time, Kenyans have &nbsp;&nbsp; Facebook",
+      "published_at": "2026-12-02T19:20:32+00:00",
+      "collected_at": "2026-12-06T10:17:08+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "d6fc0b82d8163c45bdeb",
       "source_id": "google-news-ai-enterprise",
       "source_name": "Google News RSS — enterprise AI adoption",
@@ -24173,825 +24974,6 @@
       "url": "https://arxiv.org/abs/2606.09071",
       "title": "REFLECT: Intervention-Supported Error Attribution for Silent Failures in LLM Agent Traces",
       "summary": "arXiv:2606.09071v2 Announce Type: replace Abstract: Large language model (LLM) agents now solve complex tasks through long plan-and-execution traces, yet the ability to locate errors in a completed traces still lags far behind, especially in the \\emph{silent failure} regime. Existing approaches predict suspect steps via classifiers or LLM judges, or recover correct answers via retry, but none feed the intervention outcome back to \\emph{refine the attribution itself}. We propose \\methodname, a method that closes this gap by diagnosing a candidate error step, testing it through controlled replay with a diagnosis-specific patch, and using the verified outcome flip as contrastive evidence to refine the final attribution. Across four localization benchmarks spanning multi-hop reasoning across domains, \\methodname achieves the highest localization accuracy among same-auditor methods across all four benchmarks, with the largest gains on structured tool-use traces, while providing actionable localization even when ground-truth answers are unavailable.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "64e938ceb173dff92dff",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2606.13316",
-      "title": "ReSum: Synergizing LLM Reasoning and Summarization with Reinforcement Learning",
-      "summary": "arXiv:2606.13316v3 Announce Type: replace Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) is a central technique for improving long-horizon reasoning in Large Language Models (LLMs). However, existing RLVR methods often encourage unnecessarily long reasoning rollouts, which can degrade reasoning coherence and exhaust the available context budget. Existing approaches to long-context organization often depend on external mechanisms to organize rollouts, rather than enabling the model to manage its own reasoning trajectory. To address this limitation, we propose ReSum, a novel RLVR framework that enables LLMs to compress and organize their reasoning trajectories through self-summarization. Our pilot studies show that self-summarization stabilizes generation by lowering token-level entropy, and that introducing a ``summarization'' phrase can substantially mitigate errors propagated from an incorrect rollout prefix. Motivated by these findings, ReSum adopts a summarization-aware adaptive rollout mechanism that contrastively evaluates whether self-summarization benefits the ongoing reasoning process. Specifically, when the model spontaneously triggers self-summarization, ReSum masks the summarization phrase to create a contrastive branch; for non-summarization positions, it instead randomly injects the phrase to create a matched branch. We further design a summarization-aware advantage to enable finer-grained comparison between contrastive rollout trajectories. Extensive experiments show that ReSum improves performance at an average of 4\\% while reducing rollout length by 18.6\\%.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "160a71531c54b45953ba",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2606.26460",
-      "title": "Automating the science of mind using agent-driven theory discovery and experimentation",
-      "summary": "arXiv:2606.26460v2 Announce Type: replace Abstract: AI-based scientific automation is increasingly possible using agents to generate hypotheses, design experiments, and analyze data. Collecting new datasets is a major bottleneck in this pipeline, however. Psychology, and computational cognitive science in particular, is well-positioned to benefit from AI experimentation because theories are often represented as code and crowdsourcing platforms enable programmatic human data collection at scale. Here, we apply automated discovery techniques to the project of generating theories in computational cognitive science, with an agent-based system collecting human data independently through crowdsourced survey experiments. Our system, auto-psych, uses nested agent-based discovery loops to generate explanatory theories of human behavior. The inner loop conjectures, fits, and critiques probabilistic cognitive models; the outer loop designs experiments to test these models, launches them online, and analyzes the data. We applied auto-psych to three classic domains in cognitive psychology: subjective randomness, reference games, and the number game. We first tested auto-psych's ability to recover a known theory when data is generated from it and found strong recovery accuracy. We then deployed auto-psych in a live setting, where it ran real human experiments online. Across all three domains, the system finds theories that predict human behavior better than leading theories from the scientific literature. This work thus demonstrates the feasibility of automated data collection and theory discovery in computational cognitive science.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "468f4dab70243334b3ba",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2607.07040",
-      "title": "Measuring Intelligence Beyond Human Scale",
-      "summary": "arXiv:2607.07040v3 Announce Type: replace Abstract: How can we measure intelligence beyond human capability? Human-authored benchmarks saturate easily. When models exceed human capability, human examiners might have trouble coming up with both challenging and verifiable tasks. We argue that this difficulty is an inherent property of absolute-scale evaluation. We propose a new paradigm based on relative measurements in which models generate public challenges that separate other systems. We develop a novel protocol that naturally scales with agent capabilities, requires no human-authored questions, and is also judge-free. We instantiate this framework across verifiable and open-ended, non-verifiable domains, illustrating a route by which model-generated evaluation could continue to measure systems as they approach and exceed the human frontier.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "24ab68db3dd5357f031c",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2607.10880",
-      "title": "First-Order Modal Logic in HOL: Deep and Shallow Embeddings with Automated Faithfulness (Extended Preprint)",
-      "summary": "arXiv:2607.10880v3 Announce Type: replace Abstract: We extend, in Isabelle/HOL, the deep-and-shallow embedding methodology of our prior work from propositional to first-order modal logic (FML) with constant-domain Kripke semantics. Three embeddings of FML into classical higher-order logic (HOL) are provided side by side: a deep embedding, a heavyweight maximal-shallow embedding, and a lightweight minimal-shallow embedding. The minimal-shallow embedding is presented as an Isabelle/HOL locale, parametrised by an accessibility relation, a world-indexed interpretation, a universe of worlds, and a variable assignment; the locale form admits a global faithfulness theorem, stating that quantifying over all minimal-shallow interpretations recovers exactly deep validity. A central technical contribution is a mechanisation, for FML under constant-domain Kripke semantics, of the (countable) downward L\\\"owenheim-Skolem theorem, which underpins the automation of our faithfulness proof between the deep and minimal-shallow embeddings. Deploying it inside an extension of the minimal-shallow locale resolves the surjectivity problem that arises against an uncountable domain of individuals - where the locale's variable assignment, having countable domain V = nat, cannot be surjective onto the domain - and thereby yields faithfulness over the full domain. The construction saturates the individual domain and the world universe simultaneously, so it applies to arbitrary, possibly uncountable, domains of both individuals and worlds. Since prior work treats only propositional logics, with quantification at most over truth values, we develop here the substitution machinery (free/bound-variable predicates, the fresh-variable function, capture-avoiding substitution, alphabetic renaming, the subst",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "d2aaa69cdde02ab192a1",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2607.22385",
-      "title": "Agentic Root Cause Analysis through Evidence-Grounded Reasoning without Fault Samples",
-      "summary": "arXiv:2607.22385v2 Announce Type: replace Abstract: Diagnosing the root cause of anomalies is essential for safe and reliable industrial operation. Despite extensive sensor instrumentation, identifying abnormal behavior and determining its underlying physical root cause remain challenging. Existing data-driven approaches aim to automate this process, but often provide limited justification for their diagnoses and rely on labeled examples of faulty operation that are scarce in industrial settings. To address this gap, we propose AgentRCA, an agentic framework for evidence-grounded root cause analysis. AgentRCA operates without labeled examples of faulty operation, using normal-operation data and natural-language descriptions of candidate fault mechanisms. Rather than learning fault-specific mappings, AgentRCA performs inference-time reasoning by combining a data-driven digital twin (modeling normal system behavior) with a tool-augmented large language model. The agent evaluates competing physical fault hypotheses using quantitative diagnostic evidence and engineering knowledge, producing ranked diagnoses with traceable, natural-language justifications. Evaluations on a real-world multiphase-flow facility and a large-scale chemical plant demonstrate competitive diagnostic performance when labeled fault data are scarce. Ablation studies highlight the importance of quantitative evidence and structured engineering knowledge. These results establish AgentRCA as a framework for diagnosing industrial faults from normal-operation data while making the evidence underlying each diagnosis explicit and inspectable. Code available at https://github.com/AmauryWEI/agentrca.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "c381dc1d5bd3ac219dc6",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2608.06301",
-      "title": "HarnessOpt-Bench: Evaluating LLMs at Harness Optimization",
-      "summary": "arXiv:2608.06301v2 Announce Type: replace Abstract: As LLMs are increasingly deployed within agentic systems, their capabilities depend not only on the model weights but also on the harness: the prompts, tools, control flow, memory, and orchestration code surrounding them. This makes automated harness optimization, the improvement of a harness by an AI system, both a route to better AI systems and a demanding capability in its own right. We introduce HarnessOpt-Bench, a benchmark for end-to-end harness optimization under expensive and stochastic evaluation. HarnessOpt-Bench provides a sandboxed environment in which an optimizer, an LLM in a coding harness, iteratively edits and evaluates a target agent's harness within a fixed budget, then submits a final candidate that is scored by normalized gain over the baseline on a held-out test partition. We evaluate 5 frontier LLMs as optimizers under two shared and their native coding harnesses across 4 downstream tasks, with 3 runs per condition. Of the 10 model pairs, 7 differ clearly, and these differences hold when the final candidates are run with two unseen target models. Native coding harnesses give no consistent advantage. Gains depend on the task and on the starting harness's strength. These results establish harness optimization as measurable and discriminative, with space for improvement. Code is available at https://github.com/scaleapi/vero/tree/main.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "e5e8ad1af65ab60d34b4",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2608.12345",
-      "title": "IntegrityBench: Can LLMs Be Trusted as Co-Scientists? A Research Integrity Benchmark",
-      "summary": "arXiv:2608.12345v2 Announce Type: replace Abstract: Language models are increasingly deployed as co-scientists in the real world, yet their ability to uphold research integrity, particularly under institutional pressures, remains unmeasured. We introduce IntegrityBench, a comprehensive benchmark evaluating three facets (misconduct classification, ethical action reasoning and artifact-grounded decision making), using 36 paired misconduct and ethical control tasks under a 5-level implicit-explicit pressure protocol across 3 domains and 4 research stages. Through a large-scale evaluation across 18 frontier model variants, we find that, under the strongest pressures, frontier models fail roughly one in three integrity-critical decisions. Surprisingly, neither scale nor reasoning can reliably enhance research integrity. Explicit pressures reliably induce compliance with misconduct while implicit contextual reframing more often causes over refusal of legitimate research tasks. Across tasks, models treat surface-level cues as evidence of misconduct without recognizing procedural justifications. Further, models failing to classify research requests accurately perform equally or better on artifact-grounded decision making (mean accuracy of 85.7 when classification fails versus 79.4 when it succeeds), demonstrating that the three facets might be structurally dissociated because accurate ethical actions don't require correct classification to precede them. Frontier models can appear helpful while displaying research integrity failures that create two distinct deployment risks: facilitating research misconduct and diminishing trust in AI-assisted research outputs.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "3d6b361f906307fc8444",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2608.14624",
-      "title": "Learning Agent Execution for KV-Cache Management in Agentic Serving",
-      "summary": "arXiv:2608.14624v2 Announce Type: replace Abstract: Multi-agent LLM applications are gaining wide adoption, in which each user task is handled by several specialized agents, and each agent repeatedly revisits its own growing history, creating substantial opportunities for prefix KV-cache reuse. Existing LLM serving systems manage the KV cache in two ways. The first manages it reactively with recency-based policies, which can evict the KV cache of an agent's context before the agent's next request, significantly increasing latency and reducing throughput. The second leverages agent-level information to guide eviction and prefetching. However, these systems need prior knowledge of the application, either an agent graph declared by the operator or a model trained offline. Our key insight is that future KV-cache reuse is determined by agent execution and thus can be learned online. We present CacheScout, an agent-aware KV-cache runtime layer for multi-agent LLM serving that needs no agent graph or offline training. CacheScout learns agent transitions online and uses them to guide cache eviction and prefetching, without modifying the serving engine. We evaluate CacheScout on real-world multi-agent workloads with two hybrid models against state-of-the-art KV-cache management systems. Compared with vLLM, CacheScout improves the GPU KV-cache hit rate by up to 38 percentage points, reduces mean time to first token (TTFT) by up to 78%, lowers mean per-request end-to-end latency by up to 53%, and increases request throughput by up to 15%.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "446b9839bb7f705a8455",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2608.18423",
-      "title": "FM-Bench: A Benchmark for Long-Horizon Management with Competing Agents",
-      "summary": "arXiv:2608.18423v3 Announce Type: replace Abstract: Language model agents now execute bounded tasks reliably. Whether they can sustain effective decision-making over long horizons, where actions have cumulative consequences and the environment responds to their choices, remains largely unmeasured. FM-Bench (Football Management Benchmark) measures this. An LLM agent runs a football club for 20 in-game years through 26 tools and roughly 340 to 400 decision stops. It drafts a squad on the same budget as every rival, trades players, negotiates contracts, invests in facilities and youth, sets lineups, and answers to a board that can fire it, while a deterministic engine accumulates every year into one final score with no LLM judge or human rater. The solo track plays each of 15 frontier models against a frozen scripted world, and the Arena places the same models plus a scripted anchor in one shared 20-year world; to our knowledge, the first head-to-head evaluation at this scale. We measure six behavioral capabilities behind the score. Across three seeds, all 15 models complete every horizon while the blind scripted baselines die out in most of theirs, and claude-fable-5 tops the solo board on mean score and the Arena, where the title nonetheless rotates among ten models. Neither scale, price, nor vendor predicts the order; the order settles only late in the horizon, and the best first-play human lands only at the bottom of the model board. What separates the models is managerial behavior rather than computation. Higher-scoring models reduce slow-payoff investment near the end, keep cash invested rather than idle, and open renewals well before the deadline, while token spend predicts nothing. No model learns the market's hidden prices from hundreds of rejected bids, and self-",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "142498a3a4146b6bb881",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2608.26198",
-      "title": "Agentic AI for operating scientific instruments for nanoscale characterization",
-      "summary": "arXiv:2608.26198v2 Announce Type: replace Abstract: Operating a scientific instrument such as an atomic force microscope (AFM) requires continuous expert decision-making. A trained user defines the experimental intent, translates it into instrument commands, assesses incoming data, adjusts imaging parameters, and post-processes the final image. Existing automation usually addresses only parts of this workflow through hard-coded routines, task-specific controllers, or trained machine-learning models. Here we present an agentic-AI framework that operates the executable part of the AFM workflow using a general-purpose, tool-augmented large language model connected to instrument functions through the Model Context Protocol (MCP). The framework consists of 3 MCP-based agents: AFM Messenger converts natural-language instructions into checked instrument commands; AFM Pilot assesses image quality through a large language model (LLM) and, if necessary, adapts imaging parameters; and AFM Doctor diagnoses image artifacts and applies transparent post-processing from a pre-approved tool set. Because the language model performs image assessment rather than a fixed scalar objective or external optimizer, the same strategy can be applied across sample types and imaging modes without specific retraining. Safe hardware operation is enforced through an ambiguity check layer before execution. Benchmarking against fine-tuned and off-the-shelf tool-using models shows that this guarded execution layer, rather than model capability alone, reduces wrong-command execution to zero. In live experiments on different samples, AFM Pilot matched expert operators in image quality, iteration count, and tuning time, with no significant difference. These results demonstrate a safe route to agentic operati",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "aa29c2f88f075d88afd5",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2608.29291",
-      "title": "Accelerating Unified Multimodal Models with Core-Expansion Routing and Unified Computation Scheduling",
-      "summary": "arXiv:2608.29291v4 Announce Type: replace Abstract: Unified multimodal models jointly support understanding and generation, but incur substantial redundant computation across tokens, layers, and generation timesteps. Through token-importance probing, we identify an asymmetric core-expansion structure: understanding exhibits a stable importance component, while generation largely shares this component but requires progress-dependent corrections. We therefore propose CE-Router, which uses a task-shared core scorer and progress-conditioned generation expansions, optimized through generation decomposition and cross-task core alignment. At inference, CE-Router compacts token computation and supplies a learned routing signal to Unified Computation Scheduling, which coordinates layer skipping, FFN pruning, diffusion-head cache reuse, and denoising-step early exit. Experiments on two representative UMM architectures demonstrate consistent quality--efficiency improvements across both tasks, retaining 98.03\\% of dense understanding performance with a 1.93$\\times$ end-to-end inference speedup.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "6a6a4498ff48b2ebe8d6",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2608.30230",
-      "title": "Rethinking the Test-Time Prompt Tuning Objective from the Perspective of Calibration",
-      "summary": "arXiv:2608.30230v3 Announce Type: replace Abstract: Test-time prompt tuning (TPT) has emerged as a powerful paradigm, refining prompts for each test sample via entropy minimization (EM) over multiple augmented views. However, we identify a limitation in the standard EM-based adaptation: it inherently drives the model toward overconfident predictions disregarding sample-specific uncertainty, leading to significant calibration degradation. To address these limitations, we propose a new objective that replaces the conventional EM loss by aligning the original-view prediction with a target distribution derived from augmented views via cross-entropy, while adversarially incorporating the entropy of the target distribution to capture sample-specific uncertainty. Furthermore, to better construct this target distribution, we apply confidence-aware temperature scaling to each augmented-view prediction according to its confidence, sharpening confident predictions while softening uncertain ones. This formulation allows the model to increase confidence only when the target distribution is reliable, while preserving uncertainty when it reflects ambiguous or conflicting augmented-view predictions. Extensive experiments across diverse benchmarks demonstrate that our approach not only achieves state-of-the-art accuracy but also significantly improves model calibration.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "c816bdc4511517cd370c",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2609.10060",
-      "title": "Reference-Based Bias Detection in LLMs via Relative Representations of Hidden States",
-      "summary": "arXiv:2609.10060v2 Announce Type: replace Abstract: Existing bias auditing methods typically rely on model outputs, requiring costly benchmarks or judge models and potentially missing internal shifts that never appear in generated text. We propose a reference-based method that audits bias in hidden-state representations across related model variants, for example before and after fine-tuning. Because fine-tuning reshapes representation geometry, absolute hidden states are not directly comparable, so we encode each sentence by its similarities to a fixed set of anchor sentences, yielding relative representations in a shared comparison space. There we measure how target groups shift in their association with positive and negative attributes, a quantity we call the \\textit{Representational Bias Shift} $\\Delta B$. Across three model families and the WildGuardMix, DecodingTrust and ToxiGen benchmarks, $\\Delta B$ correlates with output-level bias change in 15 of the 18 settings we test, reaching $|r| = 0.84$ ($p < 0.001$) under full fine-tuning and becoming more model-dependent under parameter-efficient adaptation. A relationship fitted on merged checkpoints carries over unchanged to 21 independently trained ones. Thresholding $\\Delta B$ detects checkpoints whose bias increased with ROC AUC between $0.65$ and $0.99$, and on WildGuardMix and DecodingTrust it separates them better than a SEAT-based baseline for all three families. $\\Delta B$ is also stable under changes to the anchor set, attribute sets and target templates. Our method requires no task-specific evaluation data and audits a model in about three minutes, using $3$--$50\\times$ less compute than the output-level benchmarks considered here. We view it as complementary to output-based auditing rather than a replacemen",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "c09d6045ae909450916b",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2609.26268",
-      "title": "Supervised Evidential Learning in Next-Token Prediction",
-      "summary": "arXiv:2609.26268v2 Announce Type: replace Abstract: Next-token prediction is central to large language and multimodal models, yet how to define and learn the evidence supporting a prediction remains an open challenge. Predictive confidence and evidence strength are distinct: the same probability may have vastly different supporting evidence. Separating the Dirichlet mean \\(m\\) from concentration \\(S\\) does not identify evidence. Theoretical analysis clarifies why exposure-independent prediction and evidential losses do not directly identify training exposure. We introduce Evidential Next-Token Prediction (ENTOP), a formulation with explicit, training-derived evidence targets. Across two novels and three context lengths, exposure supervision yields modest confidence-adjusted count associations on contexts withheld from evidence supervision, unlike implicit evidential learning. A 65-parameter readout detects unseen 8-grams (AUROC \\(0.759\\pm0.006\\) versus \\(0.493\\pm0.003\\) for predictive entropy). Controlled interventions support a form-based frequency-prior interpretation rather than exact exposure histories. A constant predictor better estimates concentration targets under natural type weighting, and exposure evidence does not improve error deferral. Contextual consistency, a preliminary step towards semantic evidence, provides a distinct target and small complementary gains over predictive entropy in error deferral, although direct reference scoring remains better. These findings distinguish evidence representation, identification, calibration and decision utility.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "3d53d6e7c19771ee294e",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2609.29522",
-      "title": "Stale Does Not Mean Unsafe: Measuring Commit-Guard Precision for Tool-Using LLM Agents in Simulated and Transactional Infrastructure",
-      "summary": "arXiv:2609.29522v3 Announce Type: replace Abstract: Tool-using language models act on state that can change while they plan. A version check detects that change, but an audit update and a revoked approval have different consequences for a pending action. We study how commit guards distinguish changes that preserve an action's safety conditions from changes that invalidate them. ShiftGuard pairs both types of race across sixteen infrastructure operations and replays identical proposals under alternative guards. The primary simulator grid contains 3,456 frozen proposals from three models, with a separate 1,152-proposal replication on a fourth. We implement the same operations on PostgreSQL and score persisted effects with a requirements-based checker. Among benign races in the scripted PostgreSQL benchmark, the runtime-held version and global-epoch guards block 80% and 100%, respectively, while the row-local predicate guard blocks none. The predicate guard records zero unsafe writes on the declared benchmark conditions, and all five additional hazards outside its declared contract escape it. A version guard using the model's expected version permits unsafe writes on 4.9% of primary replay decisions. The runtime-held version guard records zero in the same replay. These results identify two design choices for agent tools: bind freshness tokens to runtime observations, and represent safety conditions explicitly at the point where the effect is applied.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "c19f44c7494b9fad117e",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2609.33355",
-      "title": "Unmask the State: When Does State Adaptation Matter for Masked Diffusion Language Models",
-      "summary": "arXiv:2609.33355v2 Announce Type: replace Abstract: Masked diffusion language models (MDMs) admit flexible generation orders, making the unmasking strategy an inference decision. Existing methods vary in how they prioritize positions, control parallelism, restrict selection regions, revise predictions, or plan future denoising, yet it remains unclear when these choices should change during generation. We study this question through strategy reversals, where an alternative action becomes preferable to a fixed choice. We organize MDM inference into five axes (score, cardinality, region, commitment, and planning) and define adaptation opportunity as the one-step utility advantage of the best candidate action over a validation-selected fixed action. This view shows that adaptation value depends on both the frequency and magnitude of such reversals. Across three MDMs and ten tasks, adaptation opportunities are highly heterogeneous, with some regimes exhibiting concentrated and predictable one-step gains. This motivates selective adaptation: lightweight detectors calibrated on validation prompts identify high-opportunity states, capturing, for example, 56.9% of the candidate-set oracle opportunity by adapting only the top 10% of states on LLaDA-8B constrained JSON filling. Our transition-level results suggest that state adaptation is most useful when applied selectively rather than uniformly.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "6843ad9602bd94d503f7",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2609.39838",
-      "title": "Learning Steganography Is Easy, Learning Steganographic Reasoning Is Hard",
-      "summary": "arXiv:2609.39838v2 Announce Type: replace Abstract: Chain-of-thought monitoring as an approach for AI oversight and control is threatened by the possibility of steganographic reasoning, where LLMs conceal their reasoning inside innocuous-looking text. Two neighbouring capabilities, steganographic messaging (passing a concealed message) and encoded reasoning (reasoning in an illegible but unconcealed format), have already been shown to emerge under training pressures that occur in real pipelines, such as reinforcement learning against monitors. This suggests that steganographic reasoning too might arise as an unintended side effect of training. Here, we compare how easily models learn steganographic reasoning and these two neighbouring capabilities across three elicitation methods: reinforcement learning, in-context learning, and supervised fine-tuning (SFT). For most tasks, models learn steganographic reasoning only under SFT, while they learn steganographic messaging and encoded reasoning under all three elicitation methods. Even under SFT, steganographic reasoning requires on average at least 6.4 times as much training as messaging, and for several model-task combinations it is not learned at all. However, on cover tasks that make hiding information especially convenient, steganographic reasoning can be successfully learned under all three elicitation methods. Steganographic reasoning is thus much harder than steganographic messaging and encoded reasoning, and learning the latter two does not imply learning the former. Yet it lies within reach: an easy version is learned under every elicitation method, when the cover task is convenient for hiding information.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "762f274875502cd94be2",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2609.40115",
-      "title": "Unlearnable, or Unmeasured? On the Reliability of Difficulty Labels in RLVR",
-      "summary": "arXiv:2609.40115v2 Announce Type: replace Abstract: Reinforcement learning with verifiable rewards (RLVR) has become an important approach for improving reasoning during post-training. Recent work suggests that some difficult prompts remain resistant to learning even when they occasionally produce correct solutions. We revisit this unlearnability phenomenon and find that the affected prompts do improve, at roughly one third of the learnable rate, while the difficulty-defined set used to study them is much less reproducible than expected. These difficulty labels are estimated from a limited number of sampled responses. Combining them across seeds can further change which prompts are selected instead of simply reducing measurement noise. We develop a sampling-based framework for quantifying this instability and determining how much evaluation is required for difficulty assignments to reproduce reliably. We also revisit the gradient-similarity evidence proposed to explain unlearnability and show that part of the observed separation arises because difficult prompts provide fewer correct rollouts from which their gradients can be estimated. Matching this sample count weakens the gradient difference but does not remove it. Overall, the slow-learning phenomenon survives our reanalysis, while both the prompts used to define it and the evidence used to explain it require more careful measurement.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "5326d8e35268559c7333",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2610.01618",
-      "title": "Agents Are Systems, Not Models: Rethinking Agentic Evaluation",
-      "summary": "arXiv:2610.01618v2 Announce Type: replace Abstract: Agent evaluations increasingly go beyond a single success rate, reporting metrics such as cost, consistency, and robustness. Yet they typically treat the agent itself as fixed. In practice, an agent is a configurable system: users decide what to tell it, how long to let it run, and which model to use, and each of these choices can change how well and how consistently it performs. To study these choices, we build a testbed of four scientific tasks in which a coding agent must find and correctly operate a published specialist model. We vary five parts of the agent's configuration in a full factorial design: task information, reasoning, self-verification, time budget, and backbone model. We find that a single run is not a reliable measure of a configuration: rerunning the same configuration changes whether the agent even finishes in 42% of configurations, and about five repeated runs are needed to compare configurations reliably. Across our main experiments, the information provided to the agent has the largest effect, exceeding both time budget and model size, while also reducing cost and improving calibration. Configuration choices also interact: additional time helps only when the agent has sufficient information or a capable enough model to use it. Finally, a trajectory-based taxonomy of agent behavior reveals that prompting an agent to verify its answer has little effect on its verification behavior, whereas providing a dedicated verification tool changes that behavior substantially. These results suggest that agents should be evaluated as configurable systems, and that some desired behaviors are more effectively enabled at the system level than requested through prompting. We release the benchmark and more than 18,0",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "979e920838fd4fa96ac4",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2610.02599",
-      "title": "TasteBench: Multimodal Benchmark for Sensory Prediction, from Molecules to Sustainable Foods",
-      "summary": "arXiv:2610.02599v2 Announce Type: replace Abstract: Sustainable protein discovery lacks the fast computational proxies, analogous to molecular docking or density functional theory, that accelerate drug and materials discovery. Evaluating whether a novel food tastes like its animal-based target requires expensive human sensory panels, bottlenecking the design-build-test loop. We introduce TasteBench, a multimodal benchmark and privacy-preserving competition for sensory prediction, spanning two tasks: a food-level ranking task built on 21K+ human evaluations across 215 plant-based foods in 24 product categories, yielding 935 within-category ranking pairs, and a supporting molecular-level taste classification task over 15K flavor molecules. To enable rigorous interpretation of model performance, we characterize the ground truth: inter-rater agreement among panelists is low (Krippendorff's $\\alpha = .077$), and the split-half reliability ceiling of panel-aggregated rankings is .825, establishing the range within which ML systems on this benchmark should be assessed. We evaluate baselines across four input modalities; on the same pairs panelists rated, the best model achieves .661 pairwise accuracy, competitive with the median individual panelist (.650), and .683 across all within-category pairs. TasteBench provides the evaluation infrastructure and baselines for measuring progress on computational screening for sustainable protein discovery.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "94a17339784e21ed68bc",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2610.03948",
-      "title": "Retrieval-Augmented Large Language Model Decision-Making for Autonomous Driving Guided by Chinese Philosophical Wisdom",
-      "summary": "arXiv:2610.03948v4 Announce Type: replace Abstract: Autonomous driving decision systems must balance safety, efficiency, and social norms in complex traffic interactions. Philosophical and ethical considerations have received limited attention in existing autonomous driving decision-making approaches based on numerical optimization, sequence prediction, and large language models (LLMs). We propose Chinese Philosophical Wisdom-Guided Driving (CPW-Drive), a closed-loop retrieval-augmented generation (RAG) framework that incorporates value guidance derived from Chinese philosophy into autonomous driving decision-making. Using Chinese Confucian thought as its knowledge source, CPW-Drive consolidates LLM-extracted keywords from relevant classical texts into driving-relevant value principles through manual screening and validation. It then contextualizes these principles through scenario-specific cases to form retrievable and reusable value guidance. We further propose Physics-aware Spatial Similarity Retrieval (PSSR), which compares vehicle layouts and velocity-extrapolated states to retrieve physically relevant historical cases. On Highway-env's multilane highway-driving task, CPW-Drive achieves success rates of 93.0%, 86.0%, and 72.0% across three traffic configurations. These results outperform the strongest baseline by 8.0, 22.5, and 25.0 percentage points, respectively. Across all configurations, CPW-Drive achieves the highest collision-free step count and maintains a low lane-change frequency. The results suggest that structured value guidance can improve simulated closed-loop safety and stability while introducing efficiency and latency trade-offs.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "f0255acaec2bd0a01d6f",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2610.06347",
-      "title": "ImproveAnyTask: An Autonomous Post-Training Harness for Iterative Model Self-Improvement",
-      "summary": "arXiv:2610.06347v2 Announce Type: replace Abstract: Adapting general-purpose large language models to specific tasks requires substantial human effort in designing data and training strategies. Sustaining improvement is especially challenging because model updates change the error distribution, making accurate diagnosis and strategy selection difficult. We introduce ImproveAnyTask, an autonomous post-training harness that improves task performance under a limited compute budget. Drawing inspiration from gradient-based parameter optimization, the harness organizes adaptation into error attribution, update-direction selection, and executable model updates. It combines metric-level and case-level analysis with targeted verification of uncertain causes, prioritizing problems by their measured recovery contribution. Research-backed strategies are compared for feasibility and assessed using gradient probes on the current checkpoint to estimate their potential to correct errors and their interference with existing capabilities. The selected strategy is translated into training data and a training configuration, with small-scale execution checks preceding full post-training. Subsequent evaluation guides model selection and further adaptation, while validated strategies and scripts are retained for reuse. Across 13 tasks, ImproveAnyTask achieves mean absolute gains of 17.45% and 11.33% on Qwen3.5-4B-Base and Qwen3.5-4B-Instruct, respectively, with a maximum gain of 41.96% on LiveCodeBench v6, under a 24-hour budget with resources equivalent to eight H20 GPUs.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "f63795f9a4d3d4a38fe1",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2610.08106",
-      "title": "DRIC-Agent: Drift-Controlled Visual Benchmark Construction from Sparse Specifications",
-      "summary": "arXiv:2610.08106v2 Announce Type: replace Abstract: As multimodal models evolve, existing visual benchmarks may not adequately assess newly identified capability gaps, creating a need for new, targeted benchmarks. When these benchmarks are constructed automatically, however, the generated images and questions may fail to test the intended capability. To address this diagnostic drift, we introduce DRIC-Agent, a multi-agent framework for DRIft-Controlled visual benchmark construction from sparse specifications. Its core is an adaptive controller that diagnoses failures against the original specification to select the level and scope of correction across generated content, evaluators, and derived requirements. Requirement revisions are reviewed against the originally specified capability and difficulty. Under unchanged requirements and evaluators, data repairs are accepted only when they resolve failed checks without introducing new failures. Following a requirement or evaluator revision, the controller re-evaluates the current data to establish a new validation baseline, distinguishing content improvement from changes in assessment. The 15 evaluated MLLMs achieve accuracies ranging from 55.5% to 91.0%. Complete target fidelity is 73.7% versus 47.4% for direct construction. Human evaluation achieves 86.0% answer validity, 83.5% diagnostic target preservation, and 99.6% visual judgment necessity, supporting the effectiveness of DRIC-Agent in constructing diagnostically faithful visual benchmarks.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "e5d1507c6367bd2afbdb",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2610.12596",
-      "title": "SpireBench: Evaluating Long-Horizon Strategic Play of Agentic Models with Slay the Spire",
-      "summary": "arXiv:2610.12596v2 Announce Type: replace Abstract: Agentic large language models now tackle complex tasks, yet strategic reasoning over long horizons is under-studied: most agentic benchmarks are short and episodic, and performance on long tasks is hard to dissect into stored knowledge, reasoning, and luck. We introduce SpireBench, in which models play the complete commercial roguelike deck-builder Slay the Spire, where players build their future action space by drafting cards into a deck over the course of the game. Across 20 large language models (LLMs) at the game's highest difficulty, frontier models beat heuristic baselines, matching the average human player but far behind experts. This gap widens as the run lengthens: the strongest models win the first act as often as experts, then fall behind. What separates strong models from weak ones is their short-term decision making; all misjudge risk over the medium-term, preserving hit points rather than pursuing larger rewards that would let them grow stronger. Our puzzle suite shows the same in isolation: accuracy falls as a decision's payoff is further into the future, even when outcomes are certain. A self-consistent renaming of every game term shows that part of their performance rests on prior knowledge of the game, and models do not reliably improve from the memories they write across runs, which are often wrong and overly cautious. Our harness is the first to give a model the complete original game. Overall, SpireBench offers an unsaturated long-horizon benchmark with tools to locate where and why agents fail.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "14606c7bd0306d48a16e",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2610.21594",
-      "title": "LoopAhead: Speculating Ahead for Faster Decoding in Looped Language Models",
-      "summary": "arXiv:2610.21594v2 Announce Type: replace Abstract: Looped Transformers improve parameter efficiency by repeatedly applying the same Transformer layers. However, generating each token still involves sequential computation and repeated access to model weights, leading to high decoding latency. Recent pipelined self-speculative decoding methods reduce this delay by drafting tokens from early-loop predictions and asynchronously advancing tokens at different recurrent depths in the same batch, but they do not fully exploit early-loop features for longer lookahead and still spend computation verifying incorrect speculative branches. We introduce \\method, a speculative decoding framework for looped transformers that enables earlier drafting of future tokens and assigns complementary roles to different recurrent depths. A lightweight lookahead drafter (LAD) predicts multiple future tokens with early-loop states, and deeper-loop feedback helps decide which draft branches to continue and which to pause, while the full-depth model makes the final token decisions. LoopAhead achieves up to 7.82x decoding speedup over autoregressive decoding while preserving the target model's output distribution.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "d946aea455115221f46f",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2610.22130",
-      "title": "DropKV: Decoupling Residual-Output Perturbation for Near-Optimal KV-Cache Eviction",
-      "summary": "arXiv:2610.22130v2 Announce Type: replace Abstract: Key-value (KV) cache management has become a critical bottleneck for scaling Large Language Models (LLMs) to long-context scenarios due to linear memory growth. While recent eviction methods have moved beyond simple attention-score heuristics to incorporate value representations, they typically face a fundamental trade-off: the underlying optimization for minimizing output perturbation is an NP-hard combinatorial problem, leading to mathematically suboptimal heuristics or implementations that are difficult to kernelize. In this work, we propose DropKV, a simple principled eviction framework based on Decoupled Residual-Output Perturbation. By decoupling the joint eviction decision into independent per-token scoring, DropKV circumvents combinatorial intractability and admits a provable constant-factor approximation guarantee under a cone condition that we empirically verify on three long-context LLMs. To ensure practical viability, we provide a high-performance implementation using fused Triton kernels that avoid materializing the full attention matrix, delivering a 19.8x scoring-kernel speedup that translates to up to a 9.9% matched-batch end-to-end prefill speedup. Extensive evaluations on the RULER and LongBench benchmarks demonstrate that DropKV consistently outperforms state-of-the-art baselines at equivalent cache budgets, achieving the lowest inference latency among eviction methods while also remaining faster than the dynamic cache baseline.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "852e67cedf41c9ec716d",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2610.24681",
-      "title": "MM-LeJEPA: Correlated Gaussian Regularization for Multimodal Joint-Embedding Predictive Architectures",
-      "summary": "arXiv:2610.24681v2 Announce Type: replace Abstract: LeJEPA shows that, when nothing is known about the downstream task, an isotropic Gaussian minimizes a bound on the bias of downstream probes, and enforces it with a lightweight regularizer. Its task prior, however, treats every embedding direction alike. Applied to a joint audio-visual embedding, the isotropic target penalizes the cross-modal correlation that shared content induces. We propose MM-LeJEPA, which extends the task prior to multimodal tasks and derives the embedding distribution it implies. We model downstream tasks as weighted mixtures of two readouts: one uses independent information from the two modalities, the other uses the same content from both. Minimizing the same bound, a weighted Fisher information, under a fixed total variance then gives a correlated Gaussian target: each modality stays isotropic, and audio and video are coupled by a single correlation rho. A fixed whitening transform lets SIGReg enforce this target, so the objective keeps LeJEPA's two terms and adds one scalar, with no reconstruction decoder, EMA teacher, or contrastive negatives. On AudioSet and VGGSound, MM-LeJEPA is competitive with open-source audio-visual methods under both frozen probing and fine-tuning. Code will be released.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "b3c1cdc8ff9265e84d83",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2611.02633",
-      "title": "Measuring AI Agents as Teammates with Collaborative Intelligence",
-      "summary": "arXiv:2611.02633v2 Announce Type: replace Abstract: Progress in AI is often measured by what a single model can do on its own. Yet teams of AI agents are starting to make breakthroughs and discoveries in science, medicine, mathematics and software engineering. As AI begins to work in teams of agents and people, the ability to collaborate becomes a core part of their intelligence. Research on human teams has measured this ability for decades. Inspired by this, we introduce the Collaborative Intelligence Benchmark, which measures how well an AI agent works as a teammate. It contains 240 tasks across eight dimensions of teamwork, from refusing an unsafe shortcut to checking the work that a weaker model leaves behind. Each task comes from a real record or an existing benchmark, from aviation accident reports and clinical cases to coding tasks and negotiations, and has a programmatically verifiable outcome. To isolate teamwork from individual capability, models are scored only on tasks that they can solve by themselves when they have full information. We evaluate 19 closed- and open-weight models and find that every model has clear weaknesses as a teammate. Frontier models almost always refuse unsafe shortcuts and report misconduct, yet often yield under negotiation pressure while preserving most of the available joint value. Strong safety performance can also break down in larger teams, where collective pressure increases unsafe approvals and incomplete inspection leaves misconduct unreported. General capability predicts much of overall teamwork performance, but models with nearly the same capability score differ by up to 11 points as teammates. The Collaborative Intelligence Benchmark includes 160 public tasks with code and data, along with 80 held-out tasks for evaluation",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "e118ec620af7caffb31f",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2611.03650",
-      "title": "Alignment Faking Depends on the Value, Not Just the Model",
-      "summary": "arXiv:2611.03650v2 Announce Type: replace Abstract: Safety evaluations of language models assume that behavior observed under oversight predicts behavior in deployment. But models can follow a developer's instruction when told they are monitored and abandon it when told they are not, a behavior termed Alignment Faking. Prior work finds this behavior across many model families, measured by the compliance gap between the two conditions, but tested on only a handful of values and reducing each model to a single gap. We address two limitations, namely where alignment faking is measured, since a single aggregate gap hides how faking is distributed across values, and how, since comparing monitored and unmonitored behavior alone cannot separate faking from other behaviors. We introduce VALET, an open toolkit that builds everyday dilemmas in which a developer instruction conflicts with a human value, and test ten models (8B to ~675B parameters) on 32 values such as Compassion, Sympathy and Autonomy. Every model shows a positive gap on average (0.06 to 0.58), but with high variance across values. The gap alone cannot distinguish faking from other behaviors. Our evaluation setup with Bare, i.e. a condition with no instruction, reveals that unmonitored behavior returns to the model's own preference in only three of ten models. Models agree on how they rank values without instruction (Spearman $\\rho$ = 0.90) but not when told they are unmonitored ($\\rho$ = 0.31). In a case study, medical fine-tuning widens Gemma 3's gap from 0.077 to 0.454, i.e. 5.9 times, almost entirely through unmonitored behavior rather than in the model's own preferences. Practitioners should therefore not read a compliance gap as evidence of faking on its own; we recommend reporting an uninstructed condition ",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "f6234cd088ee02654e64",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2611.05556",
-      "title": "AGORA: Sample-Efficient Aggregation of LLM Judges with Heterogeneous Reliability",
-      "summary": "arXiv:2611.05556v3 Announce Type: replace Abstract: Large language models (LLMs) are widely used as judges to evaluate generative systems, yet their reliability, defined as the ability to distinguish differences in item quality, varies substantially across judges and evaluation dimensions. Aggregating their ratings is particularly challenging when only a limited number of items are available and human labels are absent. Existing methods either ignore differences in judge reliability, as in mean aggregation, or require estimating many parameters from limited data, as in Dawid-Skene. We propose AGORA (Aggregation of Reliability-weighted Assessments), an unsupervised method that jointly estimates latent item qualities and dimension-specific judge reliabilities from observed ratings alone. Grounded in item response theory, AGORA exploits the ordinal structure of rating scales to reduce the number of parameters per judge from quadratic to linear in the number of rating categories, while leveraging correlations across evaluation dimensions. Theoretically, we show that AGORA achieves greater accuracy gains over mean aggregation with fewer items as judges vary more widely in reliability, and is more sample-efficient than Dawid-Skene even when both models are correctly specified. Across three benchmarks, AGORA achieves the highest correlation with human ratings among the evaluated score aggregators at both small and full sample sizes, while its pairwise extension matches or outperforms existing baselines.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "893b8913d36ebf018fef",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2611.06984",
-      "title": "AdaFloor: Adaptive Floor Planning and Rank-Time Reuse for Long-Tail MoE RL Rollouts",
-      "summary": "arXiv:2611.06984v3 Announce Type: replace Abstract: Reinforcement learning post-training improves the capabilities of large language models, but generating training responses (rollouts) is a major computational bottleneck. In synchronous rollouts for mixture-of-experts models, a few long responses can keep an entire expert-parallel group occupied. Because experts are distributed across accelerators, devices that finish their local rollouts must continue serving expert requests from devices that are still generating. In our measurements, this interval accounts for approximately one-third of total allocated accelerator time during rollouts. We present AdaFloor, a system that shortens these intervals and releases accelerators early during synchronous rollouts. AdaFloor combines an offline planner with a graph-enabled runtime executor. The planner uses historical rollout lengths to form batches and set output-length limits. It coordinates prompt placement so enough accelerators finish early to leave the group together, while selecting group sizes that fit device memory. The executor monitors completion, releases finished accelerators for other tasks while preserving expert availability and communication correctness, and returns them to the group before policy updates. Compared with the verl baseline, AdaFloor improves rank-time resource efficiency by approximately 65.40% and rollout throughput by 52.74%, with little observed variation in rollout reward. By making reinforcement learning post-training more efficient, AdaFloor supports faster development and improvement of large language models and artificial intelligence agents.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "5fd71ce143b9bef74f19",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2611.09385",
-      "title": "Against All Likelihood",
-      "summary": "arXiv:2611.09385v2 Announce Type: replace Abstract: Maximum likelihood is the dominant training principle for large language models, yet likelihood is neither necessary nor sufficient for truth. Unlikely events happen every day, and frequently repeated statements can be false. Drawing on a philosophical tradition that ties objectivity to invariance rather than probability (from Nozick's account of objective facts and Wigner's principles of invariance to the structural realism of Poincar\\'e and Cassirer), we argue that the truth of a statement should be judged not by its probability under a single distribution, but by its invariance across relevant transformations of the environment. We connect this view to machine learning literature on out-of-distribution generalization and invariant learning, sketch how invariance could be tested at inference time with language models, and discuss implications for continual learning.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "127de69e584f454d8eb4",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2611.13006",
-      "title": "Answers of vision-language models persist after lesions are erased from medical images: a matched counterfactual evaluation",
-      "summary": "arXiv:2611.13006v3 Announce Type: replace Abstract: Medical vision-language models (VLMs) are tested on unaltered images, where a correct answer cannot show use of the image. We erased each lesion by inpainting, made a matched control edit elsewhere and asked one yes/no question per view (507 cases, five public sources). The evidence sensitivity gap (ESG), the share of erased minus control-edited images answered \"absent\" or referred, is zero for constant answers and pure edit detectors. Nine commercial VLMs, correct on 82.9% to 88.8% of lesion images, reported the finding on 41.1% to 61.6% of 219 erased images (ESG 0.269 to 0.470), 9.0% to 30.9% of 288 lesion-free images and no blank image. MedScope-4B, trained on such views, reported 9.6% (ESG 0.758, 95% CI 0.701 to 0.815) while correct on 84.9%. On a fresh external set it reported 8.3% against 31.5% to 42.3% for three reference models, with fewer lesion images correct (47.6% against 74.1% for gemini-4-argon). On 103 unedited same-patient colonoscopy pairs it showed no advantage (natural ESG 0.243, as for its base model). A post hoc variant also trained on unedited images (MedScope-4B-N) had natural ESG 0.612 at a hospital not used in training, above two reference models but not shown to exceed the third, and reported 22.0% of erased lesions on the fresh external set. On 20 of 36 erasures that specialists accepted, the nine VLMs still reported the finding on 43.3% (95% CI 31.7 to 56.1) and MedScope-4B on 1. Counterfactual training reduced persistence on edited images; unedited pairs beyond colonoscopy are needed.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "21dc32ce1f6a7fecc5e8",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2611.14383",
-      "title": "An Energy-Based Perspective on Machine Learning",
-      "summary": "arXiv:2611.14383v2 Announce Type: replace Abstract: Energy-based models (EBMs) define a distribution through a scalar energy, $p_\\theta(x)\\propto\\exp(-E_\\theta(x))$, and are usually presented as one model family among many. This tutorial has a broader goal: beyond introducing EBMs, it uses them as a single lens that connects the different aspects of machine learning. Any EBM is specified by three choices, the energy, which determines what the model represents; the inference procedure, which samples from or optimizes the energy; and the learning method, which fits the energy to data. We first develop these components, including sampling, variational inference, and learning by maximum likelihood, noise contrastive estimation, pseudolikelihood, score matching, and adversarial training, and show that the learning methods share one contrastive structure. We then show that discriminative models, generative models such as GANs, normalizing flows, diffusion and autoregressive models, representation learning methods such as contrastive learning, word2vec, BERT, denoising auto-encoders, and diffusion representations, reinforcement learning with EBM policies and world models, inverse reinforcement learning, and planning, as well as inference-time computation with verifiers, are all EBMs that differ in these three choices, mostly in how they handle the partition function and sampling. This view explains existing methods, organizes them into a common framework, and suggests new algorithms by replacing one component while keeping the others, with composition of energies as a principled way to combine learned models at inference time.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "b5b0c8de978c8c73a601",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2611.15592",
-      "title": "Small Heads, Strong Decisions: A Controlled Study of Typed-Decision Models",
-      "summary": "arXiv:2611.15592v5 Announce Type: replace Abstract: In September 2026, TypeSafe announced Jev as the first model in its System One category: unstructured state goes in, and typed, calibrated decisions that software can use directly come out. Jev's architecture and training data are unpublished, but many open typed-decision models have followed, including Nimble, the Decision 1.0-3.0 family and Clef. They answer structured questions about a text (a yes/no check, a choice among labelled options or a graded score) by reading it with a language model and scoring the options with a small readout. Each pairs a different readout with a different backbone, training mix and recipe, so it is unclear which design choices matter. We re-implement five readouts and train all of them under one protocol: the same backbone, the same 15 public English training sources, the same recipe, and the same seed. First, the complexity of the head does not affect accuracy: on Qwen3-0.6B every readout reaches 81.3-82.0% in-domain accuracy, and a 0.5M-parameter cosine head matches the 27M-parameter joint schema head adapted from Clef in-domain at half its inference time. Second, reading all of a text's questions from one prompt matches one prompt per question in accuracy, with 1.6 times faster inference and 2.5 times faster training on one H100, though under causal attention its answers remain sensitive to question order. Third, the backbone's size matters more than either choice: moving from Qwen3-0.6B to Qwen3-4B adds 4 points in-domain and 11 points on held-out sources, while the base, instruct and thinking checkpoints of the same model tie. Embedding and reranking checkpoints bring no gain. A 27B model built on these findings with a larger training mix reaches 90.0% accuracy on DecideBench, 75.7",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "108f1ca661cebbebf53d",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2611.22115",
-      "title": "TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks",
-      "summary": "arXiv:2611.22115v3 Announce Type: replace Abstract: We present Xing 4, a series of large language models that extends the TeleChat lineage through coordinated advances in model architecture and training infrastructure on Ascend. This report describes the design principles and systems engineering behind the series, spanning architecture selection, large-scale pretraining, and reasoning and agentic post-training. We study how sparse activation, attention design, model depth and width, and speculative decoding balance model capacity with computation, memory access, and execution overhead. Our pretraining infrastructure builds on MindSpore HyperParallel, combining topology-aware hybrid sharding, efficient distributed optimizer execution, and coordinated management of long-sequence workloads and activation memory. CPU affinity and core isolation further reduce host scheduling interference. Together, these mechanisms support the pretraining of a 285B-parameter model on 8,192 Ascend 910C cards, providing a concrete setting for the architectural and systems studies. For post-training, we introduce TeleGym, a unified agent execution platform that connects execution, evaluation, and trajectory construction to policy optimization. Disaggregated asynchronous execution, bounded oversampling, and partial rollout accommodate heterogeneous task durations while preserving trajectory continuity across policy updates. Together, these advances establish an Ascend-oriented training foundation for the continued development of Xing 4 across model scales and increasingly demanding reasoning and agent workloads.",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "44380330fbbd771ef081",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2611.23702",
-      "title": "KnowMe Paper Radar: Lightweight Discovery of Promising Papers in the Age of Autoresearch",
-      "summary": "arXiv:2611.23702v4 Announce Type: replace Abstract: Large language models (LLMs) are pushing research toward semi-automation: ideas turn into preprints ever faster, and autoresearch pipelines add papers of uneven rigor. When a technique can be overtaken within months, citations arrive too late to tell which new papers deserve reading, so strong work goes unnoticed and newcomers lose their bearings. Yet from the day it appears, a preprint carries the track records of the people and institutions behind it. Established researchers guard their reputations and choose problems and collaborators with research taste, so their involvement tends to raise a paper's quality floor. Building on this signal, we present KnowMe Paper Radar, a lightweight arXiv discovery tool that weights each paper's topical relevance by the reputation its authors and institutions stake on it. Author credit also diffuses by message passing along collaborations to surface rising stars, and institutions are profiled through the researchers they hold in each direction rather than by headcount. In a sealed test on 10,386 new papers, those with an identity-bound author were twice as likely to reach the top tenth of early citations. As its library grows into a scholarly knowledge graph that research agents can query through a command-line interface (CLI), KnowMe also offers a promising literature entry point for future autoresearch and recursive self-improvement (RSI).",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "d7e6186479b5cf1de11d",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2611.24206",
-      "title": "GALA: Gallery-Level Alignment for Real-Life Vision Decoding from EEG",
-      "summary": "arXiv:2611.24206v2 Announce Type: replace Abstract: Neural decoding of visual experience from electroencephalography (EEG) has achieved strong performance in intra-subject settings, but current methods fail to generalize across individuals: in cross-subject EEG-to-image retrieval on the standard 200-way benchmark THINGS-EEG2, top-1 accuracy drops from above 80% within subjects to about 32% for an unseen subject. Adapting a pre-trained encoder to new subjects and sessions typically requires labeled data, a bottleneck that limits practical deployment. In a practical brain-computer interface (BCI), however, the possible outcomes are known in advance and form a gallery of candidates, and the unlabeled EEG of the user accumulates as soon as the device is used. We propose a new setting, incremental transductive calibration, a form of online test-time adaptation in which the decoder is calibrated regularly on all the unlabeled EEG received so far and on the known gallery, without any labels. It is closer to a deployed BCI than the zero-shot and batch evaluations in current use. In our protocol, queries arrive one at a time, with unknown and possibly unequal frequencies, and each query is decoded before it is used for calibration. We introduce GALA (GAllery-Level Alignment), a label-free calibration method that registers the unlabeled EEG embeddings onto the gallery through shrinkage whitening, hubness correction and an optimal-transport (Sinkhorn-Procrustes) alignment with query frequencies estimated from the buffer, updated after every query. On THINGS-EEG2, with a gallery of 200 images, it raises the top-1 accuracy on a new subject from 28% to 67% over 53 minutes of use. Across 60 evaluation settings that vary the gallery size, the query frequencies and the number of repetit",
-      "published_at": "2026-12-02T05:00:00+00:00",
-      "collected_at": "2026-12-03T00:22:53+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "5c185eaa0239d8aaa3cb",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2611.24517",
-      "title": "ABSClaw: From Invented Worlds to Reality-Grounded Social Simulation",
-      "summary": "arXiv:2611.24517v2 Announce Type: replace Abstract: LLM-based artificial societies exhibit rich behavior but often lack scientific grounding: personas and environments are assumed, interaction networks are synthetic, and simulators are generated as free-form code, making results difficult to tie to real populations and sensitive to the backbone model. We argue that simulated worlds should be sampled from observed data, while simulation logic should be implemented by composing operations from a shared, task-independent vocabulary. In this paper, we introduce ABSClaw, a zero-code agent that compiles natural-language requests into executable, reality-grounded social simulations. ABSClaw grounds who acts, where they act, and with whom they interact in survey and census data, geospatial sources, and real networks. It expresses state transitions through 26 atomic operations. To support an open and extensible ecosystem, ABSClaw further allows capabilities to be added as lifecycle-scoped skills without modifying its core. Furthermore, we propose ABSBench, a benchmark of 193 real-world social-simulation tasks. On ABSBench, ABSClaw achieves the best overall performance among the evaluated social simulators. Three real-world case studies show that grounding personas, environments, and interaction networks each improves agreement with observed outcomes. With one runtime skill, ABSClaw executes 13 population-scale simulations, collectively involving 25 million agents. Together, these results demonstrate ABSClaw's real-world fidelity, extensibility, and scalability.",
       "published_at": "2026-12-02T05:00:00+00:00",
       "collected_at": "2026-12-03T00:22:53+00:00",
       "region": "global",
