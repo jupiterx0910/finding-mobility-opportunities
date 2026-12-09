@@ -1,53 +1,52 @@
 {
   "schema_version": "1.0",
-  "started_at": "2026-12-08T13:08:43+00:00",
-  "finished_at": "2026-12-08T13:08:47+00:00",
+  "started_at": "2026-12-09T14:45:12+00:00",
+  "finished_at": "2026-12-09T14:45:16+00:00",
   "sources_configured": 5,
-  "sources_succeeded": 4,
-  "sources_failed": 1,
-  "items_new_this_run": 496,
+  "sources_succeeded": 5,
+  "sources_failed": 0,
+  "items_new_this_run": 741,
   "items_retained": 1200,
   "results": [
     {
       "source_id": "arxiv-cs-ai-rss",
       "source_name": "arXiv RSS — Artificial Intelligence research",
-      "status": "failed",
-      "items_seen": 0,
-      "items_new": 0,
-      "duration_ms": 203,
-      "error": "no element found: line 9110, column 494"
+      "status": "success",
+      "items_seen": 474,
+      "items_new": 465,
+      "duration_ms": 181
     },
     {
       "source_id": "arxiv-cs-ro-rss",
       "source_name": "arXiv RSS — Robotics research",
       "status": "success",
-      "items_seen": 335,
-      "items_new": 331,
-      "duration_ms": 65
+      "items_seen": 165,
+      "items_new": 154,
+      "duration_ms": 23
     },
     {
       "source_id": "google-news-ai-enterprise",
       "source_name": "Google News RSS — enterprise AI adoption",
       "status": "success",
       "items_seen": 100,
-      "items_new": 79,
-      "duration_ms": 499
+      "items_new": 59,
+      "duration_ms": 464
     },
     {
       "source_id": "google-news-robotics",
       "source_name": "Google News RSS — industrial robotics and humanoid robots",
       "status": "success",
       "items_seen": 100,
-      "items_new": 50,
-      "duration_ms": 435
+      "items_new": 29,
+      "duration_ms": 501
     },
     {
       "source_id": "google-news-crossborder",
       "source_name": "Google News RSS — cross-border trade and export services",
       "status": "success",
-      "items_seen": 58,
-      "items_new": 36,
-      "duration_ms": 419
+      "items_seen": 60,
+      "items_new": 34,
+      "duration_ms": 381
     }
   ]
 }
