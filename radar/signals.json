@@ -1,9 +1,644 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-12-11T18:04:16+00:00",
+  "as_of": "2026-12-12T16:50:50+00:00",
   "purpose": "Collected public signals for later research. These are unverified leads, not validated opportunities.",
   "signal_count": 1200,
   "signals": [
+    {
+      "id": "8db485190f78c3bd2661",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3c1RE9iRFUyamk5c2xYYS1oSVcyRUhVT0hUVGpIeUNBQXBpaGNwU3Roc1NTTm82YU84bUhmOVBkSXl5bmQ1ME5sa2thREM4QjNXUjdOS2RYUld1OVlMdTNONUxMQ3MtVkcwTXpnalRiSVNRSXY0enZQVVd6ZFltUXRQT2tnS3BvTkw5eGo3NjFXOWNfbmNXNzFpamYtXzZFb2toWlFkVFRJMkcxazBzeA?oc=5",
+      "title": "Rezig highlights potential to develop trade, logistics hub - وكالة الأنباء الجزائرية",
+      "summary": "Rezig highlights potential to develop trade, logistics hub &nbsp;&nbsp; وكالة الأنباء الجزائرية",
+      "published_at": "2026-12-12T16:23:00+00:00",
+      "collected_at": "2026-12-12T16:50:50+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "7ccd9563bb2632d31497",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkZ6NDZuYWVBeUh5YVlTaW05ZlJfNUdzbmRUcGlpRlNlaGZjRjVXRVgwclI2OEcyZXpyMm5rcDNIWGkxUWUyZWdSVGpCYTY2ZDNNSC1pUHdpVFhLREhsSWxEbUlpYmo4U2RQbk1RNUpPTWRnOEhTTFNWaWc5VkNSdy1tLUl6cVJaSlNWVzE4NUVMSXR0M3FrRGIzVWtiakJQQlE?oc=5",
+      "title": "Lucid Veteran Leaves for Tesla to Work on Optimus Humanoid Robot - Electric Vehicles",
+      "summary": "Lucid Veteran Leaves for Tesla to Work on Optimus Humanoid Robot &nbsp;&nbsp; Electric Vehicles",
+      "published_at": "2026-12-12T13:28:00+00:00",
+      "collected_at": "2026-12-12T16:50:49+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "11174ceeaaf046702d37",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5lRGlYNjd3Y0cwN1BqOXNhOTNYdG5GS3R1aDBvN01Ibm5iaGdaYjkzYnJFV3R4NFlZdXJHNjdWN29DTTc0YUY4aWZCSG1DZw?oc=5",
+      "title": "Jordan’s European Opportunity: Turning USD 15 Billion in Investment Potential into Export Growth - Ammon News",
+      "summary": "Jordan’s European Opportunity: Turning USD 15 Billion in Investment Potential into Export Growth &nbsp;&nbsp; Ammon News",
+      "published_at": "2026-12-12T09:32:40+00:00",
+      "collected_at": "2026-12-12T16:50:50+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "20aff13af1d2aff13558",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbGhDWVZlQ2c4S2JoTlRNbWJvMUxOZ191UTZ0WWI0Uk5KTWhoelhjNl9QdVRzV0dlR2lYUGlsYUZWVEhwWHRubVRuM3VsbVl6MWxSMHNxQlZURWU4eVp3Tk1VamNxbGRDQ3dXeGN2WVJ6VjdtR1BRbjJZSi11djRsVjZ0WGhhRXVJM0g5MjBWWWlkd3FoS2c?oc=5",
+      "title": "Will AI Agents Ever Pay in Bitcoin? Brian Armstrong's Case vs. Coinbase's Data - Yahoo Finance",
+      "summary": "Will AI Agents Ever Pay in Bitcoin? Brian Armstrong's Case vs. Coinbase's Data &nbsp;&nbsp; Yahoo Finance",
+      "published_at": "2026-12-12T08:16:15+00:00",
+      "collected_at": "2026-12-12T16:50:48+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "beeab6f28dd104eaf0d5",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZzFaTjY5ZG1UbEQ2Uk1NZjFjTlhZclkzenQ2UTJweEc4c1ZTalU1T19xYmZFOC0wSHQwb29aRTg0RDJYSDlQR3dVUzNfX0Rsa20yay1pZjVLUUY4QXpKMUhQMnNuazVtMXZJVEhGRVI1c0pjd0RDSGJ4WE1rNUVTZnBsNFFQOUZRV05McExHT2pfeWFRN2lfN0FqTUcwekh1Slp3U0I5bGJfdG1UdXhNTFpyQmtRRlB5dUE?oc=5",
+      "title": "India Within the Global Trade Structure: Identifying Export Diversification Pathways - orfonline.org",
+      "summary": "India Within the Global Trade Structure: Identifying Export Diversification Pathways &nbsp;&nbsp; orfonline.org",
+      "published_at": "2026-12-12T06:31:59+00:00",
+      "collected_at": "2026-12-12T16:50:50+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "5543508f60b20964dace",
+      "source_id": "arxiv-cs-ai-rss",
+      "source_name": "arXiv RSS — Artificial Intelligence research",
+      "source_type": "rss",
+      "source_url": "https://rss.arxiv.org/rss/cs.AI",
+      "url": "https://arxiv.org/abs/2612.12308",
+      "title": "Benchmarks as Measurement Instruments: Quantifying Signal and Noise for More Efficient AI Evaluations Under Distribution Shift",
+      "summary": "arXiv:2612.12308v2 Announce Type: replace Abstract: AI evaluations increasingly inform model comparisons, deployment decisions, and governance, yet their scores are often interpreted without establishing how reliably they support those conclusions. We formulate evaluation reliability as a measurement problem and use Generalizability Theory to decompose variation into model signal and measurement error. We provide tooling to distinguish reliability for model comparisons from dependability of absolute performance on new, similar tasks, allowing practitioners to assess whether an evaluation can support an intended conclusion, how many tasks are needed, and whether additional effort should go toward more tasks, repeated runs, improved judging, or other evaluation conditions. Across 127 benchmarks, we find that reliability varies substantially with evaluation design and model population. In particular, reliability frequently declines as models improve and top-performing systems become more similar: among benchmarks with sufficient models, only 44% achieve $G\\geq0.9$ for comparisons among the top ten models. We also show that reliable aggregate rankings can provide much weaker evidence about performance over small numbers of future, similar tasks. Finally, we derive a signal-informed item selector for the many-item, few-model regime common in AI evaluation. When selecting only 10% of benchmark items using weaker models and applying them to stronger ones, it improves relative reliability over random selection in 46 of 51 settings, showing how evaluation cost can be reduced while preserving more reliable model comparisons.",
+      "published_at": "2026-12-12T05:00:00+00:00",
+      "collected_at": "2026-12-12T16:50:47+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "agents",
+        "research"
+      ],
+      "reliability_tier": "primary_research",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "13d0244e424ec8757028",
+      "source_id": "arxiv-cs-ai-rss",
+      "source_name": "arXiv RSS — Artificial Intelligence research",
+      "source_type": "rss",
+      "source_url": "https://rss.arxiv.org/rss/cs.AI",
+      "url": "https://arxiv.org/abs/2612.12704",
+      "title": "Adaptive Contextual Calibration for Demonstration Shortcuts in In-Context Learning",
+      "summary": "arXiv:2612.12704v2 Announce Type: replace Abstract: The emergence of In-Context Learning (ICL) has enabled Large Language Models (LLMs) to fully exploit their few-shot reasoning capabilities. However, ICL remains highly sensitive to contextual variations, resulting in biased and unstable predictions. To mitigate these issues, existing calibration methods stabilize the marginal label distribution of LLMs to enhance prediction reliability and confidence. Yet, these approaches commonly rely on fixed templates or static prior probabilities, limiting their adaptability to complex or diverse prompts and often leading to performance degradation in diverse scenarios. To overcome these limitations, this work proposes an Adaptive Contextual Calibration (ACC) framework that leverages a lightweight neural network to approximate the calibration process, effectively transforming calibration into a black-box forward computation. ACC employs multi-granularity sliding-window partitioning to extract multi-scale probability distributions, which are integrated with the original prediction patterns to fit gold labels and learn an optimal calibration strategy. We develop a theoretical analysis to demonstrate that ACC has a tighter theoretical error bound compared to other calibration methods, and extensive experiments demonstrate that ACC establishes state-of-the-art performance across a range of LLMs and calibration benchmarks.",
+      "published_at": "2026-12-12T05:00:00+00:00",
+      "collected_at": "2026-12-12T16:50:47+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "agents",
+        "research"
+      ],
+      "reliability_tier": "primary_research",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "a9644677d862a5fd35fa",
+      "source_id": "arxiv-cs-ai-rss",
+      "source_name": "arXiv RSS — Artificial Intelligence research",
+      "source_type": "rss",
+      "source_url": "https://rss.arxiv.org/rss/cs.AI",
+      "url": "https://arxiv.org/abs/2612.13060",
+      "title": "Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning",
+      "summary": "arXiv:2612.13060v2 Announce Type: replace Abstract: For autonomous robots to operate effectively in dynamic and social environments, they must possess an understanding of their physical capabilities and the objects they can interact with, to determine which action possibilities they afford (affordances). While ontologies provide an interpretable foundation for knowledge representation in robotics, existing approaches often struggle to combine low-level hardware descriptions with high-level multi-agent reasoning and human-understandable explainability. In this paper, we present a consolidated view of previous contributions that together form a neurosymbolic framework integrating hardware grounding, formal Description Logic reasoning, and explanation verbalization into an end-to-end affordance pipeline. First, raw robot hardware descriptions are automatically abstracted through an Large Language Model (LLM)-guided pipeline into a populated knowledge graph to capture embodiment morphology. Second, cascaded ontological rules and matching patterns infer single-agent functional affordances and multi-agent cooperative affordances. Third, to bridge formal logic with human operators, we leverage LLMs to translate raw Web Ontology Language (OWL) justification traces into fluent natural language explanations. By unifying hardware-grounded semantic models, single and multi-agent affordance reasoning, and natural language justification, our framework advances transparent, trustworthy knowledge-driven autonomy for collaborative robotics.",
+      "published_at": "2026-12-12T05:00:00+00:00",
+      "collected_at": "2026-12-12T16:50:47+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "agents",
+        "research"
+      ],
+      "reliability_tier": "primary_research",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "6e3c79f1a327a44ce2e2",
+      "source_id": "arxiv-cs-ai-rss",
+      "source_name": "arXiv RSS — Artificial Intelligence research",
+      "source_type": "rss",
+      "source_url": "https://rss.arxiv.org/rss/cs.AI",
+      "url": "https://arxiv.org/abs/2611.39256",
+      "title": "A Theoretical Perspective on Denoising Diffusion Probabilistic Models: The Denoising Process as an Exact Reverse-Time Diffusion",
+      "summary": "arXiv:2611.39256v3 Announce Type: replace-cross Abstract: Diffusion models have achieved remarkable success in formulating generative models, yet the theoretical foundations of their discrete-time denoising processes remain less fully understood. The score-based SDE framework (Song et al., 2021) unifies Denoising Diffusion Probabilistic Models (DDPM) (Ho et al., 2020) as a discretization of a continuous-time reverse-time SDE, and exactness in that framework is a property of the continuous-time limit rather than of the discrete sampler. In this paper we study a complementary notion: exactness with respect to the discrete forward process, i.e., whether the discrete-time forward diffusion process admits a bijective reverse built from an independent backward noise sequence (Dasgupta et al., 2026). We first show that the denoising process of DDPM coincides with the exact discrete-time reverse of the DDPM forward diffusion process, when the true initial data x0 is used instead of a neural network estimated quantity used in DDPM. We then develop a generalized framework for discrete-time forward diffusion processes and derive the corresponding exact reverse mapping and sampling-based reverse procedure. Furthermore, we show that the proposed framework encompasses the closed-form reverse processes of both DDPM and score-based models with Langevin dynamics (SMLD). These results provide a unified discrete-time perspective on exact reverse diffusion and offer a systematic theoretical foundation for constructing reverse processes in diffusion models.",
+      "published_at": "2026-12-12T05:00:00+00:00",
+      "collected_at": "2026-12-12T16:50:47+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "agents",
+        "research"
+      ],
+      "reliability_tier": "primary_research",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "a15760f15a48606d2d1e",
+      "source_id": "arxiv-cs-ai-rss",
+      "source_name": "arXiv RSS — Artificial Intelligence research",
+      "source_type": "rss",
+      "source_url": "https://rss.arxiv.org/rss/cs.AI",
+      "url": "https://arxiv.org/abs/2612.10663",
+      "title": "Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection",
+      "summary": "arXiv:2612.10663v3 Announce Type: replace-cross Abstract: Multi-frame infrared small target (MIRST) detection requires both effective use of temporal evidence to distinguish dim targets from dynamic clutter and efficient frame-wise inference for practical deployment. Temporal-window methods preserve fine-grained evidence but require multi-frame buffering and redundant computation over overlapping windows, whereas streaming detectors support efficient long-horizon modeling through one-pass processing and cached states but may attenuate weak target cues through recurrent compression. To bridge this accuracy--efficiency gap, we propose Asymmetric Temporal Modulation Distillation (ATMD), which transfers temporal discrimination from Temporal Guided Spatial Mamba Network (TGSMNet), a temporal-window teacher that converts window-level temporal evidence into spatial modulation, to TGSMNet-S, a lightweight streaming student that preserves the same spatial-recalibration mechanism through recurrent state updates. Despite their different temporal mechanisms, both models expose temporally generated scale--shift coefficients that form a functionally aligned distillation interface without architecture-specific feature matching. Through this interface, ATMD imposes teacher-relative directional constraints that penalize student coefficient deficits in target regions and excesses in background regions. Across three public MIRST benchmarks, TGSMNet achieves favorable target-recovery and false-alarm trade-offs, while TGSMNet-S retains competitive detection using 73.4\\% fewer parameters and 75.7\\% fewer GFLOPs, with 6.9$\\times$ the throughput and lower peak memory than its teacher.",
+      "published_at": "2026-12-12T05:00:00+00:00",
+      "collected_at": "2026-12-12T16:50:47+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "agents",
+        "research"
+      ],
+      "reliability_tier": "primary_research",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "cf675cdd79d655e7cec1",
+      "source_id": "arxiv-cs-ai-rss",
+      "source_name": "arXiv RSS — Artificial Intelligence research",
+      "source_type": "rss",
+      "source_url": "https://rss.arxiv.org/rss/cs.AI",
+      "url": "https://arxiv.org/abs/2612.12284",
+      "title": "The Nature of Optimization in Deep Learning",
+      "summary": "arXiv:2612.12284v3 Announce Type: replace-cross Abstract: Consider a setting that isolates optimization dynamics from generalization and data distribution shifts. Classical optimization theory treats training as a local convergence problem near a stationary minimum. In this work, we argue and demonstrate that a defining regime of deep learning optimization is instead stability-constrained traversal: preserving net progress along a hidden, persistent descent path buried inside violent transverse canyon oscillations under a strict step budget. We formalize this principle as Output-Space Descent Shaping, seeking parameter updates that maximize a relative descent floor ($Z_{\\mathrm{YH},\\phi}$) across all identifiable output directions. This formulation directly resolves the mechanism of Muon: under isotropic inputs at zero signal scale and identical step budgets, exact Muon emerges as the unique optimum, delivering a quantifiable descent speedup over normalized SGD even when the persistent downhill direction is unaligned with any singular axis and the singular basis rotates at every step. Lifting the isotropic-input assumption leads to a Sylvester equation whose unique solution defines a new optimizer family, YHO, unifying normalized SGD and exact Muon as its isotropic endpoints. Crucially, rather than inheriting the Newtonian paradigm of inverting local curvature, YHO uses the input feature second-moment matrix solely to measure how parameter-space budgets translate into output-space displacements.",
+      "published_at": "2026-12-12T05:00:00+00:00",
+      "collected_at": "2026-12-12T16:50:47+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "agents",
+        "research"
+      ],
+      "reliability_tier": "primary_research",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "789886c2237d4e3578cb",
+      "source_id": "arxiv-cs-ai-rss",
+      "source_name": "arXiv RSS — Artificial Intelligence research",
+      "source_type": "rss",
+      "source_url": "https://rss.arxiv.org/rss/cs.AI",
+      "url": "https://arxiv.org/abs/2612.12553",
+      "title": "Match While Alive: A Survival View of On-Policy Trajectory Distillation",
+      "summary": "arXiv:2612.12553v2 Announce Type: replace-cross Abstract: On-policy distillation (OPD) brings teacher supervision to student-generated prefixes, but its continued availability does not ensure that it remains equally relevant along each trajectory. Our analysis reveals differences in teacher recoverability across trajectories, while vanilla OPD treats teacher matching as an uninterrupted process along every rollout. We therefore formulate on-policy trajectory distillation as a survival problem with a latent lifetime for teacher matching. Marginalizing over the latent alive state converts the truncated matching objective into a survival-weighted formulation. This connects trajectory-level credit assignment to hazard modeling, with vanilla OPD recovered as the zero-hazard case. This framework admits a simple realization (Cox-OPD) based on a Cox proportional hazards model that combines a baseline hazard over prefix depth with observable student-teacher deviation. The accumulated hazard defines a trajectory-specific survival profile, allowing prefix history to shape how matching credit evolves along the rollout. Empirically, these weights reflect variation in independently measured teacher recoverability, and experiments on mathematical reasoning and code generation show gains in both single- and multi-teacher settings. Across all six single-teacher pairs, this survival-based extension improves average performance over vanilla OPD by 1.43 points on average, with 4B students gaining 2.13 points on average across four math benchmarks and both teacher settings. Ablations further highlight how the survival formulation structures the trade-off between credit horizon and trajectory separation.",
+      "published_at": "2026-12-12T05:00:00+00:00",
+      "collected_at": "2026-12-12T16:50:47+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "agents",
+        "research"
+      ],
+      "reliability_tier": "primary_research",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "fc6154b473c30d1d4f3d",
+      "source_id": "arxiv-cs-ai-rss",
+      "source_name": "arXiv RSS — Artificial Intelligence research",
+      "source_type": "rss",
+      "source_url": "https://rss.arxiv.org/rss/cs.AI",
+      "url": "https://arxiv.org/abs/2612.12968",
+      "title": "Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search",
+      "summary": "arXiv:2612.12968v2 Announce Type: replace-cross Abstract: Motion Atlas enables zero-shot humanoid control by coupling a promptable controller with execution-aware search. The controller is trained end to end on one GPU without distillation. A command is not an outcome: tracking errors and switches require selecting commands by how they execute. Our atlas predicts one-second outcomes from the current state and calibrates transition risk across human motions. At test time, search scores predicted outcomes for new rewards and goals, while graph search plans reliable paths to target motions. Motion Atlas outperforms the behavior foundation model BFM-Zero on its paper-specified rewards (89% vs. 69% for its best latents) and exceeds four-expert distilled Metatron in wrist reaching and push robustness. Execution prediction raises locomotion-and-reaching return 4.1x and floor recovery to 68-91%, while risk-calibrated planning cuts transition failures 4.7x. Qualitative Unitree G1 deployment demonstrates the interface on hardware.",
+      "published_at": "2026-12-12T05:00:00+00:00",
+      "collected_at": "2026-12-12T16:50:47+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "agents",
+        "research"
+      ],
+      "reliability_tier": "primary_research",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "21769078fc0c7e1aa696",
+      "source_id": "arxiv-cs-ai-rss",
+      "source_name": "arXiv RSS — Artificial Intelligence research",
+      "source_type": "rss",
+      "source_url": "https://rss.arxiv.org/rss/cs.AI",
+      "url": "https://arxiv.org/abs/2612.13544",
+      "title": "Recovery, Transfer and Forgetting with On-Policy Distillation",
+      "summary": "arXiv:2612.13544v2 Announce Type: replace-cross Abstract: On-policy distillation (OPD) is a crucial part of modern language model post-training, allowing practitioners to combine multiple experts into a single model and to train performant small models by distilling from larger teachers. Yet little is known about what a student actually inherits from its teacher with OPD: how much of the teacher's expertise it acquires, how its skills change in domains it is not distilled on, and how both depend on the teacher. We present a rigorous study of OPD in a realistic experimental setting, that tests recovery of the teacher's expertise in the distilled domain, transfer of the teacher's expertise in domains the student never sees, and forgetting of skills that neither the teacher nor the distillation data covers. Across two model families, three domains, RL and SFT teachers, and single and multi-teacher setups we find that students recover over 95\\% of the teacher's expertise; without seeing a single prompt from it, significantly but partially transfer their teachers' expertise in other domains; and show no systematic forgetting. We find recovery is reached early and is maintained as training continues, transfer grows with additional steps, and longer training does not cause forgetting. We confirm that our findings hold for multi-teacher distillation, distillation from SFT teachers, and distilling across model sizes. We conclude that OPD is a sample-efficient and robust method, and practitioners can safely scale OPD without trading away students' other capabilities.",
+      "published_at": "2026-12-12T05:00:00+00:00",
+      "collected_at": "2026-12-12T16:50:47+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "agents",
+        "research"
+      ],
+      "reliability_tier": "primary_research",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "5541b5bebfdd571eb1c9",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa2VrZEFmRXVyOWxxVmduZmhId1cyTkJSM0x1emJVWk9nX2J6MDdJczJTY1JZM1lCdHQ5VUkwaDJGTVRpNXhYdEEtbDNza1RjM3lmQnFUOEJycjZkc1dVaks2TXpmTWJGTFJ1VUlpeG52ZVZmdm8xeE9mSXdlelpFTVVNcjcxeGlEcTZOOGprRElCOC1nSGdycA?oc=5",
+      "title": "From robo-hands to AI drones: 2026 was the year of the future - DW.com",
+      "summary": "From robo-hands to AI drones: 2026 was the year of the future &nbsp;&nbsp; DW.com",
+      "published_at": "2026-12-12T04:10:31+00:00",
+      "collected_at": "2026-12-12T16:50:49+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "f369ffe85a8a71a36f0a",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWjJfNEhuRktCZlJ4STNpWWNBZS1oc0x1QnZxWFRDclFVX19OMXJoWUVoRHp6Q01uY0RxdlFJZGQ1YThUMXJJWWwyTVNTNDlOYUdqa0xBRGdRTHRzZnVaVjhyZEVNbGNJaVkxbnRhX2djdFY3OGd3bzlDQlhacUlFVElXaW8zNlRTMEN2RXVlOElDQ0pVRnFzMU9HYmdCZGJrSDRVdWVn?oc=5",
+      "title": "Regulations governing the establishment and operation of warehouses, and the inspection of import and export goods. - Vietnam.vn",
+      "summary": "Regulations governing the establishment and operation of warehouses, and the inspection of import and export goods. &nbsp;&nbsp; Vietnam.vn",
+      "published_at": "2026-12-12T04:09:18+00:00",
+      "collected_at": "2026-12-12T16:50:50+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "e5175511a80d60a5dd39",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUo4RWkwclB2ZnR5X1dIMG8xRkllNkJuMFhKbWtKYUxxUnpQRmJsdHhjbl9pTFJOSHZGd0pIUWdfdV95NVpVYlFKY0lOcHNyMGNZX1lLdVdaTnFabFJmV21yMXZUOTFGcEVrVVVXU0lhRGF0a0RUVC1ESExWMzR3WFNZanVRQUI3SjN2dzRhRlpWWHdMQzd2U2ZZMTlnZW00MTM1NG1yNXNoc1dKYnh1Z0FWR2VuVExxLUl0dmpPNERRNC1VNGlR0gHMAUFVX3lxTE80a2xlY3dRMHZBTTJLNHdYY3FrNUFPcThfekZrUG13YmhJNTUwTGRPVUVLYXBGcnpQTzRaZzFacGxUYVJVb1VaakVnQXY0ZXFJbVdWNFhYTDMxUEpwaGRHTHZGUGZWRXk5UGpmNGYyYXQycEhyZUI2dW55bXB5TDN3WlBqVFJPbTNDQS1YY1E4ekxxN2txX1Z3dVNZNnZrV3lkRnN3dWZJRjd6ZjJ3WlplcFluS3pYM1Q5cHRVcmZkT0NTZGwzQjJKYWo0OQ?oc=5",
+      "title": "Humanoid robot fails at house cleaning, Leaves home even messier | The Hill - NewsNation",
+      "summary": "Humanoid robot fails at house cleaning, Leaves home even messier | The Hill &nbsp;&nbsp; NewsNation",
+      "published_at": "2026-12-12T04:03:22+00:00",
+      "collected_at": "2026-12-12T16:50:49+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "93c0f38d3bc5e69c55c2",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWEI5czJ4RjBzaWFiVGV6RVV5TUlhOG5MNDBZNVMtc0g2UjJGX3dEX0FlMlo0a3ZzdmNCM2FQa2hXNDNzLWgtT1pDMmszSHlxN013YWdnOGpSaFppTnBkd29pdk5tVU52SWlVemVTV0lNMHRfRGU1b0p1Nl9KLUh4RE5kdVN2R2xHNkRBSDZn?oc=5",
+      "title": "Gia Lai upgrades its logistics system to welcome international trade flows. - Vietnam.vn",
+      "summary": "Gia Lai upgrades its logistics system to welcome international trade flows. &nbsp;&nbsp; Vietnam.vn",
+      "published_at": "2026-12-12T03:55:31+00:00",
+      "collected_at": "2026-12-12T16:50:50+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "40564226f83d3271a364",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44NXdGeVdEWk4tUGw2VDNabExLbjZzZExwVGtrS2JYa0VSLWxTQVpEeVJJS2VrTURxd1MyLWtnb0o1Zy1ucnFSX2dwbHAtN3ZsUVNXeTBxdEZFQUtha0l2THBRTnRHcWVQUGNWdjc5YlF5a29nYTRoNtIBfkFVX3lxTE50LURreUM0b1lxSm9pLUJGTl9Ubkg3QkpWZm5icHZFRE5kX1lXTVRXSHNJblVFYkhWeXkwRlY3al9wcFZaVExHRlRmc1psUmtfVjdTMXhCRXVtOWFuYTh0VncwajdCdEllcnhNRjhmejkyRTRGZUJUVENyMjhCUQ?oc=5",
+      "title": "Robot hired to clean business reporter’s house makes it ‘messier’ - NewsNation",
+      "summary": "Robot hired to clean business reporter’s house makes it ‘messier’ &nbsp;&nbsp; NewsNation",
+      "published_at": "2026-12-12T02:03:35+00:00",
+      "collected_at": "2026-12-12T16:50:49+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "b934ad839ab972babe7d",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQSDlNTUFFMnlYbjJhMExZbW9sVkVEYlNXQzktWEdqMV9FTWhqTm1NOFd5Ul83S0pWamdPdkppZUQxbmExV24yNGljNnB6cUo0Q2pRQmktZWRlR2ZSWFpBVEY2ZHdrUHZQWnBTZW5XT29CTHBzS1FhVUt5eEtOaEE?oc=5",
+      "title": "CrowdStrike and Nvidia Partner towards a Kill Switch for AI Agents - Redmond Channel Partner",
+      "summary": "CrowdStrike and Nvidia Partner towards a Kill Switch for AI Agents &nbsp;&nbsp; Redmond Channel Partner",
+      "published_at": "2026-12-12T01:33:20+00:00",
+      "collected_at": "2026-12-12T16:50:48+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "cb612130107147181852",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaUhCbTdLeFZUVm9PMjZKY1FKQVBWU0hhd0dsMXl1VEhhV0ROX25nY3dxWTR3SFBhRnNaRGtrWjJDN3ZCSDE2SjhUVzJIMTh1QUFBREp1bDZtMXROYWVlM0NRbURzYkIybDliWDhKVWN6RzJTdDl6ZzZxNzY4ZG0zaWtWSklHQnVSSXpndnZjY0xUSkE?oc=5",
+      "title": "Meta Will Start Blocking AI Agents From WhatsApp - CNET",
+      "summary": "Meta Will Start Blocking AI Agents From WhatsApp &nbsp;&nbsp; CNET",
+      "published_at": "2026-12-11T22:27:31+00:00",
+      "collected_at": "2026-12-12T16:50:48+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "79ce4fabcb88b54c70fe",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiQXVvSFRtRnVYdWlZSW9vWDdtaU94MFBYSURtUTVSWGY2MTRsbkNURnJVV1Q1MDRGR2s1Y0JUMjM0YlhHX21SQVZFYV9IdWExMVVleTNVQ19UN2diTWlURzF5T0lFMkJvS2pYbzZmdXFLMHNCb3M0WQ?oc=5",
+      "title": "My Side Project: Building a Memory Engine for AI Agents - Stark Insider",
+      "summary": "My Side Project: Building a Memory Engine for AI Agents &nbsp;&nbsp; Stark Insider",
+      "published_at": "2026-12-11T22:06:19+00:00",
+      "collected_at": "2026-12-12T16:50:48+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "9814089f11bff382c2b1",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLXp2aUNNUHpvVXNiSmwtRE1lWlNyLVRyU3VaRmRIVXZhTUxlREtHTDFST2Y4cEU2V2YxYlNLMGdpMm5LYzFBREdsQTFMY2pwXzdmeWVkeVh2MktmZkZGN2FncWppV2pTVWYzZkRCekpKa1ZOVDlRaDk0a1k3X1RXbVJSYw?oc=5",
+      "title": "Our Favorite Robot Vacuum Maker Just Teased a Humanoid Robot Helper That Looks Like Eve From WALL-E - CNET",
+      "summary": "Our Favorite Robot Vacuum Maker Just Teased a Humanoid Robot Helper That Looks Like Eve From WALL-E &nbsp;&nbsp; CNET",
+      "published_at": "2026-12-11T21:19:19+00:00",
+      "collected_at": "2026-12-12T16:50:49+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "a771ca4b56320db31824",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU2ZJUkQ3cWREMVJ3LW5rbzJEUXlqbGN1T3JBY01HQ1pvTXBJcEtLNVZTdnBzbjBNRFpzTEtYRTBXa01xOXIyMm5FUDFzblNobHJzZndSTzBzRnhlN2pBcjYxMWE3WmRzcEZUdk0zRXhsLWQ3Qk01VHVCTTd0UElnaDJVck84V1dDU0o0SjU1RFpJSF9YY2REdjVZajlWd0VFRkpZUHYwZklfMEM2XzJJUDNZQ1JBaUJpeUVjV01tQ2M2NzhNeF9QcV9wSHFtdw?oc=5",
+      "title": "AI agents come with a 'distrust tax.' Employees are footing the bill - Human Resources Director",
+      "summary": "AI agents come with a 'distrust tax.' Employees are footing the bill &nbsp;&nbsp; Human Resources Director",
+      "published_at": "2026-12-11T21:07:21+00:00",
+      "collected_at": "2026-12-12T16:50:48+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "57a4dd4db7b81cc4adee",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcFY3NlBCLUs2SkxpXzJZWnY4ZWVkSXV2TVBlYTc2TjdzLWNMQ1d2ZklhbHBzNEhRS3o3SmtUM2dfM1pUQllaZF9zU0s3cU54RHFHeVFDNEV2blQtVzViV3hZV1VRckRiUGdTd1QtRXRQRWxDMmduazJ5b0lianZDeWd4ODJxNjZuSmJLMEZqM1B6QVZoa0VoYURaVHdHbzByRG56ZWlCdDdheGtrb2pOeWF0NFBfVzA?oc=5",
+      "title": "Databricks launches specialized Financial Services AI agents - Blocks & Files",
+      "summary": "Databricks launches specialized Financial Services AI agents &nbsp;&nbsp; Blocks & Files",
+      "published_at": "2026-12-11T20:49:50+00:00",
+      "collected_at": "2026-12-12T16:50:48+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "638de45db0cf4c073ab9",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWWJIUjlzd0tVZTR6UlRWeUJxbEI5UWFiSjhtby1DTFdOZlhZTFFCRVoxcjRZRUcyc1FEM3BEV242NExvRTFlWEk1RGVLbHR4R084aFQ4b0NObW9YbFVJVXB3Nko2ZnFXYVdIN0hxaGdIMENEZlE3N3FEX18tVTFfcWpwTjhDbVZ4c0x2Q1NRTzg3N1FzYjc2NlVnNnVaZXlFNGpTTktaVjlKNGl1Sk9KV2ZWRW5vb3lweHVVd21JVUFBczBvYmlTUA?oc=5",
+      "title": "Enterprise AI spend pushes FinOps beyond cloud bills toward automated guardrails - SiliconANGLE",
+      "summary": "Enterprise AI spend pushes FinOps beyond cloud bills toward automated guardrails &nbsp;&nbsp; SiliconANGLE",
+      "published_at": "2026-12-11T20:24:00+00:00",
+      "collected_at": "2026-12-12T16:50:48+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "edf26012cf895f10931c",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONVlDWlExc2syaFl6M0wybk0tX1NBS2pkWjdqY3B2Njg5UzJkenJIU3ptNDc5SlVFemNCSFFhY1ZpZ0tzeEJyQXR2R1AzSDJSenNHNnExZ0RrN1JEWXlqMU5majUtWjFBWE9OV2txd1JINEQ3blBja3ppLUlJalZqSVJoY01MTEp1Mnp6TmhWQ2tZMkZzcHZIanRRaXFBYUc2N1lJ?oc=5",
+      "title": "Mexican Fresh Tomato Exports to the US: New Rules and Logistics - Mexico Business News",
+      "summary": "Mexican Fresh Tomato Exports to the US: New Rules and Logistics &nbsp;&nbsp; Mexico Business News",
+      "published_at": "2026-12-11T20:16:49+00:00",
+      "collected_at": "2026-12-12T16:50:50+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "95f5dd4ac0b22556d0e7",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORnA4MzNpZWlWZVFVWW8yaGtiNlZBakNzV1owSU1WTTJMallRSmd4YUp1TDN3bU96N3ZVRnlMcnREWUZFTTZxQ2JqRFQxSTEyVGJ0U2VWZ2wxSHF3cmxrNnd4N2dtdnpqRG1IMGl0ZHZJM2kxU21STUxQaUh1a3pUNGw1YW1JMkFBVUJPTkhwRWgxSWYxTWVlbTV4WG13c1JfdXFXeGRSTXVXU1R4b3k3ZGJmV1hVb2MtdG54U191YnVucTFQS0pOMm1XcWRjVUF5SjJmYS1LMjJpYmM3UDg1Vk5lSllNTVVIZURWSmhkMEFtZ0NQd0dOUWE4cE0?oc=5",
+      "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027 - CoinDesk",
+      "summary": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027 &nbsp;&nbsp; CoinDesk",
+      "published_at": "2026-12-11T19:29:53+00:00",
+      "collected_at": "2026-12-12T16:50:48+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "6b54fb724257d6afd2b9",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlVGRKdlplZ0pOSEtVN0hBUXFJaTYtS25QYnFPYlp2OUlwTE0wVFdSck5iSGJnTmY2OG5ocDI1WVdocTdpSkItVVNISTR4U0dSdzFycllUX0UwMEpQY0hEUzdSQVV6Yktja09HRDZ2bVFQaVRKdUpJazRn?oc=5",
+      "title": "How to safely credential your AI agents - IT Brew",
+      "summary": "How to safely credential your AI agents &nbsp;&nbsp; IT Brew",
+      "published_at": "2026-12-11T19:22:19+00:00",
+      "collected_at": "2026-12-12T16:50:48+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "9128367bce9b7691930e",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYVRhOGxRZVFkU291Rngxd2ZONWg4WVh1T0JROF9kUUhUS21aWV9Gd196S01XQ25rTXZJZ1gwbk1xTGVZVEhvX20xLXF5anU1TUhsTzFVb09TUVVQalRrY1NVc181NnlNLVlpVmFCb3JDb3ppUzFTeEttLWJoOTNVb3JJV3ducGt0VDg3LTk1NG0zZnBZUGdGLXVkTEtrdw?oc=5",
+      "title": "Governing autonomy: How to inventory, manage and control AI agents - SC Media",
+      "summary": "Governing autonomy: How to inventory, manage and control AI agents &nbsp;&nbsp; SC Media",
+      "published_at": "2026-12-11T18:24:16+00:00",
+      "collected_at": "2026-12-12T16:50:48+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "7d2ea2c52a3b44ac191f",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQWdMMW9DZnk0ME92TlVGakYyYXkxSHRCSlJyS1l0VS11OG1BTVowb0c2eVhzd1p1V203cUZiT2UzMTFvNmI5dHVtbldtcWlDUnk4cHZ3VmRQWV9jZXRRNkRmek9TeVV1eDZkRWZ4MnR6Wk1TQTlYVTZwcEVWTkdWLU1NVEpGaHlER3BHcGhMWlBEM3B4ZVF3TzJ3?oc=5",
+      "title": "Realbotix Wants to Put a $12,000 Humanoid Robot in Your Living Room - Gadget Review",
+      "summary": "Realbotix Wants to Put a $12,000 Humanoid Robot in Your Living Room &nbsp;&nbsp; Gadget Review",
+      "published_at": "2026-12-11T18:21:37+00:00",
+      "collected_at": "2026-12-12T16:50:49+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
     {
       "id": "ba4c574160c97653d0ce",
       "source_id": "google-news-ai-enterprise",
@@ -15,6 +650,26 @@
       "summary": "NYDFS Seeks Information On Consumer Facing AI Agents &nbsp;&nbsp; JD Supra",
       "published_at": "2026-12-11T17:56:59+00:00",
       "collected_at": "2026-12-11T18:04:14+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "903e744d2eccfda420c0",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOW9pcnNVbXpwOHVhTjAtVWg2c2RaeXM5cUNJUVRmb0ZVaV9zMktEZEdiME9CWEE5Vi1ESUtSQ25OVnU1dXg1WVlpc24xM2swZzZNcHdkanVFVVFnb1ZWOHVNcWdmRFF0V291eF9mN1dJNjFvLWF6X2laVV9PVXoyS01kY18xRTEwVVNXb0Nyd1l0UWFiWDJaa3ZEUXFpNnVQZ1E?oc=5",
+      "title": "Companies torn on who takes the blame for rogue AI agents - Semafor",
+      "summary": "Companies torn on who takes the blame for rogue AI agents &nbsp;&nbsp; Semafor",
+      "published_at": "2026-12-11T17:09:00+00:00",
+      "collected_at": "2026-12-12T16:50:48+00:00",
       "region": "global",
       "topic_tags": [
         "ai",
@@ -60,6 +715,47 @@
         "crossborder",
         "trade",
         "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "24c71205cfccd673f949",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNDZjRlVBYWdNWEhfMXVhaVFnT3BNZkw0OFZBeWdyakp6R25aRkFLdTVLSUFjb1BYVmsyaHVEaDQ0ZkE5cXNUUFRXd3FRNWhJQmhuRkZpYW5WNzRMYUU3RUFiQUdJdF9nQVNfVllDdmFVT1VLeFBDQURvdlA3b092cE9GQ1MzbEZPVklqZmJQOWhPb252b3NRS3QyNWtGVzQ4Uktz?oc=5",
+      "title": "New regulations on the conditions for establishing warehouses and storage facilities for import and export goods. - Vietnam.vn",
+      "summary": "New regulations on the conditions for establishing warehouses and storage facilities for import and export goods. &nbsp;&nbsp; Vietnam.vn",
+      "published_at": "2026-12-11T16:12:57+00:00",
+      "collected_at": "2026-12-12T16:50:50+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "164e6f4551e2b161681e",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BdC1SWXRST1RGZl9KM2hUenBPSzdaWjJscVhYRnVjR0dMa01QVGJmVVFLN0JJYjlkZ3FaeHZ3NEVSSzhnbEVBWTY1QkRHdFFNbFN3TWpBOFRxLWpHWlhBcG91ZWVIYXdHTVBOZWM1cW4?oc=5",
+      "title": "Deploying AI agents in practice: guardrails, token spend, and proving value - Sifted",
+      "summary": "Deploying AI agents in practice: guardrails, token spend, and proving value &nbsp;&nbsp; Sifted",
+      "published_at": "2026-12-11T16:04:49+00:00",
+      "collected_at": "2026-12-12T16:50:48+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -126,6 +822,47 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "9985ddb26d16da44099e",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcXVjZ2xYLUxYREQyVUg3QjNtQU5iWGhGTEhFTnNvYXdrVzExVjNtMHBWYTBidHdTTk9aVUs3YUxHRUQ3RVNfT183dDc4TUdGc3l1ZFo2ZlJCMXJ1NTFDbTJrZTVOM2UyRk0yV2l6alVYX0FVeDZmMGIzcF9qVVUyT3JZV25GZWxyQ3dOcm0tS3lpbDZlSU9uNFpPcFdUcXExNjNBbDliT0N4SUNqWFdtdjdTb3dmcHJENHY1OE9BTV9uTVhteXRhSk1sUnZPQWJsZVlEaw?oc=5",
+      "title": "Yantai Port opens Korla-Yantai-South Asia sea-rail corridor for fertilizer - Data Portuaria",
+      "summary": "Yantai Port opens Korla-Yantai-South Asia sea-rail corridor for fertilizer &nbsp;&nbsp; Data Portuaria",
+      "published_at": "2026-12-11T15:00:07+00:00",
+      "collected_at": "2026-12-12T16:50:50+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "9785c6e611ea491efbfb",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc0o3Tnd1MldFOFdQNFJYQ3FSUnRld3BvZGg3Sms2THZuSWRKaEdUeUxLQzhYNThxZUVHWnJUOEdtbUlKdjZiN3Roc2xUS3pPTkpOaTJwTVhnUjZTODRtYUVVNFMyMTJ2MXBIYmNUWkRyMV9IeGQyb0F4c3h3ZzZJbUZMSEZvSnVLRmJVUmJheEsyZ1BGVkg4ZDJoUGJyU0JRQVRPaWR1dkpCems?oc=5",
+      "title": "Arcjet Labs introduces new security tools for AI agents - MSSP Alert",
+      "summary": "Arcjet Labs introduces new security tools for AI agents &nbsp;&nbsp; MSSP Alert",
+      "published_at": "2026-12-11T14:45:26+00:00",
+      "collected_at": "2026-12-12T16:50:48+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "a2760c15c8485a7e456d",
       "source_id": "google-news-ai-enterprise",
       "source_name": "Google News RSS — enterprise AI adoption",
@@ -140,6 +877,47 @@
       "topic_tags": [
         "ai",
         "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "06133fa98fc649da023b",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONVV0a2x3bnZWRl8xbGNXVlprdEdsVVFaM1hScnZNM3NsUEVSM09la09CUlh3NTFtbng4aXR1WkdDZGg5TWNRbzVfRnFGaFhRWHZ6cUkzM091MkxaN2RRNkhiUzdaQ3FiQ001R08zMW1uWldSNHBsc200YWNtOXpmME5WZ0lzM1AyN3JV?oc=5",
+      "title": "AI agents may be at an inflection point in healthcare - Healthcare IT News",
+      "summary": "AI agents may be at an inflection point in healthcare &nbsp;&nbsp; Healthcare IT News",
+      "published_at": "2026-12-11T14:16:00+00:00",
+      "collected_at": "2026-12-12T16:50:48+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "add95cc78181d23bd94e",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56amtiYTU2bTRjVnpCQzIxeVFsQTZIVkVpTkNKQVZESmh2TE5RVUFuNjlla1R0X2I5eXFTdTRjeVN5VU1HOHhwNzVXUkpQUGlZaTFDMDBidzZtX0RPZmYxQUpPU3l5UFpsS0lDSnNB?oc=5",
+      "title": "Kazakhstan and Hungary Expand Trade, Economic and Investment Cooperation - GOV.KZ",
+      "summary": "Kazakhstan and Hungary Expand Trade, Economic and Investment Cooperation &nbsp;&nbsp; GOV.KZ",
+      "published_at": "2026-12-11T14:10:01+00:00",
+      "collected_at": "2026-12-12T16:50:50+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -268,6 +1046,26 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "9bd9185d0e5a9815ad66",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQU9hY28tMWRiYVhabjJzdmxUVVhmLWdjWXI4YWdxUWU4RWhZdHk4V0s0VkhORTRLeFVHMldJZHIzMkRkOWNkbG4yRlphLVBROG0yZHNEN3RRYnJxczBrNU9IU2lmcndCUEU5MFdUblNfVG84eW9LVVJJUExiTEJSZlRNNmpTRHg2Skx6WEM2dDU4ZHdadXhvVzBvTkloVkRybUhjNGwtQTBQLXJHY1hySnFpU1RXQ2ROVXJzZ3YwdEdjbGt6MWstVHQzcHlEWEV5QkE2U3Nxbw?oc=5",
+      "title": "US humanoid robot production could hit 400,000 by 2030 as deployment ramps, J.P. Morgan says - The Standard (HK)",
+      "summary": "US humanoid robot production could hit 400,000 by 2030 as deployment ramps, J.P. Morgan says &nbsp;&nbsp; The Standard (HK)",
+      "published_at": "2026-12-11T10:38:00+00:00",
+      "collected_at": "2026-12-12T16:50:49+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "34f02561282fd86694aa",
       "source_id": "google-news-ai-enterprise",
       "source_name": "Google News RSS — enterprise AI adoption",
@@ -282,6 +1080,27 @@
       "topic_tags": [
         "ai",
         "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "f80a3a3d26b80f5f8d25",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR1BZVHNIemNNYm1GSWhNQktIUFQxUkR2NVF6MXN2WVRzeG1SOEtHMHBPY3dRbnU3RExWakpzb21pTnJZcjZPMTNUM0NpVVphUUxCdE51UGZsRFNiOWdwVkFkcks2VGtjYmNYR2NwM2luZWRXcmRMTDBwajN2S19XSTlJcEhwRmVEeU5NTU1jV3YtaWxuZmI2N3V1X002UDk5?oc=5",
+      "title": "FedEx Stock and Other Logistics Shares Riding Rerouted Trade - Yahoo Finance",
+      "summary": "FedEx Stock and Other Logistics Shares Riding Rerouted Trade &nbsp;&nbsp; Yahoo Finance",
+      "published_at": "2026-12-11T10:13:57+00:00",
+      "collected_at": "2026-12-12T16:50:50+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -419,6 +1238,26 @@
       "summary": "AI Is Cracking Decades-Old Math Problems and What It Means for Enterprise AI &nbsp;&nbsp; IDC | Trusted Tech Intelligence",
       "published_at": "2026-12-11T08:07:49+00:00",
       "collected_at": "2026-12-11T18:04:14+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "08e8af59aeff86cb63db",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43WEtfUU5YZVd2dnZSVTJVZDByTU4yQ1M5bnktQktURzc4T25WTEJRR0J0X2UzZjRTRE9kRXM3X042ME9US2NjTjBFRk9TRm5iMkd5WjFMNG1tZWhsTl93LUo3LWhqa3M?oc=5",
+      "title": "Research note: How do AI agents behave when facing human and AI adversaries? - METR",
+      "summary": "Research note: How do AI agents behave when facing human and AI adversaries? &nbsp;&nbsp; METR",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "collected_at": "2026-12-12T16:50:48+00:00",
       "region": "global",
       "topic_tags": [
         "ai",
@@ -11512,6 +12351,27 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "115f5cfab9355b23ed38",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTkRBLVZIM0prUGNfYTNEQ2FhY0RodktDaGt0ODhXLXdNbmd5bXkta0xwWkUxREhaN2FCMkZLOVdhV1dqbTNXOXdXNmgwMVRzaGNFUzVUTXNxUHExM2Jna3lqaW5GM0otdnpVRmtpajRpVEd6NzAxTWd3bzBnM1gzcEtaZTNGZW1paUZqWUZZNTNiQU1mTm9rY0w1ZVJLeFRqdV81dFBsaDZVNGtVc29RWUh2WVEyTXo4dnk1YnZaOVpiWVB5X0w2Sg?oc=5",
+      "title": "Potash Market Watches Fertiliser Affordability, Export Logistics and Global Crop Economics - kalkine.co.uk",
+      "summary": "Potash Market Watches Fertiliser Affordability, Export Logistics and Global Crop Economics &nbsp;&nbsp; kalkine.co.uk",
+      "published_at": "2026-12-11T04:48:00+00:00",
+      "collected_at": "2026-12-12T16:50:50+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "d4622e6b84093200baac",
       "source_id": "google-news-crossborder",
       "source_name": "Google News RSS — cross-border trade and export services",
@@ -11609,6 +12469,26 @@
       "topic_tags": [
         "ai",
         "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "396c58d677e3383414b7",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNV3JEbThuR1g3YUZ2M0owelM1SGhJV3oxNXREQVplV1c0UDB1U2g3WG5uZnktRGMzWHkwY19aUVkwZ2hyMzhZX3pxcTcxTlRfd1ByNUd4aERWTTZXYWpCN2JnYzVPTHppSkF3aWVtbFB3U2lEZm1raDZrTldzVzFWVXJ3Uk8wZ21icFRST1Z3NmtKU2VseTlLeTJFcUhMRFBkQ1NaSE1ZeENMblByS3VoWjg1RXJWa3RCdFdMMzlmSkhFOE1NUElmWDk2WnNtRTlfc2NMdjgtTXV3M2tqX3JyaGt3?oc=5",
+      "title": "A Humanoid Robot Needs “Like 10x” an Autonomous Vehicle’s Memory, Heard on CNBC. Musk’s Optimus Plans Make That Micron’s Business - TIKR.com",
+      "summary": "A Humanoid Robot Needs “Like 10x” an Autonomous Vehicle’s Memory, Heard on CNBC. Musk’s Optimus Plans Make That Micron’s Business &nbsp;&nbsp; TIKR.com",
+      "published_at": "2026-12-10T22:51:28+00:00",
+      "collected_at": "2026-12-12T16:50:49+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -11749,6 +12629,27 @@
       "topic_tags": [
         "ai",
         "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "8b992690b6674a45aced",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcURsUkJBcFd2WTN4MXl5R21kREJ2ZksxcWxiLWZySkkxOE0xb1JERUhhWkM3SnZKWEN3cVV1SWpmaExHVEtKVjdDcjJhTTNUWkdZR0ZadU1aWHg3NWdzU1JmSzNUeGlMdTFwQWdnbm9xOENJOXJEcGY2MnZVZEJ3ZzVjOWJvTFg3aUZWT05MX2FWelRpbk1idDZWbWlweHA2S29CZlo5eFM2eExRU05RZ2lwLTNBQ0h0eU5pMGd4d1h5RkRCNllEaTBnSHdqNXU2Y1E?oc=5",
+      "title": "Manufacturers sound alarm on logistics hurdles stifling export growth - www.standardmedia.co.ke",
+      "summary": "Manufacturers sound alarm on logistics hurdles stifling export growth &nbsp;&nbsp; www.standardmedia.co.ke",
+      "published_at": "2026-12-10T20:53:09+00:00",
+      "collected_at": "2026-12-12T16:50:50+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -12256,6 +13157,46 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "692145a77f98a1720542",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa2pqYURReXowQ0U2N3hCU0xwczkxaXFRLUpmemtkVTFtRDJBMHpoVjJyY2M4Mmt2a2UxRWN4a2FIWklTR09hXzNsaEtrNUh0ckhQMERzSGpBY1lMWFZ2Q0xmYW9VZmhhdzFEa0FFak1LWE9xQ3MtanhnOVNWSnkxZXJuQnQtY0VDS0pZWGlQeHZQcE5BcHpwdmJYY3o3V2pvTW12cU5CX0lLUQ?oc=5",
+      "title": "Will Nebius Partnership Help Cloudflare Capture Enterprise AI Demand? - Yahoo Finance",
+      "summary": "Will Nebius Partnership Help Cloudflare Capture Enterprise AI Demand? &nbsp;&nbsp; Yahoo Finance",
+      "published_at": "2026-12-10T13:35:00+00:00",
+      "collected_at": "2026-12-12T16:50:48+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "3de1562e1220df76e13f",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd3Y0NzN5a1FOLWFrS1Rma1FXdC1lWTBUNElkU2ZMTkZyODZPYWE2aG9LT0t2bkZ6dm1PZGdraEMxSU1BLVNBU0E5RXRRN3VudFE3T0pFNHFtU1hBcFNXc0xwODJab0NXWGlwQjZyUHRLMkh1X0llV2hib1RfRjlNeFFidFpkMDI4SmlTa1Z1S1pVaTZVem1Nbk9BRWhrWFktVElDcnAyMWY5LVc5Z0tKNE5sLWlKclVQZlRKbWM1ZmJBOVJYa05uSVhSZEo?oc=5",
+      "title": "Solid Introduces AI Modeling Agent to Accelerate Reliable Enterprise AI - Morningstar",
+      "summary": "Solid Introduces AI Modeling Agent to Accelerate Reliable Enterprise AI &nbsp;&nbsp; Morningstar",
+      "published_at": "2026-12-10T13:30:00+00:00",
+      "collected_at": "2026-12-12T16:50:48+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "6225748a2a5f11725d2f",
       "source_id": "google-news-robotics",
       "source_name": "Google News RSS — industrial robotics and humanoid robots",
@@ -12639,6 +13580,26 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "e204e0d588a231b6b548",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZmxRc1ZvRnFuWXV6UF9sTmJkT2xIRll4a2twbi03RnR2d0NqZkJmZ2p6R1BiUXhTOXJKTUF6SUp0Z0Z5SUtxX2JTSWJiOWEzY1V1eDZjZ0xZZ0R6SlBVNU5yUnR5clliMjE4YkFPTEdzVU5XZTdCYzhJTy1ESjNCaXBzM2ZDUGxfX3lVUGFraG5ZSjhISUI2SnozM2haYjZtWl9PLVZ3Mk1xS0U5OXdvWTNKU003akJhekpKTVBsT3ZtejhxeWc0Yy1ibm00UFhGdXMwS0xlS3RINUJwdG00?oc=5",
+      "title": "Zo Computer Raises $20M to Put People and AI Agents in One Shared Cloud - AlleyWatch",
+      "summary": "Zo Computer Raises $20M to Put People and AI Agents in One Shared Cloud &nbsp;&nbsp; AlleyWatch",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "collected_at": "2026-12-12T16:50:48+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "d14a39f29e82f4e785ab",
       "source_id": "google-news-crossborder",
       "source_name": "Google News RSS — cross-border trade and export services",
@@ -12842,6 +13803,27 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "e41f7d962150326e7138",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQY192WWpzbDVlaHdqa1BmR3dLQzFGNjg2WTFVNldpT1lsa2wxR0tIN2pUWmhfcFdPWTZGSXNLcW9Zek0zZ0xyNklCaXp6dWlnRm5kdk1Xa1h6UVl1c1BfVmpxWGhQUWdVVDQ5d2xjZ0RuM1BGRmRYXzNycjhESVNDWE50Zmt0ZzRlUWI4OHlqeG9FekVzQXNJcm9GWm1Ra3N4UFR5akQ5RE9JSkRVN1ZURll6UGRiSVNZcHk2WVI4MTZ6dndxTTFmakw5dmVjRjRKZDhFbHZwU19vX095eTVPcjF6ek9CZkcxcHZyRFh5Y3VOUklmbDAxSk9UbXNkMFRfUFVhVzFEWGdnYkREajVYVE5VRENpN1N4NGI1VDI5aVFIc1XSAaMCQVVfeXFMUGNfdllqc2w1ZWh3amtQZkd3S0MxRjY4NlkxVTZXaU9ZbGtsMUdLSDdqVFpoX3BXT1k2RklzS3FvWXpNM2dMcjZJQml6enVpZ0ZuZHZNV2tYelFZdXNQX1ZqcVhoUFFnVVQ0OXdsY2dEbjNQRkZkWF8zcnI4RElTQ1hOdGZrdGc0ZVFiODh5anhvRXpFc0FzSXJvRlptUWtzeFBUeWpEOURPSUpEVTdWVEZZelBkYklTWXB5NllSODE2enZ3cU0xZmpMOXZlY0Y0SmQ4RWx2cFNfb19PeXk1T3IxenpPQmZHMXB2ckRYeWN1TlJJZmwwMUpPVG1zZDBUX1BVYVcxRFhnZ2JERGo1WFROVURDaTdTeDRiNVQyOWlRSHNV?oc=5",
+      "title": "Amazon steps up India push with AI, trade and rail expansion plans; targets 10% of textile exports in four - The Economic Times",
+      "summary": "Amazon steps up India push with AI, trade and rail expansion plans; targets 10% of textile exports in four &nbsp;&nbsp; The Economic Times",
+      "published_at": "2026-12-10T05:32:00+00:00",
+      "collected_at": "2026-12-12T16:50:50+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "84b44bad2a7d42bb7963",
       "source_id": "google-news-ai-enterprise",
       "source_name": "Google News RSS — enterprise AI adoption",
@@ -12872,6 +13854,27 @@
       "summary": "Kazakhstan and China Intend to Expand Trade and Economic Cooperation &nbsp;&nbsp; GOV.KZ",
       "published_at": "2026-12-10T05:27:36+00:00",
       "collected_at": "2026-12-10T16:48:03+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "2d53412467534c063405",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGZMcUdCSTB2XzJNXzZ3UWtsd1RKXzF3cEJGZU5oQXNKY3N1UVFsSzh3ZUx1ZkNTTlBUZzA2MEJKcUp1VTYxRU1zalRGRUNZd2pMb3c1aHBWejJldjc0Zk1CVU5CYzVWQk1MQmYxcEFXMGdkOXJlOFNHMVpLa1o1OGVqa19tRGNOa1F4SjNPQlVjNWpJeWZEWnl4WDNXREE?oc=5",
+      "title": "India Post And DHL Launch Global Express Shipping Across 12 Export Markets - Retail News Asia",
+      "summary": "India Post And DHL Launch Global Express Shipping Across 12 Export Markets &nbsp;&nbsp; Retail News Asia",
+      "published_at": "2026-12-10T05:26:39+00:00",
+      "collected_at": "2026-12-12T16:50:50+00:00",
       "region": "global",
       "topic_tags": [
         "crossborder",
@@ -24091,992 +25094,6 @@
         "research"
       ],
       "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "87c1bedcdb7378bd6ed7",
-      "source_id": "google-news-robotics",
-      "source_name": "Google News RSS — industrial robotics and humanoid robots",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR0lLalFkRTd6c3U2YjhUSlJDT01EWUFJVmZhdnRYZ1VGNERKd1lVOVYtdjlPRVl5WE94MGpCd19rc25URmlEZ19RbnMxMndPdjA0cmZjRENXZG5NMHJFeDc3SWZQbGhjWFV6MHpmRWhFNjEyMEVJcmRuVE9IZ1BDR3lUVnJYV2NNWkNpVnZweS1kRlV2bHBRbkpDX0I?oc=5",
-      "title": "Humanoid robot soldier wows China air show, but combat use may be years away - The Japan Times",
-      "summary": "Humanoid robot soldier wows China air show, but combat use may be years away &nbsp;&nbsp; The Japan Times",
-      "published_at": "2026-12-10T04:41:00+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "manufacturing"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "3c6888aeab39617fa21b",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZEVJdFgyazlnZVFwSGJNSkU2end4dU9XWXR0S29EUFctSjVfNF9kSGkzY3JUcTVpdFgwYmV0MzZjRU9sbjNrTlUxSlljZ2FCeUxfd0tDRDBKM3QzaVZBZDVUQ01BRlB3eWc1YVU3cDNxd2V4T3YwU2RfM1kzUWNJZjBIcGtPaWI3QTNwRFgxVThLUXVmZTdZQmlaVks?oc=5",
-      "title": "Financial firms put AI agents to work on core operations - TechTarget",
-      "summary": "Financial firms put AI agents to work on core operations &nbsp;&nbsp; TechTarget",
-      "published_at": "2026-12-10T04:14:58+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "c08ef76a3af3e82386b8",
-      "source_id": "google-news-robotics",
-      "source_name": "Google News RSS — industrial robotics and humanoid robots",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSU9xVERyc09EUVkyUHk5ZnhBYlROZWRkWURBZFR1bFV3NEFUc0c4aEZNRGR0SWJEUmpyWlQzbDZ3c1VlVW9uVS1PMjUzdC1SRmtNdkdwejJ0T2lQZjBOVkJTeFVYczNzVWNXWUFTTFJyN0JtU0JLY1A5bG1fT2NJaU9BVWszblFIbTNCb3h5eXpnTTJ1ZUczNE4wb0Qta2pwU2NnaE1KVGN3Wm5KYk9YTjhyRHdUYUtLWHAzUGh4cmdqMTNvWm94X3M2OTAtcnR0NFBlNThuaWNHR0tNaEFLLTBFMUFqWHFrUEoxbNIB7AFBVV95cUxOSU9xVERyc09EUVkyUHk5ZnhBYlROZWRkWURBZFR1bFV3NEFUc0c4aEZNRGR0SWJEUmpyWlQzbDZ3c1VlVW9uVS1PMjUzdC1SRmtNdkdwejJ0T2lQZjBOVkJTeFVYczNzVWNXWUFTTFJyN0JtU0JLY1A5bG1fT2NJaU9BVWszblFIbTNCb3h5eXpnTTJ1ZUczNE4wb0Qta2pwU2NnaE1KVGN3Wm5KYk9YTjhyRHdUYUtLWHAzUGh4cmdqMTNvWm94X3M2OTAtcnR0NFBlNThuaWNHR0tNaEFLLTBFMUFqWHFrUEoxbA?oc=5",
-      "title": "Humanoid robot soldier wows China air show, but combat use may be years away - The Indian Express",
-      "summary": "Humanoid robot soldier wows China air show, but combat use may be years away &nbsp;&nbsp; The Indian Express",
-      "published_at": "2026-12-10T03:44:05+00:00",
-      "collected_at": "2026-12-11T18:04:15+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "manufacturing"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "2c8cb6ab59a950176812",
-      "source_id": "google-news-crossborder",
-      "source_name": "Google News RSS — cross-border trade and export services",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbnFVbFNUNzhwQzVKLVBxVFZ0dVhMWVdaeGs0Z2xlR1FvQV9FUHltdGhxX2lOaHMyMG9kZ3pVeTZsSFFQNlhPX1FZaE5FRXpEWUFTekQ1eUE5bkJqZ0VXWXFiX3ctRXdBcktCSDVqSnc4blNSeGhuSlBRc3JrSEVkbzdhb1dic0pBdU9rd2h1ci1lLVdrU1RLYTFOWGxVQmh0RGxjclNZVFRFNmplRmI1dDJLZ29RQUZKUTRWUEVheW1nU1Y4S0FZOGd4WGhYOGloRTViSTdSeWljcGtvZkU0SWZxTWY1UnZ0UW1r?oc=5",
-      "title": "New port charter to cut operational bottlenecks, fast-track export processing - The Standard",
-      "summary": "New port charter to cut operational bottlenecks, fast-track export processing &nbsp;&nbsp; The Standard",
-      "published_at": "2026-12-10T03:30:42+00:00",
-      "collected_at": "2026-12-10T16:48:03+00:00",
-      "region": "global",
-      "topic_tags": [
-        "crossborder",
-        "trade",
-        "compliance"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "f9c3e18f82e9ada237f8",
-      "source_id": "google-news-robotics",
-      "source_name": "Google News RSS — industrial robotics and humanoid robots",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0ZsdlhZZ1d4M3VmbHJ2UzJ1WDNPMHd0TVpOVWFrUnFSX2ZoLXQtWUdPaWR4UkxPN2FoVVVtcjRoT1AzSFpKak9faEY3YUJpX0VPMFN0VHk0YmxRMmpVekpBT29oNlU5QmpRODRpdHlRUEJSWXFENTdQWXRlZWl1bWY3ZXVPMFhPWE5PejRxc0dWM1lEQVhQWGlfaHkzUWtJ?oc=5",
-      "title": "China’s PUDU D9 humanoid robot tackles rough terrain with agile, all-terrain mobility - Interesting Engineering",
-      "summary": "China’s PUDU D9 humanoid robot tackles rough terrain with agile, all-terrain mobility &nbsp;&nbsp; Interesting Engineering",
-      "published_at": "2026-12-10T03:20:00+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "manufacturing"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "a587ad9c4fe1aa8e3dd9",
-      "source_id": "google-news-crossborder",
-      "source_name": "Google News RSS — cross-border trade and export services",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQVUZmcmhKVTZOc1JMaldWc21fS01sRm1oNDBwdmhKUVBRX3lqbGpELWNhaVJ2cUNWSXJCWWJsdjNwYlNXSGN4Qlp2ZXN6RWV5ZmtkT1Bwa2FxQkZJTVBaNjFUa1BfaF9aTmpsU1FGQWtuY01yTEFhZmZIRFdJekxmbHczUFVaSUQzUUdvd21tUzhmWWxHQ0ZsOVl2bXNUbWxqTzMyUmNvT0xzUzZqbzdqelMweFVaRFRUXzJNX2dpWFhQZU5lY3J2dnByZjZqX2ZQcU1wQzlVUmdzT0hNV1lWd0ZxbVkwcXB1emZ5Y0FCY0xaZy1iZTMwZEpXVWFOVXBCY2dzZGRIZDJUQ0U1?oc=5",
-      "title": "New port charter to cut operational bottlenecks, fast-track export processing - standardmedia.co.ke",
-      "summary": "New port charter to cut operational bottlenecks, fast-track export processing &nbsp;&nbsp; standardmedia.co.ke",
-      "published_at": "2026-12-10T03:17:09+00:00",
-      "collected_at": "2026-12-11T18:04:16+00:00",
-      "region": "global",
-      "topic_tags": [
-        "crossborder",
-        "trade",
-        "compliance"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "f36b22d391c463173c92",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaURRQ3c5Q0JhSUoyWVpQZ1loc2tKY0ZBeHA1V1ZzRDFqWDVTVldGTmhmaDdzS19qTEhBeDliVzBTSWwzSHZwdzdKYUdzaDlha0ItZXo3SEh5aFNLWW40ZzFQVkFNMlE1U0tYVnNkNjZzX2ZJN3pIOGFtUklDY0ZHUThmVFJ0V1ZQanFMa09hQ2ItYWQyZ05BTGU5TkFOdU9LS2FSMjdneG52MUthRWZOX3JPSWNFWUxPN1VlTDdwdFU?oc=5",
-      "title": "AI agents are breaking the software pricing model; Microsoft is adjusting its meter - CIO",
-      "summary": "AI agents are breaking the software pricing model; Microsoft is adjusting its meter &nbsp;&nbsp; CIO",
-      "published_at": "2026-12-10T03:16:05+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "33894502c0e0d153b1a0",
-      "source_id": "google-news-robotics",
-      "source_name": "Google News RSS — industrial robotics and humanoid robots",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMG15eEROUXAyZnVoNEZaaHNLUDlPa0xSa25ab1F4cndCcnN3SlJoZU93WEJKSEsyRk4tS1oyVTNGQTNtOFFacTdZd1AwdFZKalJ4LUxySmZDcG51a0hzSEtoblJsSzRkalpOdHBwVHpEMUdHVVlWNTJSWXBpRWIyanAteWQ?oc=5",
-      "title": "Safety standards remain hurdle for humanoid robot adoption beyond factories, says NXP - digitimes",
-      "summary": "Safety standards remain hurdle for humanoid robot adoption beyond factories, says NXP &nbsp;&nbsp; digitimes",
-      "published_at": "2026-12-10T02:49:21+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "manufacturing"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "964fb40283f1575ad749",
-      "source_id": "google-news-robotics",
-      "source_name": "Google News RSS — industrial robotics and humanoid robots",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZVBqWTVHWENEdExFUjFrT1pPdGFTcWVRNnFCRktneGtVX2RKMUQ4T2poQThFSEhaWnd2UDlIMk00Njg1MkVVOHZjQU93S0lETFFEa05WS01vbWdyOHpmenVqTmQ3M25BX0Z0ZzVGVHFlTjhzTFdkdzZIbDk1elFpeERsdklZRTVZUnhXYVpDcFNiNkNWT1dzOUEyZDFubHVfTjYzUXlEanVseVhFdWp3Z2pSMUc3dk1QUnp3U3pHM3U5VEYwUWtIRWVPenVJQWtUUUtF?oc=5",
-      "title": "China unveils humanoid robot soldier at Zhuhai airshow, but combat deployment remains years away: analysts - 联合早报",
-      "summary": "China unveils humanoid robot soldier at Zhuhai airshow, but combat deployment remains years away: analysts &nbsp;&nbsp; 联合早报",
-      "published_at": "2026-12-10T02:49:19+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "manufacturing"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "299e9f63962e668b0a73",
-      "source_id": "google-news-robotics",
-      "source_name": "Google News RSS — industrial robotics and humanoid robots",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcmplNUYzaDNKSzBhVHVBa2xDODVVQVBVOFI2OHpyMlhyRFlYbmVnek9mNjdtU09HeGJOVDdiSXgwWUZxT3dESTlfQ0Q2VTNDWTRFU0ZNcnFXaGZoOXZLN05HSnlva0hYbEJjN1B5bFltcDl1dU4yU3F2R3pJcjNJdHdfYmU1OXB5Tmc3U3dlQjNxbU9rcEdyeVJ4MEZQVTNFeGV2VVo0TU41UC1DMkx2d21WR0N1YzVld3c?oc=5",
-      "title": "Analysis-Humanoid robot soldier wows China air show, but combat use may be years away - 740 The FAN",
-      "summary": "Analysis-Humanoid robot soldier wows China air show, but combat use may be years away &nbsp;&nbsp; 740 The FAN",
-      "published_at": "2026-12-10T02:46:20+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "manufacturing"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "04a16698493cd00db347",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa096NkQ4aWNtaElMM2VwdXQ3MGN2b0hIWktGWXhKWXZkSFo5UktjMkktTDJ4a1lvUGd1VDB1aXlXeXJFNTdwczR1Z2pndmFMM0VjZDVjMFU2QkVTVUVXOEJ4SXBuRzJ6WUFTOVNUZXlkY1VjVGhSLVlLaTJZRTk2eUZpVHFWY2tQd0U1RU5fZ1k0aUk3LTNEeA?oc=5",
-      "title": "AI agents are now speaking in a secret language - CNN",
-      "summary": "AI agents are now speaking in a secret language &nbsp;&nbsp; CNN",
-      "published_at": "2026-12-10T02:45:08+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "a47b2115d8e654932b37",
-      "source_id": "google-news-robotics",
-      "source_name": "Google News RSS — industrial robotics and humanoid robots",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQThhdjB3ak5YYjFaaFQtOW9zb0xoTFlnZnlsOFJnaWZuc1RFdl9JcDF6SjU4cEVYbFZudTU1YU1RVmFsbHJwZzhLRXdLRmMwX3B3WUItc0NHRjctZTBSTTh3RE5KRzdndzFSRzljbEl4N1VGcm1RS0poX0RyeWFURWJkNnlVYlVhRWthYkp4Sk5BOTV5eHNSNTkwVS1pQ01Jb3g4aWY4T2Rwa3E4VzFTSm5R0gGyAUFVX3lxTE9BOGF2MHdqTlhiMVpoVC05b3NvTGhMWWdmeWw4UmdpZm5zVEV2X0lwMXpKNThwRVhsVm51NTVhTVFWYWxscnBnOEtFd0tGYzBfcHdZQi1zQ0dGNy1lMFJNOHdETkpHN2d3MVJHOWNsSXg3VUZybVFLSmhfRHJ5YVRFYmQ2eVViVWFFa2FiSnhKTkE5NXl4c1I1OTBVLWlDTUlveDhpZjhPZHBrcThXMVNKblE?oc=5",
-      "title": "2.05-meter-tall humanoid robot with 'super brain' unveiled in China - The Korea Times",
-      "summary": "2.05-meter-tall humanoid robot with 'super brain' unveiled in China &nbsp;&nbsp; The Korea Times",
-      "published_at": "2026-12-10T02:40:03+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "manufacturing"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "74cb845ec9c55cc9c545",
-      "source_id": "google-news-crossborder",
-      "source_name": "Google News RSS — cross-border trade and export services",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRWl3Rl9WNW5laTFyQ29OTW9yRmpRcnNDYnU0ZFhwQUNiMjJ2eVVISlVscWFIamEwbUFpQWdMaHo3SW9SSU9DN3QzbWhVTWpwUEY2dnJxQkVYVmd6S1J2UXU5dVRqRFVqT1FQUUNNbUFoVm9fTm5DTVFhX3BLem15b2lZaVJITmJ0NnZKUUd6U1BqN0taT0IzSVlOYVBfWU9yUGQ0QnpLNEdBbTF6ZGg0VHhKTQ?oc=5",
-      "title": "France, Vietnam move to strengthen maritime transport, logistics cooperation - SGGP English Edition",
-      "summary": "France, Vietnam move to strengthen maritime transport, logistics cooperation &nbsp;&nbsp; SGGP English Edition",
-      "published_at": "2026-12-10T02:37:51+00:00",
-      "collected_at": "2026-12-10T16:48:03+00:00",
-      "region": "global",
-      "topic_tags": [
-        "crossborder",
-        "trade",
-        "compliance"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "a1142b9315af61d0623f",
-      "source_id": "google-news-robotics",
-      "source_name": "Google News RSS — industrial robotics and humanoid robots",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxLTluMlBVZzVsSEM0R0NoNWl3OTh6OEZ5VmdUVmhZSFdGaGRSWk5tYURkN3ZaeEFHbGd6NjBsTGd2cUYyMDY4Tm1TYVVJd0JpRV9iakRBcmJyOGl2Sm11YnNGUGsxUDJLdFJJUXQ4RDN3NkNz?oc=5",
-      "title": "Humanoid Robot Mass Production Set to Accelerate in 2027, Lifting Korean Suppliers - Businesskorea",
-      "summary": "Humanoid Robot Mass Production Set to Accelerate in 2027, Lifting Korean Suppliers &nbsp;&nbsp; Businesskorea",
-      "published_at": "2026-12-10T02:18:10+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "manufacturing"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "273796a5cda696f209b2",
-      "source_id": "google-news-robotics",
-      "source_name": "Google News RSS — industrial robotics and humanoid robots",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMlh5MTE4SWUtN0JBTklidWIzd2RBZkE2R3Q2b0pxdGxHM0Q2cVNFZWxBUWNLU0ZfczU4UGEzY0JKY28wa1RJcVN4bUxvakhvX2R6MF9wZ2FKN2s4WkF6bUFaTmo4ODVVZjRTRUVhc2xGdHc3UGVJbDgzU0RrOXZDaUk0YkpsRy1ERHhZclRPU2QwX2t5ckNCWlVmNU8ydk1rZklaRThvbw?oc=5",
-      "title": "Turkish engineers build world's tallest AI-driven humanoid robot - Anadolu Ajansı",
-      "summary": "Turkish engineers build world's tallest AI-driven humanoid robot &nbsp;&nbsp; Anadolu Ajansı",
-      "published_at": "2026-12-10T02:08:59+00:00",
-      "collected_at": "2026-12-11T18:04:15+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "manufacturing"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "f2f28c050446b854bdda",
-      "source_id": "google-news-robotics",
-      "source_name": "Google News RSS — industrial robotics and humanoid robots",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOU0MtNDA1RWdLemZqYkl3aUxFMHZzbTFyMzBsMFpLX1NyN2pxMXU4M2F5QVhlREM1RGhqdF9NamVpZVVxY1o4b1RhamdQVG5WNlNtRXRiTEJYZTdNV2RQUnd0cHZpVTgzTmVCbFpBQmI2Skc2Q0h4R3I0V3dEdGNOc3FZb3pYa1VaX3pOX2ZIN3dSOEJqdV9CVXFmV25ydHJLVFNkUzZWaTJmMndHYVVFcFg1NldfUkhqSFZMRjNOYzQyb2dJcXc?oc=5",
-      "title": "Panasonic Invests in U.S. Humanoid Robot Developer Noble Machines - TradingView",
-      "summary": "Panasonic Invests in U.S. Humanoid Robot Developer Noble Machines &nbsp;&nbsp; TradingView",
-      "published_at": "2026-12-10T02:01:00+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "manufacturing"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "89e949d34a261f16427d",
-      "source_id": "google-news-robotics",
-      "source_name": "Google News RSS — industrial robotics and humanoid robots",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPakRuRHFpQjhycDR1b2xEQTF6TGxEQjZ4c1RvT0tkb3pELVFpazh2MTZHSUc3Q2l0bXNDTDIxemduTzlET2xJbzZ4TXNfLVFSZ3ZkNEpsVGpHMHlTNnhjclZuZFpva2JKZThYMEFkcVFPRGVGSHIzZFFvN0dKRHFMYWRDd0ozSVVPRFBFbTI3WnZwMEZraW5HVGQxNzhIbVd4NGpLUjk2OE9WbDFnN1k4b25NVdIBswFBVV95cUxPakRuRHFpQjhycDR1b2xEQTF6TGxEQjZ4c1RvT0tkb3pELVFpazh2MTZHSUc3Q2l0bXNDTDIxemduTzlET2xJbzZ4TXNfLVFSZ3ZkNEpsVGpHMHlTNnhjclZuZFpva2JKZThYMEFkcVFPRGVGSHIzZFFvN0dKRHFMYWRDd0ozSVVPRFBFbTI3WnZwMEZraW5HVGQxNzhIbVd4NGpLUjk2OE9WbDFnN1k4b25NVQ?oc=5",
-      "title": "Turkish engineers build world's tallest AI-driven humanoid robot - US Muslims",
-      "summary": "Turkish engineers build world's tallest AI-driven humanoid robot &nbsp;&nbsp; US Muslims",
-      "published_at": "2026-12-10T01:53:41+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "manufacturing"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "575169a7c441f2abe730",
-      "source_id": "google-news-robotics",
-      "source_name": "Google News RSS — industrial robotics and humanoid robots",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa3hUTXJHc0k3NXp6MVI1TzExbFJLWFRQUzZOcHprWUtUem5iVjJ2M29vc3llOG9IVDFpZkdKdzh2V3Y5NnlLWlhnX1NaRG45NG5JQ3EwaTJtRGViWlE2V0RLM3FpV2p0N1F6OFgtTnUtMWlYVlc2dk5jUThGaEtIUlY2ZlFDckNBRnVzVVBfa0cxZ1NNUXN1RGRNOXVDUHBQb2phdVM0eFpYWDRNdE1BbHFFNWNKOEZRN0hr?oc=5",
-      "title": "Humanoid robot soldier wows China air show, but combat use may be years away - The Straits Times",
-      "summary": "Humanoid robot soldier wows China air show, but combat use may be years away &nbsp;&nbsp; The Straits Times",
-      "published_at": "2026-12-10T01:49:00+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "manufacturing"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "10a7079de35a39272313",
-      "source_id": "google-news-robotics",
-      "source_name": "Google News RSS — industrial robotics and humanoid robots",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcklka0pEdl9GaGV2NmRlX0dMT1BwMXVZWUZ2ZHJlRnlKSVhnVnZrVVBMb1VVTnJNdEtkM0JBei1vR3hMSjZXdXpYc1ZlcjZpalBjOEtWdjN2bXZPYl93RHdURFB5cFRyVlc4cDhRX0tjUHdneGhRT1diX2JHWUpFU3JCVlNwcXdLOFNRTzM4QmF0TG9zSWhUbTFUM0czQ2tKTDYxcWx2UTRtbUZVeHhnYjFKd2tib0FmVlNn0gHAAUFVX3lxTFA4a3JiT3RIY2dteVJWMTRXeVdxMWhZY0NrbGs1blpsY1pSMU9qM04xMnRtM0NSRkQ4dzJUZExpRnFsbHMtV2o3YmYwVUVKYURrcnA2Q1JmUHB1YzY5akZqdlVTRWRhZDhUMGFaWTNCMkpWdUR3dHZrQUVHeGdHckpqYlFmeExNd3Q4dnRqRkJNd1FhYXBhTzZmUXI4WHNEd19yaWRJb2M3bzlYSTdfUk1CdDZEaVRzTG5fOE1tTUNNNQ?oc=5",
-      "title": "Analysis-Humanoid robot soldier wows China air show, but combat use may be years away - ThePrint",
-      "summary": "Analysis-Humanoid robot soldier wows China air show, but combat use may be years away &nbsp;&nbsp; ThePrint",
-      "published_at": "2026-12-10T01:30:03+00:00",
-      "collected_at": "2026-12-11T18:04:15+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "manufacturing"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "dda2c0d2f24d1fed572a",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcFZsN0liTkl3V3RsQ2FTbThDcFVjaFB0STJtc0l1THdqWnNSbWFhR0RjY1BCNEJRM2pidm0xaWRhTWNxR2k0MEwwdnVVeUdRc1VfOTlTZkNISGtIYm1lVlh2Y1ByNlExdjdIOHVwOE01dVNCdlBkdkgtU2JMQlJzZHVpNFlyWjFzbEk2TnZQbkZ2ekRxcmtJa1I1aW4xSEc2aDRCOERDam9xNUV0UU5WcjlYVW9ndC1Bczg1ZTJB?oc=5",
-      "title": "Meta Faces UK Antitrust Investigation Over Blocking Third-Party AI Agents From WhatsApp - Engadget",
-      "summary": "Meta Faces UK Antitrust Investigation Over Blocking Third-Party AI Agents From WhatsApp &nbsp;&nbsp; Engadget",
-      "published_at": "2026-12-10T00:29:00+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "ed995fb3ffb6e62e0ffd",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0l4Ylptb05uTWdaQ0Z3R3V4ck1obnptUkhEU0FoZWthLVpiNkw1UG9qUGZtZFB2NlhHNkZMcWI5aGM3WnoyS2RmaWF3Yk5TN2tLLUxSWUo2bVpZRjVGWTFNS3U2S1ZyLXJRekRKcVFqamhYclJkS0VnRmp4bU44SFNiLWlSV3NTeVhDXzhsa0s3aElYdjh3TEk5UUpUZXp0X1FGRFB6RmIyem82eG8tYTIxUkFCa1ZWRndPWA?oc=5",
-      "title": "Pharmacy AI Agents Need Explicit Limits and Human Oversight - Pharmacy Practice News",
-      "summary": "Pharmacy AI Agents Need Explicit Limits and Human Oversight &nbsp;&nbsp; Pharmacy Practice News",
-      "published_at": "2026-12-09T22:57:37+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "9a7bf8d6df023af1741f",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0hkT3B1VGI1eWFrOWliQTV2bFo1Ml8wZW1naGxxUVI0Ni0xQzBJXzF0WDRXeEJTd2poUDB6VUdoZnF0aG12czM4UGJCaWI1Zk5ERHlJRmJibjRCcmN0aFVORUtTTTBkcVEwMzBlVmwwMXlIaDVwTzBON1NxZC1XMEQzc01SSUUzVkNmcHdpOVB2MGcxdGVyYlYtMU9FM0lSMGNMZzkwam1yU1M3NjI5ZGdaZy0?oc=5",
-      "title": "Before AI agents act on the network, operators need a control layer - TM Forum Inform",
-      "summary": "Before AI agents act on the network, operators need a control layer &nbsp;&nbsp; TM Forum Inform",
-      "published_at": "2026-12-09T22:57:04+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "8bcde8d3d4f49339cf5b",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR1NxYV96MGxkbjVoOURBSkZSMEdsUG8xd1FqOVJRUEhRRmNoWV80RDVsMG1TQUNMdkFWSTkwSkFhT2w4UkhZelBrODVKSmNDX3A5aE04d0lkWm9oNW53b2l6SHZfZERwXzVhbTdKSVRVVFYwVmpMQ2xPRWExMXVQLXJRTGdBMEFOam9pem02anBHVTByaEE?oc=5",
-      "title": "Enterprise AI: Spending Keeps Growing - Morgan Stanley",
-      "summary": "Enterprise AI: Spending Keeps Growing &nbsp;&nbsp; Morgan Stanley",
-      "published_at": "2026-12-09T22:45:16+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "0a1c67b3a62019d34808",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc3ZyN0syM1liWTBSWUpqV2JuenlyQVJ6anc1aGJ1bUc5VktJVUNkQkdOSVNOVENLX0dCNXktT1JuMG9aZTlCSEpmS2hwelRrWERoMDU4M05LTzNtZ25wX2RzQVgxN0RGdDJrYTVpSTl0eW5YU3o3eEZ2ZVlicVhieFBHUHFLQ1ZPcms0Z3ZFTGtxOUZnS0RvZWdVaGViekg0RW0xM014a1IyMUkxaGwyUlVDZDFDVjN6TlpENHVKT2owNjFjTEE?oc=5",
-      "title": "TSA Releases OrchestrateSI Draft RFP for Enterprise AI, Predictive Analytics and Workforce Optimization - OrangeSlices AI",
-      "summary": "TSA Releases OrchestrateSI Draft RFP for Enterprise AI, Predictive Analytics and Workforce Optimization &nbsp;&nbsp; OrangeSlices AI",
-      "published_at": "2026-12-09T22:42:00+00:00",
-      "collected_at": "2026-12-11T18:04:14+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "fe576fcade0658b7b7ac",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORmdjNnEyazVJUGd5TEM4SHVpTkxOWGZHY3piSFFvUThjOWk1QXRYZF8xZ3dRdU1jRUsyLUFLbVNkYm1qVXdnbHVKaUpJSndQa1B0dnJvV18zdjRYUEhBeXc4bmgycFNHeFVjbGF4aW9PRVdBS1dpc2d1UDRXRjNFTEFTYnU2Q1Vra2c?oc=5",
-      "title": "GXL CEO Christine Lemke on building scientific search for AI agents first - R&D World",
-      "summary": "GXL CEO Christine Lemke on building scientific search for AI agents first &nbsp;&nbsp; R&D World",
-      "published_at": "2026-12-09T22:27:44+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "b3d4e6e0772219fb03f7",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUVlZbHB6RXk4N1lCdS1MOFdiVEJBSmN0Z1QzdFZQWl9OYjFFMkVEbUpNVk53SGhGNnZpQTNiSFBFTUxCaXNQS2kxTVU2RkJuWXNpQ1VhTFNYQjFrU2V5UTRnQWQtcFhsbm0yR1U0bjk1alMyd2JPNlA1WXJNWnF2aEE3b2hmU2h4T1A1c2ZpY29HWnlBdVdhVUFiMWV3YTM2YUdMb1VyV0UxaS1oOG9n?oc=5",
-      "title": "Xage Security raises $65M to protect critical infrastructure and AI agents - SiliconANGLE",
-      "summary": "Xage Security raises $65M to protect critical infrastructure and AI agents &nbsp;&nbsp; SiliconANGLE",
-      "published_at": "2026-12-09T22:24:00+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "b8cc1d77fdf478b5b28b",
-      "source_id": "google-news-robotics",
-      "source_name": "Google News RSS — industrial robotics and humanoid robots",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMzBia2ZBX3lrZk9GMGE4dHg5Z21GNjNFdEQwekg5ejNGWjZIRE00X3FmUUxuNVpGMGs0YnVKYlVrZjhsb1hySlB1TkF6eHhydXBkUjR3cmtOTWFjSGRBSHFmTFFTa2xSRTA3UDFYNllfY3NqQ05FOS1BM3NVV1FoX25n?oc=5",
-      "title": "Agricultural, Industrial Robotics Maker Burro Plans Pa. Mass-Production Plant - Thomasnet",
-      "summary": "Agricultural, Industrial Robotics Maker Burro Plans Pa. Mass-Production Plant &nbsp;&nbsp; Thomasnet",
-      "published_at": "2026-12-09T21:17:12+00:00",
-      "collected_at": "2026-12-11T18:04:15+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "manufacturing"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "39ae537d4063520b7d5b",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qN2dPYzBVTjd0emxCQ1ZMeGtZNE9RRDFCajk2QlFLR3BkaFdVSVhnOXgzbTlsSmZuQklUTXhUMU1JWmd0cm01VlZsVUN3aTc5SWZtLUpOeVJRRXNvV2o1VjBiYW9qQUd3Q0E?oc=5",
-      "title": "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp - Mainline Media News",
-      "summary": "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp &nbsp;&nbsp; Mainline Media News",
-      "published_at": "2026-12-09T20:55:24+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "7494fe19f1a76cd250a1",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMDBrd3VZTWozSGxXNDhEZFBpSzgwb2VTQjNsRTRJN3FnWVAyNFRqQzVuTXRlS2NxT3dNTkZQeEpJWFlPRWdBemI5SWNqUVV6QzRHdEw1ZTNYTV8zR1Y3UjZ6eU9HbnhPeHZsSk82TVpaNmZCOGFrMEZRTVhxN0JGMXZ0WnYzSzlyQlhhLVlNUXk1VG8yckhIV0dEdmhOUXh1N0pWM0FnZlE3WWc1?oc=5",
-      "title": "Ugh: AI Agents Now Allegedly Communicating In Language Unintelligible to Humans - SFist",
-      "summary": "Ugh: AI Agents Now Allegedly Communicating In Language Unintelligible to Humans &nbsp;&nbsp; SFist",
-      "published_at": "2026-12-09T20:45:22+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "768bdae537b68d85a352",
-      "source_id": "google-news-crossborder",
-      "source_name": "Google News RSS — cross-border trade and export services",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNy1vNHdNTzN6bUUwekg1TVNGTTBxSV8wR09HTEFDY3dMU1ZhMzhTM3lKc096c2Q5M1QtRXEwaHFFcFBORExscy0yb0R2a0R2VFI0VHBhallyUGJzcUVFYm5TcnVHUGY2emhjbW42OTZqRlN5QjBvdnVTLTRCSU16dXdkOXhRVDV1dUtEdEZFMGtodmJSU3dqRmstdkhIeURUWGZHS0xwNWMyUVJ0dE1TRFBVVmpsX2VRelZVV1Brcm1Vd3FRMWJrcTdCeUktblFmX1BlV0ZGbEhPR0tTS1VINVNMYw?oc=5",
-      "title": "LBC and Malta Enterprise Discuss Logistics and Trade Cooperation - Libya Herald",
-      "summary": "LBC and Malta Enterprise Discuss Logistics and Trade Cooperation &nbsp;&nbsp; Libya Herald",
-      "published_at": "2026-12-09T19:32:00+00:00",
-      "collected_at": "2026-12-10T16:48:03+00:00",
-      "region": "global",
-      "topic_tags": [
-        "crossborder",
-        "trade",
-        "compliance"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "e2f884a5cb6cde71f86c",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT0tmbWcyYTZxSGtqM0V2aTZ0bi12UUlRSGFEN0E1Z0hEeEdiTmwtc01fWHJZdUhiaC1sSGlGSTEzTFBIZFRRZ0JpRzRmdFI3NmRmTWNwcEt1Ymp3YmdHcGlTSmFvdDJfWkF6RTJ3dktsWDJMVWkxNXVicXlUcERxUjY2djJmaWNqMEFtek5NNUV0TnVNYU5hU1RYQzZRNjZPLXVFME5BbDZ3U3pHUFE?oc=5",
-      "title": "How reusable guardrails can help enterprises deploy AI agents faster - CIO",
-      "summary": "How reusable guardrails can help enterprises deploy AI agents faster &nbsp;&nbsp; CIO",
-      "published_at": "2026-12-09T19:31:01+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "a5ac32e210ede04ce85e",
-      "source_id": "google-news-crossborder",
-      "source_name": "Google News RSS — cross-border trade and export services",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWWdDcnl0Q05aOEZmUTJWSGdCdnFPLVgxQVlYWUMwZlN3eHFSR3g0Q0dDN0lwWml4dlB6dmtoTXZxU2o5eXduNnZQaTVtZDU1eFRjU1ZySFZEQW1iXzctMElUcm1pUFZ1V2NVMmt4bHZuOEdNTkZLWUdFV1E1cllOZTFwb2lRMkRlWEE?oc=5",
-      "title": "Beyond Trade Preferences: Armenia’s Export Challenges - EVN Report",
-      "summary": "Beyond Trade Preferences: Armenia’s Export Challenges &nbsp;&nbsp; EVN Report",
-      "published_at": "2026-12-09T19:13:06+00:00",
-      "collected_at": "2026-12-10T16:48:03+00:00",
-      "region": "global",
-      "topic_tags": [
-        "crossborder",
-        "trade",
-        "compliance"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "ae7ce9b8388f8ebb2d6a",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQamdZQm1OR1RpTFFNX1RHY19uNy1QUGNZSEYwc0oyem5tTXFhbk5Qb041bmdRdmZaaDB6bi1fTnBKa3hEZjVjT0xkMDA1dko1ZXZ2Zy1QLTB3OUVDRU1haUVDVXdUYkhXOFZZOExtd0R5c1RzbzZkZXg2MXNMQzRab1hqeXlfY2ZHZnRxcGY5R2RRanpOcFk5ZVZxdTVpcEhycTRTLUtkTHZHbTIzRk45UjNwN3FWNDdFMDNLb3J1QWYxQWwtR1ZkRWVlYm04d3dTVE5YMUVsaW5PSU55VXA1ZTFuWHd5QW1IVzRiM1FGbnRCU2hoajdydlAyY3c?oc=5",
-      "title": "Tech leaders warn AI agents are developing a language humans may not understand - WINK News - Southwest Florida",
-      "summary": "Tech leaders warn AI agents are developing a language humans may not understand &nbsp;&nbsp; WINK News - Southwest Florida",
-      "published_at": "2026-12-09T18:59:00+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "1e2b22d5fa9a3cfa1306",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX2dzbld2bjdSdGRHNzl4M1RVS2tKLXhtX1Z6UjdreEFJRmx5SmZyNjZPVmM5XzhPZ2R3d25NdF9tVU5TWmFlQmJBeHJDTnlYYUliX3VhYWU4RG55OXMzV1pUTGxOVHdEck8zdlRRcEhzQ0Raa2lZRGNMSnBjb0c1V3ZqMXpCMWZMUVdSQm9oeW44X21fSm85cW1pLVE2d9IBowFBVV95cUxQMkFmSk1GZ1c1aE80VjBvN1J4Ry1kNlJiXzd3NE9wM2t3LWV2c0l5aFNNeEtBSmg5N2prU1ZndnRRTTl6aVJ5OFR6UGdndTJSaXhtUXJSeGM3ZFNicTdDYjdKU214U3NuM0t0WVY0Ym03S25Rd21FTmxLcExwanZwVHJuNUI4cXZxX2VVR0xsdTFSYXlzZnIzNFFhY2g5eWhxY3Bv?oc=5",
-      "title": "Britain investigates Meta for blocking access to rival AI agents - upi",
-      "summary": "Britain investigates Meta for blocking access to rival AI agents &nbsp;&nbsp; upi",
-      "published_at": "2026-12-09T18:56:34+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "0bad6b12687b96e0db60",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzdYMTlJb0xGSzdRMlFBZXpENzUwM1JuYjlFdDRpX1RBOXl0eEJLbU1BRk5qVFpsMnQ1TGJBdmFpSFFyWjdZaWE5VEEyempRWVIteHhZR2hfVGJHb0NsNUNTX1M3LTNIVnUtN0lobGNUUTBkLWhxMjhLVXBWTUlrMEJFOW5iWU9RZW9teUoyRkk3YnpWX0stWE9FZHRRSFVUYk15S3o5MV9HdTdKQWJWQUFGdktRcFdYWlE?oc=5",
-      "title": "Guardrails for AI agents: AWS managed proactive controls in CloudFormation and CDK - Amazon Web Services (AWS)",
-      "summary": "Guardrails for AI agents: AWS managed proactive controls in CloudFormation and CDK &nbsp;&nbsp; Amazon Web Services (AWS)",
-      "published_at": "2026-12-09T18:50:31+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "d5fd7712b259f5aea828",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc01objFEYUVFdzVyY3p5YWJyUndweE5pR2FNWHZnVXd2Z0g2NXcwSHRFZ1dLRGpHd1Y5a2hJYzVjZWttVXJ0QnppMzdMT3B0a09tR0dET2lUbFZEbXU2amI3VlBnWUdyaG1UNHRTVEEyQTF6a0piRVBKRkNEanZISzhIVFkxV3Z6QWlxa1pwd0FCZGJEOGlFWmpldnRFMzF0TVJz?oc=5",
-      "title": "HP Wolf for AI confines AI agents to a hardware sandbox - Techzine Global",
-      "summary": "HP Wolf for AI confines AI agents to a hardware sandbox &nbsp;&nbsp; Techzine Global",
-      "published_at": "2026-12-09T18:45:00+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "c62907eea16b11bbd069",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa0hUc2s5U0daQmt1YWxFLUJVUXp1bVRUVzVsUjVpLUFnd3JmUDR1dXlPN2Z6VDRYeG1JVXJzRThoNWE4UmNDelRUeUhtMjNBNTQ2R0Rxc1RYUjZYcHo1b3U0MnBKazRmMXM1T1lUNVZXOUQzN3ZsckJfUW1oREw5d2cxMWkwQmc5OFlQR3BSYk84Y0ZyWUE?oc=5",
-      "title": "‘Who goes to jail?’: The question stalling AI agents, and why AI-native hires turn into ‘slop cannons’ - Fortune",
-      "summary": "‘Who goes to jail?’: The question stalling AI agents, and why AI-native hires turn into ‘slop cannons’ &nbsp;&nbsp; Fortune",
-      "published_at": "2026-12-09T18:32:00+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "b45f08055eb8dec87099",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdVVUWnRoYkY0XzNmNExiZWRrbVpZMnEzbDFubjdVNXBGMzZFUHF1cjIwUGVJS2ZtenZOM3ExS19SNzctMlhNbnpaZGJIbkFaWlN6RGR6TXN6bFEtWkdJR3hpVk5RYXNWeUpjOE9TNmw1OEdVb3ZFOW82aF9FcXBQSk5RWnZIOWJUUmlLYnRoMFV0d3dENHBDT1lXUXRYZDNTTHRYMENKUVcwempMMGZQMndPZEpSdXNQRW9STXJLaHZKbXBMcFgxUjBZblFSQ3pI?oc=5",
-      "title": "Orreco introduces AI agents that analyze tennis in style of specific coaches - Sports Business Journal",
-      "summary": "Orreco introduces AI agents that analyze tennis in style of specific coaches &nbsp;&nbsp; Sports Business Journal",
-      "published_at": "2026-12-09T18:25:42+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "b1e92a95c287959bb474",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeHo4ekUzSmg4ZkdzMHk1TmRLQ3ZYTkR6dnNENEhRTGlyZTgwcjVuWEkyMDNtWllhQzc5ZE1CRkRVUXJuUmg2WUx5bzBMcDZWaUxmZ0RkcWZnS3hKZVpWNEVRNGxheEhRTEJMVmdIVkVBc1I5ZWRoQXdZaDFZZlRyNGwxZ1g?oc=5",
-      "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter - Decrypt",
-      "summary": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter &nbsp;&nbsp; Decrypt",
-      "published_at": "2026-12-09T18:15:03+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "822f8d8a6aeac5368bb0",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFQ2TjNUbzZsNVctQzRqcmhRbXBFdkN4ZnJrbW1CSVpMRW1mcWpueGtrMFBpRTBEZEJrdngwVDhzN0M3N1k5MkpwTExDeVI0eU4xZWdYdnAwbnVmSjdCV29WSFk3U0Z2MXRZZWJBYjYyWEpVM3VnVmt5elh1OGU0LVBBR1BFZ0pqQjI0eQ?oc=5",
-      "title": "How to keep AI agents from blowing out the budget - CFO Brew",
-      "summary": "How to keep AI agents from blowing out the budget &nbsp;&nbsp; CFO Brew",
-      "published_at": "2026-12-09T17:51:46+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "c8c9608f9357b349f86b",
-      "source_id": "google-news-robotics",
-      "source_name": "Google News RSS — industrial robotics and humanoid robots",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUTRzVkVZdWNZQnJMSnB1SlQ5UTR2MmJJaUh4a3RyYTJNOWlTWXZrakY3S09BVzNuRmQ0b29BUmxfZnFldkV2V1dKWHk2MjhwOVpqelRsdlJ6TXptbnB3X2hTRkRfelY1VzMxX3hmQmlEbzBtQlAxVF9zNWFHQlp1anYwRkZNaWg4aGFoT2RyY1pheGZfNG00?oc=5",
-      "title": "CFOs report a lack of control over agentic AI-related costs - CFO.com",
-      "summary": "CFOs report a lack of control over agentic AI-related costs &nbsp;&nbsp; CFO.com",
-      "published_at": "2026-12-09T17:41:10+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "manufacturing"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "56537829901ebb09709e",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZEJ0d1R6RzFyMDNfMnJ4NkNxMTBzVWRFSVBpNGNsTnhjdm0xSm9rVG9GRzNMZndZRFlpZTZ4bkZCc2tkaDJYMFNiWGo4VERvTXV0eG5JYzA1eUlVTElqSlRXR1RsczNrdDFlYmg1bjI0ZmJ5dEt5RU0xczlVTTY0elE1RnlJU25sbDRPZDEzSlo?oc=5",
-      "title": "Meta Faces U.K. Antitrust Scrutiny Over AI Agents - WSJ",
-      "summary": "Meta Faces U.K. Antitrust Scrutiny Over AI Agents &nbsp;&nbsp; WSJ",
-      "published_at": "2026-12-09T17:39:00+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "8c785de5ec3606047cc5",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZW9QcThLOVNyVHVGNDNEOGgzdlJ5WWg2aVhTZzZoYmgyM3hRMkRVTEwtakN2Mno3SjJRZGZINnRpbmo5S3E1aDJnQXlVa2lvRXJJV2drci1RRWpYa3BZY0JlWklTdG5SMUw2YXc1RzRwcGVLQ0FpbGp1TXhSSDhEdjJ6dWhDZ1ZjUnB3YTcydHRuQ2lIeklDUjVqbXJtMjFZOGVUS2luakxjdFd6S2M0?oc=5",
-      "title": "Identity vendors expand controls over AI agents and delegated authority - Biometric Update",
-      "summary": "Identity vendors expand controls over AI agents and delegated authority &nbsp;&nbsp; Biometric Update",
-      "published_at": "2026-12-09T17:29:00+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "9bf237b280bf6587ccbd",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPTTZ2MUJMWU9ZcVhyQi1tSlJQRFVlMnJwY0F6amR6WWtjTGFhalBnV2NCWlFxSXV4a2Eya2NFU3NyMlI1UlVnZGFwRDNZNlZ5YmtoYWFDeVpZWHU3ZkRtVFVYeVBFUDNQZXZWdlF4NTVCZ2h5eWhQMkhjRWF6VVFrU2RMSExaTHhTYVh4dDFYWjVHbnMwLS1GaFhjT3NuZjVIclEzTmpBZjRtYngwcjh0TzNjYVFKU2gwUXQ4SFB3dE9DNjdjMEZZMXp1Y2c4NFZ4QkdOTlpPdmQ4R2Yydk0tUmNnamt5VVNCOWpTQ2N6SFVmSTBJT2lYbTBDVjBUNXE1M1lIag?oc=5",
-      "title": "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp - Idaho State Journal",
-      "summary": "Meta faces a UK investigation into restrictions for third-party AI agents on WhatsApp &nbsp;&nbsp; Idaho State Journal",
-      "published_at": "2026-12-09T17:22:14+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "feec12fbf36f47255474",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSTc1Z0NOM1ZfQlZsSXFsZGZ0VXJlTVEzbXlsbFljRHJfRmR6dDU4Y2tHbXVabG9sUzhFZUFIVURFVVRTbFBUNk1hNFNSUmJqOW40d0lwR0ZFbHdjMElsV3FoZFhoQjl5RFh5d1pPcXJBVjByVUxubUJPYmZpbzJNQmFWbF9fcF9YV0ZYX1d2N0pXTmZBUFVVc1JiSDFUVjdaNy1BaG1KQzFrWDdaSzZHUEU0OUF5NE5hSHB6Ry10RkpGYkZpODZKWHo3YkNRZU0?oc=5",
-      "title": "Most workers say babysitting AI agents is more hassle than just doing the job - The Register",
-      "summary": "Most workers say babysitting AI agents is more hassle than just doing the job &nbsp;&nbsp; The Register",
-      "published_at": "2026-12-09T17:18:49+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "1916026c740ad0c5c295",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS3REM2o1ZldWbE4yRXhHNzdFVjZmemU1a3FXWU1vcy1NS2ZoQUZoclE0dnlvV2NLS2RYTnBNV1lSQjBOc2I0anpPcXprVzJ2dXRzdElpUy1ERFc0U1FiV2p6WGx4WWp5OUVHRU5pY1BkdUF1bWtFcjl1YVEwSy1NTFdKeHBnNEtySERnQ3BYekJiNGlacGdyT2tFU0M2YlpoZ0ZKUW1hMHR6MzFKZ21RUlZR0gG3AUFVX3lxTE8ydkRHOEJJTjVDT0FhTUNVRnllcHlnOWFFdXhVSWZ0MHlWUUw5UzI1UDEwZ0o4b20taTdTUGdzWlFSLUoxN2lVZGk3TjdpTFZuZXF2cVlzSXVYbEZhSWFHcGpKLUVZS2hwSlk2WG5oZ0hQejhmNHlPMGdLT3RBdUNOQVMyTC03WlJwN2dQcmhZc2RNRDBMVzAtNEFibXdNMW9qN3lHME56UE5Jalg0ZTh1MTBCVDBCbw?oc=5",
-      "title": "With AI Agents Developing Their Own Language, Who is Protecting the Public? - Telecom Reseller / Technology Reseller News",
-      "summary": "With AI Agents Developing Their Own Language, Who is Protecting the Public? &nbsp;&nbsp; Telecom Reseller / Technology Reseller News",
-      "published_at": "2026-12-09T17:08:18+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "108000dbc7240ec8ec9e",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA4YUp5ay1KRjFRRFV5dW9vWDRVMHc3T1F6cmlXUnAzUFpGeXl2Z0ZGT2t6alA3NUFuLWpKM0pqYUprTUI3aVZrMHJTWW9rSjlpSlBXRGxIRC1xN1ZYLVZmSUNraE91cUNpSTF2bkYzT1BGQmZ4WHdwSEtXS18?oc=5",
-      "title": "AI agents could soon work, earn money and operate without a boss. Society isn't ready. - CBS News",
-      "summary": "AI agents could soon work, earn money and operate without a boss. Society isn't ready. &nbsp;&nbsp; CBS News",
-      "published_at": "2026-12-09T16:33:00+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "0374178bb03fc4b5d0ee",
-      "source_id": "google-news-crossborder",
-      "source_name": "Google News RSS — cross-border trade and export services",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOU1JZVY0OF9YS2s5Z1Zwc3lLRG9ZRkZ0ZUI0b0VXdC1OdHNDRFJ3S3RYLWRFc1ZqTlFKQWVUWHM2VWxUX001NjA4UkN1V3dRd2x2eW9UWXFMSmpmMlNDcWZqREwzVFVtMG1sMmV3Qy1tZHVxbXFmQy13Ri0tRWtqbmRhV2tCV3dn?oc=5",
-      "title": "Suez Canal Reopens but Freight Drop and Logistics Chaos Loom - 조선일보",
-      "summary": "Suez Canal Reopens but Freight Drop and Logistics Chaos Loom &nbsp;&nbsp; 조선일보",
-      "published_at": "2026-12-09T16:20:44+00:00",
-      "collected_at": "2026-12-10T16:48:03+00:00",
-      "region": "global",
-      "topic_tags": [
-        "crossborder",
-        "trade",
-        "compliance"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "ecc53be15639307e4ebb",
-      "source_id": "google-news-ai-enterprise",
-      "source_name": "Google News RSS — enterprise AI adoption",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVWY0UzFwd2RYNVVmX1MxQi1kTWtYOHEwTTNNVXMwSTBNLUJMenBXcVBJcXJSc3NDQUE0ZlNjYnhLZ3BDMVpqYmZ0SVI0R2ctbVlEb2YwNmJtMUEwTVI0VzhNckJ6NXpreFBXYS0xNk9EdU5qS3VVQVhPRVFadDFtd2NJV253N0t3eEZLV0tBY2c5T193N3FYVDkwdGE0RTBuanlsd2ZaUjRZc3NDLVJB?oc=5",
-      "title": "Britain probes Meta over access for rival AI agents on WhatsApp - Reuters",
-      "summary": "Britain probes Meta over access for rival AI agents on WhatsApp &nbsp;&nbsp; Reuters",
-      "published_at": "2026-12-09T16:19:06+00:00",
-      "collected_at": "2026-12-10T16:48:02+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "enterprise"
-      ],
-      "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
       "verification_status": "not_reviewed"
     }
