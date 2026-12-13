@@ -1,9 +1,211 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-12-12T16:50:50+00:00",
+  "as_of": "2026-12-13T15:55:14+00:00",
   "purpose": "Collected public signals for later research. These are unverified leads, not validated opportunities.",
   "signal_count": 1200,
   "signals": [
+    {
+      "id": "eb1987030a009912015d",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxME5jWUVFR2lKSURvSGZLNllmTnh6YmxTbUdpR3ZHeko2N0gtbWZYVzBWcHZwUlNkdkFBajRkeVJqODhLd09nTlBLUWZyQW5YblBjRmpab3NqWjVVS2tpWk1xaHV4cFZZUUtfTHIzcUlnSTE5c2NDeUZtX29keTDSAYQBQVVfeXFMUHkzd0FOemcwczRQRDljd2JQOTNXSW9iRVFCR09TMWw0TFdvb2hoTUg2cVhzWm5VblV1cmgyd3pQdndQOHNqeFlZb1dITEU3M1FvWExlQ185WTRsQ1pBcUZ1OGRkNFNFbVE2bXlMZFQ3ay1OMXVNVGx6elZZWVpkYllMNDFB?oc=5",
+      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate - CNBC",
+      "summary": "What is neuralese? Why Microsoft is worried about how AI agents communicate &nbsp;&nbsp; CNBC",
+      "published_at": "2026-12-13T14:48:12+00:00",
+      "collected_at": "2026-12-13T15:55:12+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "661538840a1954597325",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOTVwNkJBTi1tandfdmRodmNZUzg3TE4xRmk0RU5nVWdjUWJ5b0RuNHFUZElRM0M5YTljTHpjQldBY3ZqdVA3ZkRyTkgzdmFRUnptd1ZDMWhOcmtYNFdzN0tudHJuNjZDc3hPN2ZkVEFMMjE3WmNXVHdiQ0hhclJpVk5LVzRwMThveC1uYjhR?oc=5",
+      "title": "Faraday Future Sells First Humanoid Robot to Commercial Client - hi-Tech.ua",
+      "summary": "Faraday Future Sells First Humanoid Robot to Commercial Client &nbsp;&nbsp; hi-Tech.ua",
+      "published_at": "2026-12-13T12:45:26+00:00",
+      "collected_at": "2026-12-13T15:55:13+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "dbb859ac38fa314a2836",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQVJnSDUwZW9OV0FhektXMlVVNU5iWFRKc3NGdFZQUl84TF9qZEIwWTZSb3RFT1BkWUJ3Mk9mdVFCbVNWNjMyQWYyYlpQalJMMGZrOW1RaDdCMGpoeGVEdUJFeDhBYU1MMl92a3NsdG16WHl3RXNxbHNiWC1pRDJLS0VPbjg3c0FHUXhMYnUzWi05c0FldEtRTDZMMW1LcV9DbkFFOEF5M0hLVlVC?oc=5",
+      "title": "AI agents are inventing their own languages. Should humans worry? - NPR",
+      "summary": "AI agents are inventing their own languages. Should humans worry? &nbsp;&nbsp; NPR",
+      "published_at": "2026-12-13T12:15:49+00:00",
+      "collected_at": "2026-12-13T15:55:12+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "9e28938e6e400b7f4f39",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQ2JZalhma3dvcmczNGtXeDZvRW9mbHFZTlBOc093amhsblNhb1dQVFFMRDNrZVgzSmZGQ244TEVkdXJ1NGVsUTBoZ2JiOGQ4OGxTaWRFSGRIVWJzUTVwNlc3aXVoN01oSWdIZGQ2cW4yYWdZY1E4T3RWMzJUSTdITGJaNHIzWWk4ck1IaXJ6Z3JqLW0zR3NYekIyU1RwRGRFSDV4UUpB?oc=5",
+      "title": "LG Display to Unveil World's First Humanoid Robot OLED at CES - Seoul Economic Daily",
+      "summary": "LG Display to Unveil World's First Humanoid Robot OLED at CES &nbsp;&nbsp; Seoul Economic Daily",
+      "published_at": "2026-12-13T09:49:22+00:00",
+      "collected_at": "2026-12-13T15:55:13+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "8176a6b604669e26debc",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPa2t1Q01WXy1FTGd2RV9Ock0xOFk4SHpGYlpSYVF2cm9ZQWROblRTeS1KWFNZWjRWQTlDOHd3RnJ6QXotWlhxNUNyNFF1SmZBOXFncHUwVFZqTHV5QVlTYmVLb1ZpQXIxNFJsU3REenlhOGttaEo1Ymp6bzhCekpyd3hCMGwxeVVvUExYbmg5eV9VbjltUVZrelBLNHNxRGcwX3ExSTA1djk3MXJwOEhUQXNIRElKcDdHRG1oTF9HVDRjckxQOUtqTEpnSGtic3M2UC1nbU0yUVoyazBQdDZYMC13alVkMmF1Yk1TZElCNnBNWlJaQzVXY1IzVWE5NW9lWXM1cmszSGM0VTVsbmpzUTMwbm00cFFzNW1lNnFlUmRndzQ0aDdlblBQNU5PR1FSSFVuOWc2YTJTa2I3ckE?oc=5",
+      "title": "Explain the structural factors responsible for India’s persistent merchandise trade deficit despite an expanding services surplus. How can this macroeconomic asymmetry be addressed? – GKToday - GK Today",
+      "summary": "Explain the structural factors responsible for India’s persistent merchandise trade deficit despite an expanding services surplus. How can this macroeconomic asymmetry be addressed? – GKToday &nbsp;&nbsp; GK Today",
+      "published_at": "2026-12-13T06:48:20+00:00",
+      "collected_at": "2026-12-13T15:55:14+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "21dc1448ed11e68c4f9c",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQUdJcU9DdzNwM05hQjBiYWhvQnpXZ3dPOWw1LWZjZUJ4RF9tRUJtc2tOSTl0X25kb1lmbDlWXzk4Y1BQMlEtZEhhX0VhSDcwRTFpakVvbUpBOXgzN0JKaWJOUTE0M0NfT2N2YUlvUWNiVHBram1oWW5jb0V3bGJlM0VJcWJnZmUyYkdwSE1ZNDdGNmJsZEM1UkdNUmppY2xDRU5Sa2k5N1BiOEZkazI1MmFXWjNDTXZRMGRkdjFvVlptdw?oc=5",
+      "title": "LG Display to showcase displays for humanoid robot face at CES 2027 - The Korea Times",
+      "summary": "LG Display to showcase displays for humanoid robot face at CES 2027 &nbsp;&nbsp; The Korea Times",
+      "published_at": "2026-12-13T02:28:04+00:00",
+      "collected_at": "2026-12-13T15:55:13+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "9f1c91f11108556122a9",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDh4Z2hSUzlORkI2X3dCMzdxVlpjREI2ZXlyNWd0R2VuQ3FHUGFFbnprRGxyOVBZMVNLUWN1SEJNbXFQSmdsXzQ5dWsxWDNwdm8yVzZQUHNHYkdYMmVIUzJEVFBwSFZPeTB0Z1BJQzR1TWFYUGRRQmtqaEtiMjhJMDVDcVF4UjhiUzNleVQ4Zw?oc=5",
+      "title": "LG Display To Unveil Humanoid Robot Face Display At CES 2027 - Nasdaq",
+      "summary": "LG Display To Unveil Humanoid Robot Face Display At CES 2027 &nbsp;&nbsp; Nasdaq",
+      "published_at": "2026-12-13T01:30:00+00:00",
+      "collected_at": "2026-12-13T15:55:13+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "0855e88ed5d22304be41",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5VmRCZmJ1ZW5GNWZTdjkzZzd4eUlsNXllMHBLQ0JSclpGVXFCUTl3UU8zWEJlLTdMWmppM2ltOXhCX2tkQ2prRE53QUlFWERXMVJXcm5ZYjZGNkQzU3BQWGZRTGVJUUVjdEx0NQ?oc=5",
+      "title": "'Samsung joins the robot race'… Humanoid robot ETFs rally ahead of CES, posting monthly gains of up to 30% - 머니투데이",
+      "summary": "'Samsung joins the robot race'… Humanoid robot ETFs rally ahead of CES, posting monthly gains of up to 30% &nbsp;&nbsp; 머니투데이",
+      "published_at": "2026-12-12T21:04:00+00:00",
+      "collected_at": "2026-12-13T15:55:13+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "b05f8aaddeda9c1a14b1",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcXllZW9MMVZ5WUpYWUZ5cnVKQ2RTaDRqTkgyVGdQUnlqZF9PWkU1NE8zck9kQVgyRVV1enM4UWN5NjJhT01Wd3hLeHVHWGlJNm9nLU9EQXVIczBkdDZCSzJaOVNDbmxzbFhpek8wdGFuYU1kQjVvVWdqdndMRUo1QkZ3?oc=5",
+      "title": "Fauna’s Sprout humanoid robot picks the wrong drink - NeoTeo",
+      "summary": "Fauna’s Sprout humanoid robot picks the wrong drink &nbsp;&nbsp; NeoTeo",
+      "published_at": "2026-12-12T17:57:29+00:00",
+      "collected_at": "2026-12-13T15:55:13+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "5ad6e880b2ed50f66d1b",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMDNFN29MM0VMQ0pTUjgtWmt3VDktYjRzZGdlNHczWTlhNzFRWFkxcG9icHc0akQ3UkY3VmJDSnh5U3IzY2NBRS1yRkt1R01YRjZ5dXdZVDZYQjFyd0NCd3JPQlBNaWlMbU1DLThhdGRPaXp0RTlRbDFVbmRoY182b0E1cDdnbl9YWkNUMG5aMXZfQ3dyaW1VdGVNTURweGNweTQ2cDMyNmhSOEhZTmtGbWxIT3Q0TDhaU28wZXRhTUdVaGkwY25SczNBTmx1T0FDNElHTWtEeHR0TEpsOG1wOEduVkRCLTdNSV9veUQ3aGJMb0l5OGYwMWxPTHR3WnNhSmZHOUVhZw?oc=5",
+      "title": "Algeria-Senegal: Rezig highlights potential for developing a trade and logistics corridor serving the interests of both countries – Africa news eng - أفريكا نيوز",
+      "summary": "Algeria-Senegal: Rezig highlights potential for developing a trade and logistics corridor serving the interests of both countries – Africa news eng &nbsp;&nbsp; أفريكا نيوز",
+      "published_at": "2026-12-12T17:57:25+00:00",
+      "collected_at": "2026-12-13T15:55:14+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
     {
       "id": "8db485190f78c3bd2661",
       "source_id": "google-news-crossborder",
@@ -40,6 +242,46 @@
       "topic_tags": [
         "robotics",
         "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "fae00bb51441c83c4f5d",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRDdDY0hoV21yMGZPdDBucFlxRmczMmUxNUVRUHRraTB1ZXk4UmZpVnY3NW1wMUFFd2loMk14UTBVcjBOUms1YVdSZkpIaTVTUUtGRExpQjdZdTBuRFFnYzViUUNINjNEMDJMVnp2a2RmRkFhWGdFQ3J2Uk9GY1JpRlhsWV93clNkaHhQbG53aWZBY1liRUd0ajA5aVlMU0NRc1ZtMTVMa29MekI3ZHB3TUlmczY?oc=5",
+      "title": "Real-world business test shows leading AI agents still cannot turn a profit - The Decoder",
+      "summary": "Real-world business test shows leading AI agents still cannot turn a profit &nbsp;&nbsp; The Decoder",
+      "published_at": "2026-12-12T11:58:53+00:00",
+      "collected_at": "2026-12-13T15:55:12+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "4a718b8654d6d7cbbba6",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaUNKM1J1dVlrZnFXUGhhMVo2NXlkdVZCZVZmZDRmRnhqb0l3WnpMVENvSmxnLVNRRUk4ckw3OXZLV005eTNJR0g2TnkxdjhBTTVQaVFqZHo4QS1vYThiQ2VTQlpodC10MVNaelVHT0JTdE9STlYzOGpzTGN4WXltWlkzcHlyektXMi1OUDVDMTI4eVd2YXJhcWQ3cTZERVJ1UWpfLTBKdmplQmFJSE13VXhxQmJELUpZRDdtX2duU0ZyQ0dGRjlxTkowcUQ4R3Q5?oc=5",
+      "title": "DesignVerse Expands Enterprise AI Coding Platform with Mac App and Sovereign Deployment Options - Cybersecurity Insiders",
+      "summary": "DesignVerse Expands Enterprise AI Coding Platform with Mac App and Sovereign Deployment Options &nbsp;&nbsp; Cybersecurity Insiders",
+      "published_at": "2026-12-12T09:40:03+00:00",
+      "collected_at": "2026-12-13T15:55:12+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -413,6 +655,26 @@
       "topic_tags": [
         "ai",
         "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "222aa84573af2b1ae498",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43M1FKZENkOGJNX0ozX3pYRnZtREhHdkNPTVNsVWNWVHdGb1QtQ0Q4blIxaHE1Y3BKVnd3SGtfbExGUVhORjBYQWFCVmpxUlpfeWVrbkRFUC0xS1FaR2JYdVJJQmxBM1JsQjQwdVhULVd0dlhiV3Nmb182VQ?oc=5",
+      "title": "Why China's New Humanoid Robot Soldiers Are Mostly Hype For Now - ИФЗ РАН",
+      "summary": "Why China's New Humanoid Robot Soldiers Are Mostly Hype For Now &nbsp;&nbsp; ИФЗ РАН",
+      "published_at": "2026-12-12T00:11:57+00:00",
+      "collected_at": "2026-12-13T15:55:13+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -1188,6 +1450,26 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "060aed5113b16c80ea93",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZUwwQ3ZEY3hhNFdVM2Z3OU1uUUstNHREZzRSbzJiWEVoTTZELVhFQ0tYZmlKVGVFaml2R2FWNGRwVDIxcjBFbFdsQ3RjMXo3Ri12S2laN0RjZWhTRkF2UUszRUd1Ylg5UWdBemNUQ1FuOEtqanRiOUt1bkRFbnB2ZUdvVWJMWFg4cFJ2ZW9OZzg4WEM0Si1BS2ZXbGtMZmpTd3Q4Y3dWUF90anNL?oc=5",
+      "title": "Are agencies retaking control of programmatic just to hand it to AI agents? - Digiday",
+      "summary": "Are agencies retaking control of programmatic just to hand it to AI agents? &nbsp;&nbsp; Digiday",
+      "published_at": "2026-12-11T09:09:05+00:00",
+      "collected_at": "2026-12-13T15:55:12+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "0d3e7f93b5f9451c0696",
       "source_id": "google-news-robotics",
       "source_name": "Google News RSS — industrial robotics and humanoid robots",
@@ -1262,6 +1544,90 @@
       "topic_tags": [
         "ai",
         "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "02a6ebe01c0861b22078",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nVThrLVd1VDZOQ2FLUU0xY1I4SlI0bGJRUS1MR3lYVXF0Y2JzTTNTZlp1cUNrSUhacEdfTGlfYnJoVFR4VzdOLXZkdEdBRjFsYWtoQzliRE5lU0h2STBXOEZGUm05d1Y0aGxn?oc=5",
+      "title": "Frozen Whole Chicken Price: 1.61–1.95 USD/kg (Dec 2026) - Tridge",
+      "summary": "Frozen Whole Chicken Price: 1.61–1.95 USD/kg (Dec 2026) &nbsp;&nbsp; Tridge",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "collected_at": "2026-12-13T15:55:14+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "62d103b9c29384140404",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYQzdKOWNFV0d4M1pKVUZ0U0JlNjJtNXJRSXJQLWk3MVFBYXNkN3E1YlF4aFBiNS1iMF93bDNHQ18tVmZCU2VXWW8tVml0X1VTRWd4R0tJQ1RFZmIxNDFz?oc=5",
+      "title": "Soybean Oil Price: 1.44–23.02 USD/kg (Dec 2026) - Tridge",
+      "summary": "Soybean Oil Price: 1.44–23.02 USD/kg (Dec 2026) &nbsp;&nbsp; Tridge",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "collected_at": "2026-12-13T15:55:14+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "67e88f567746f594546d",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKWmZ5QnlRbGl6UUZaeWRFUVUySEJHeWs2ckZ2dFFmXzVXNmxaNmgwTXFCY05LM050TVY1YTZuaFBOWVpvbkFBbDRKRldJSVZxNi04QXp3eEJWWmZES0pBTg?oc=5",
+      "title": "Fresh Papaya Suppliers, Trade & Prices — Market Overview 2026 - Tridge",
+      "summary": "Fresh Papaya Suppliers, Trade & Prices — Market Overview 2026 &nbsp;&nbsp; Tridge",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "collected_at": "2026-12-13T15:55:14+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "6049f1a059731b6a4dc1",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zT29mLUI5SlZtdExuY1BuVHNJVkVJa3k4dGIwU3MwYnpQV0w0VWZrYkpGeFZnWkVjQ25LcXdyUV9CbjhYT0Y5dFFUYXJlWmhqbUpuN2pRTDZjRFU?oc=5",
+      "title": "Glycerol Market 2026: Top Suppliers & Trends - Tridge",
+      "summary": "Glycerol Market 2026: Top Suppliers & Trends &nbsp;&nbsp; Tridge",
+      "published_at": "2026-12-11T08:00:00+00:00",
+      "collected_at": "2026-12-13T15:55:14+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -12414,6 +12780,26 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "a60020d260ac70a147b4",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxNlNmVkJLMFhzMDUyR1Rrb3lqMU50am5wSFlmaFN2ZUZKQlZOLWQza2d5ODFKNXZmdl9PY3ExRGdBcDYySjc0RVhwTVJWRkg5QUlkZXNra1R5MWFT?oc=5",
+      "title": "Opinion AI (@opinionai): \"IShowSpeed meeting a highly realistic female humanoid robot at a Shenzhen tech event,\" - Substack",
+      "summary": "Opinion AI (@opinionai): \"IShowSpeed meeting a highly realistic female humanoid robot at a Shenzhen tech event,\" &nbsp;&nbsp; Substack",
+      "published_at": "2026-12-11T01:05:00+00:00",
+      "collected_at": "2026-12-13T15:55:13+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "cdb2823164925631548d",
       "source_id": "google-news-ai-enterprise",
       "source_name": "Google News RSS — enterprise AI adoption",
@@ -12428,6 +12814,46 @@
       "topic_tags": [
         "ai",
         "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "3d2e0ab2f9f0c6c43da2",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qWC0xLWV1UGZkdjZaMHphbVV2TVVSTHJTWXFYODlubzZRVmNqV0pBRHozdWRobnQ2UEE2STNZM2s2bTRTUm1rNG1yejNmNy1QamNEcTVwS2ZIRGxoczhlaGo4NGg?oc=5",
+      "title": "Korea PIM Selected as Mass-Production Supplier to Leading U.S. Humanoid Robot Company - 아시아경제",
+      "summary": "Korea PIM Selected as Mass-Production Supplier to Leading U.S. Humanoid Robot Company &nbsp;&nbsp; 아시아경제",
+      "published_at": "2026-12-11T00:59:22+00:00",
+      "collected_at": "2026-12-13T15:55:13+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "a916f80b070aaf178be5",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTjVPdXoxVW5FWWE2R2Zsc3h4bUR4OGtIUmJKYldqeUg1OWtzR0ZCcGY2RTNKeUF5OEg2SEhXZExyaExyQ19sZWtYOXg1RjFaLWYtTzZzMUpFTVJkaGVxVUoyanBWeDBWT3VabTFuRTVXeVNVcklBalFfQjFxUER2RG5leV9PbzFhRk5LT0dfQ1VKQQ?oc=5",
+      "title": "Global humanoid robot shipments exceed 38,000 in 2026 - macau daily times 澳門每日時報",
+      "summary": "Global humanoid robot shipments exceed 38,000 in 2026 &nbsp;&nbsp; macau daily times 澳門每日時報",
+      "published_at": "2026-12-11T00:31:29+00:00",
+      "collected_at": "2026-12-13T15:55:13+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -12656,6 +13082,26 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "d5b98ef684eb60234982",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZldUVFg3R1pqSl9lSl9CbkUtcFFRUjZoRkR1ZzBoUUJ4V1MtV2hRWTBGUTlhbldRTjhMbkp0U0UtZ3Z5eVBXYUMzWGZDR3ppNWhyR2N2NWlYZEVMdVgtaHBtdVoyTVhvZVFqamtScWcwb21BSVlHNm5ZaTlDRWk1Mm5ocVVrR3BBczV2SUNVbS1HLWIzV2dXeEdJeWJXUUFfNDBj?oc=5",
+      "title": "China shows a humanoid robot soldier, but combat use is years away - Daily Voice Of Asia",
+      "summary": "China shows a humanoid robot soldier, but combat use is years away &nbsp;&nbsp; Daily Voice Of Asia",
+      "published_at": "2026-12-10T19:35:13+00:00",
+      "collected_at": "2026-12-13T15:55:13+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "274a228c1300b5ea031f",
       "source_id": "google-news-ai-enterprise",
       "source_name": "Google News RSS — enterprise AI adoption",
@@ -12867,6 +13313,26 @@
       "summary": "Frontier AI agents keep mum about past indiscretions &nbsp;&nbsp; The Register",
       "published_at": "2026-12-10T16:35:34+00:00",
       "collected_at": "2026-12-11T18:04:14+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "c6df0856d89a72fb05cc",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83c1RfZ2owamNMems5SlhIVFVzYVZTM3lpZW9YWXRObXJwdUE2MTcySENUVTd1M3hXMXZ2d2g5ZDlyZ1d4ay1nbU9Hck1TaXA0RmI1cGhIV0VOZw?oc=5",
+      "title": "Relevance is your moat. Why limit AI agents to vector search? - The New Stack",
+      "summary": "Relevance is your moat. Why limit AI agents to vector search? &nbsp;&nbsp; The New Stack",
+      "published_at": "2026-12-10T16:33:04+00:00",
+      "collected_at": "2026-12-13T15:55:12+00:00",
       "region": "global",
       "topic_tags": [
         "ai",
@@ -13127,6 +13593,26 @@
       "summary": "China leads global humanoid robot production, experts warn &nbsp;&nbsp; UkrMedia News",
       "published_at": "2026-12-10T13:59:59+00:00",
       "collected_at": "2026-12-10T16:48:02+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "7fdb16de26f5d57da2c2",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeVVWSU1VTndUbmFTeWtBSXpydnJlOGZFbmxaXzJ4dHV4NzdQZ2loUHd6NG9BeVVyQ2E3dkNXV21yREpyZjJKMnU4bkVFTFJVM242bjZqS2RQQlRadGVRbnRQb2FuV0N6UmprT3lmX0djYS0yRVpJal9mQTBKbGp1ellKR0VucWRtNE5TR0xhMVJsNi1BX1d5MDR5eDVuYm9xYWdHY2VUSWZQSlp5bDZMRkhxZ3hsNGxBcXVVVTFB?oc=5",
+      "title": "FFR delivers humanoid robot to Hodge Industrial Technologies By Investing.com - Investing.com UK",
+      "summary": "FFR delivers humanoid robot to Hodge Industrial Technologies By Investing.com &nbsp;&nbsp; Investing.com UK",
+      "published_at": "2026-12-10T13:46:00+00:00",
+      "collected_at": "2026-12-13T15:55:13+00:00",
       "region": "global",
       "topic_tags": [
         "robotics",
@@ -13793,6 +14279,26 @@
       "summary": "Turkish engineers build world's tallest AI-driven humanoid robot &nbsp;&nbsp; A News",
       "published_at": "2026-12-10T05:47:55+00:00",
       "collected_at": "2026-12-10T16:48:02+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "4d6dd44f78f77af744f5",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLU5TSUFGTnM2WUdxaVJRZlplbnRhblRSOEZpcXdaUXRrUUl6LTlZaFRVTWk1OEZmUERZSnJvUFZXdUl3RWwzaWNZNzZPdUhEMVVQOGU3NmlYZmVMUWoyZ3JDcGF4ckNQSVZDcXlDeWlBUW9EemVxSDV6NjVyTDBjUW05bm9KZmNmX05hQUROUzFwY2czdEpYeGNuR2JfUEtLRHZBeEN0SHJKTWhzUlNv?oc=5",
+      "title": "Turkish engineers build world's tallest AI-driven humanoid robot - A News",
+      "summary": "Turkish engineers build world's tallest AI-driven humanoid robot &nbsp;&nbsp; A News",
+      "published_at": "2026-12-10T05:47:55+00:00",
+      "collected_at": "2026-12-13T15:55:13+00:00",
       "region": "global",
       "topic_tags": [
         "robotics",
@@ -24560,531 +25066,6 @@
       "url": "https://arxiv.org/abs/2608.05369",
       "title": "World-to-Wrist: Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Manipulation",
       "summary": "arXiv:2608.05369v3 Announce Type: replace Abstract: Vision-language-action (VLA) models often treat main-view and wrist-view observations as parallel visual inputs, overlooking their distinct roles in robot manipulation. Fine-grained manipulation, however, benefits from anticipating how wrist-local interactions may evolve under the global task context. To address this limitation, we present World-to-Wrist VLA (W2-VLA), a VLA model for fine-grained robot manipulation with task-conditioned future wrist modeling. Given current multi-view observations and a task instruction, W2-VLA contextualizes a set of latent modeling tokens as a compact interface between the vision-language model and the wrist predictor. Conditioned on this interface and the observed wrist history, the predictor forecasts future wrist latents, which are transformed into future-aware context for action prediction. In addition, we introduce W2-CoT, a synthesis pipeline that produces structured annotations describing manipulation progress, physical transition cues, and wrist-local evidence. These annotations provide auxiliary supervision that shapes the task-conditioned latent interface. Experiments on LIBERO, LIBERO-Plus, RoboTwin 2.0, and real-world manipulation tasks demonstrate improved fine-grained and contact-sensitive manipulation across single-arm and bimanual settings, while maintaining real-time action generation above $80$~Hz.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "ba37eced9b3ce9d747d2",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2608.06827",
-      "title": "R2S-EGO: Dual-Proxy Refinement for Sparse-Capture Real-to-Sim",
-      "summary": "arXiv:2608.06827v2 Announce Type: replace Abstract: Real-to-sim (R2S) depends on scene representations that render observations along robot ego trajectories, yet dense multi-view capture limits per-environment real-image capture-count efficiency, and sparse human capture can leave behavior-scoped robot views under-supported. Camera-controlled synthesis can fill missing views, but its use in R2S requires behavior-admissible queries and capture-anchored structural conditioning. We present R2S-EGO, which couples a simulator-derived robot proxy that represents the behavior-scoped executable query domain with a capture-anchored geometry proxy that supplies scene-specific structural conditions. Within this domain, fixed- budget selection targets current support deficits for which geometry support is available. The generated observations are assimilated as pseudo-observations to refine the visual asset, while real captures remain anchors. The fused geometry proxy also supplies the scene collision surface, which is refreshed between rounds. Together, these updates refine the existing simulation scene while its robot dynamics and control stack stay fixed. Across 48 frozen Unitree G1 ego views in three Replica scenes, six-view R2S-EGO reaches 19.062 dB PSNR, compared with 14.226 dB for the strongest reported R2S baseline. Across five paired policy-training seeds, R2S-EGO achieves 82.5% +/- 6.8% real-G1 sitting success, compared with 10.0% +/- 10.5% for GaussGym.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "35c47cb9a56e08d0213c",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2608.18258",
-      "title": "VERAGMIL: A Virtual Environment for Robot Learning of Contact-Rich Granular Material Manipulation",
-      "summary": "arXiv:2608.18258v2 Announce Type: replace Abstract: Manipulating granular food items, such as rice and beans, poses significant challenges due to their dynamic physical properties. Learning from human demonstrations offers a promising solution, but acquiring high-quality demonstrations is complex. To address this, we present VERAGMIL, a framework that combines a high-fidelity simulator with an intuitive Virtual Reality (VR) interface for recording demonstrations and supporting different imitation learning methods. VERAGMIL provides a realistic environment for training models to handle granular materials. It consists of robots, sensors, and various food items with distinct physical characteristics. We evaluate VERAGMIL by training three imitation learning models (BC, BC-RNN, and BCQ) on granular scooping and transporting tasks using both VR interface and 3D space mouse demonstrations, comparing them with a human-expert baseline. The models are assessed on success rate, spillage, generalization to unseen food items, and task completion time. Results show that VR-based demonstrations significantly outperform 3D space mouse data, with BCQ achieving the best overall performance, particularly in reducing spillage and approaching human performance. These findings underscore the effectiveness of our framework for training granular material handling. Project page: https://amanuelergogo.github.io/VERAGMIL/.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "2c2f796ac4e2f785627d",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2608.19425",
-      "title": "SCAPE: Scenario-Conditioned Simulation-Augmented Policy Evaluation",
-      "summary": "arXiv:2608.19425v2 Announce Type: replace Abstract: Reliable performance evaluation is a central bottleneck for deploying robot-learning policies in real-world conditions. Real-world testing is faithful but costly and difficult to scale, whereas simulation-based testing scales easily but is inevitably biased by the sim-to-real gap. Existing simulation-augmented methods combine limited real-world rollouts with abundant simulation proxies, but focus on performance averaged over initial conditions and deployment settings. Such population-level averages obscure scenario-specific variation and provide limited guidance about when and where a policy can be safely deployed. We propose SCAPE, a scenario-conditioned simulation-augmented policy evaluation framework that predicts scenario-conditioned real-world policy performance using limited paired sim-and-real samples and large-scale simulation rollouts. SCAPE corrects sim-to-real bias in simulation labels before training the prediction model and calibrates prediction uncertainty through conformal prediction. We validate SCAPE on autonomous driving and quadruped velocity tracking. In sim-to-sim studies, SCAPE reduces scenario-level prediction error by 4.9%/34.7% (driving) and 14.5%/27.7% (quadruped) relative to scene-conditioned neural and aggregate statistical baselines on average. We further evaluate a velocity-tracking policy deployed on a physical Unitree Go2. SCAPE also improves testing sample efficiency, produces narrower calibrated prediction intervals, generalizes better to out-of-distribution scenarios, and enables fine-grained deployment strategies. More details are available on our project website: https://ucla-tams-lab.github.io/scape-website/.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "09b90170dd8b021adf59",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2609.09380",
-      "title": "AccelMPC: High-Rate, Low-Power FPGA-Accelerated Model Predictive Control for Tiny Drones",
-      "summary": "arXiv:2609.09380v2 Announce Type: replace Abstract: Unlocking the potential of tiny aerial robots requires improving both the speed and energy efficiency of embedded edge control. Although recent cached model predictive control (MPC) solvers can handle the fast dynamics and constraints of agile flight, on resource-constrained tiny robots, with microcontrollers (MCUs) for compute, they must run at reduced control rates. AccelMPC overcomes this challenge through end-to-end hardware-algorithm co-design, jointly optimizing the solver algorithm, numerical representation, hardware mapping, and physical integration. AccelMPC pairs a co-designed FPGA-accelerated alternating direction method of multipliers (ADMM)-based MPC solver with a custom 6 g PCB, providing high-bandwidth communication for deployment on a 35 g Crazyflie. AccelMPC provides solve times as much as 1.35x to 36.7x faster and energy-delay products as much as 1.96x to 1181x lower than state-of-the-art FPGA and MCU baselines, respectively. It also scales to problems with more than 28,000 variables and a comparable number of constraints. Hardware experiments demonstrate 1 kHz onboard constrained MPC with dynamic obstacles at less than 1 W of compute power.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "4945318fe64b50978899",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2609.20227",
-      "title": "Strategic Transformer for Resource-Constrained Multi-Object Navigation in Ultra-Large-Scale Environments",
-      "summary": "arXiv:2609.20227v2 Announce Type: replace Abstract: Resource-constrained multi-object navigation in vast indoor environments ($>2,000\\text{ m}^2$) poses significant challenges for efficiency and strategic planning. To tackle this, we reformulate the task as a Set Orienteering Problem (SOP), providing an optimization framework under resource constraints where exploitation is governed by the SOP model and exploration is managed by a separate heuristic switcher. Conventional baselines suffer from either rigid planning or myopic behaviors. To overcome these limitations and resolve the NP-hard computational challenges of SOP for real-time navigation, we develop the Strategic Transformer. This lightweight architecture functions as a priority planner that internalizes expert combinatorial logic into a predictable $41.03\\text{ ms}$ forward pass while reducing teacher-student information asymmetry. Incorporating geometric attention biases allows the network to effectively model long-range structural dependencies. By coupling the Transformer's macro-plan with a bounded iterative 2-opt local refinement on a capped candidate graph, our framework achieves a $94\\times$ speedup compared to heavy meta-heuristics, ensuring bounded-latency inference suitable for onboard deployment. Experiments on ProcTHOR validate that our method successfully bridges the gap between exploration and exploitation, outperforming carefully re-implemented baselines under Progress weighted by Path Length (PPL) and establishing a new benchmark for scalable, resource-constrained navigation.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "f78967647bee74964a85",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2609.32698",
-      "title": "SEES: A Self-Evolving Embodied System via Failure-Guided VLA Policy Adaptation",
-      "summary": "arXiv:2609.32698v2 Announce Type: replace Abstract: Recent vision-language-action (VLA) policies demonstrate promising generalization across diverse short-horizon tasks. However, they remain unreliable on long-horizon tasks, partly because the large-scale training data is biased toward single-stage manipulation tasks that are cheaper to demonstrate. A single weak atomic skill can cause failures across multiple multi-stage tasks. To address such failures, existing methods often require experts to identify the bottleneck and provide additional demonstrations, making the improvement costly and potentially impractical after deployment. To this end, we present a Self-Evolving Embodied System (SEES) that learns from failures and improves the VLA policy without additional expert demonstrations. SEES decomposes long-horizon tasks into atomic tasks and routes them to corresponding family policies. Each family consists of related atomic skills that share one VLA adapter. During execution, the system automatically monitors atomic-task outcomes to identify the most frequently failing atomic skills as the current bottlenecks. To overcome these bottlenecks, SEES constructs tailored RL tasks in simulation by restoring previously encountered states and generating task-specific success criteria with an LLM. Online RL updates the shared family adapters to promote positive transfer among related atomic skills and cumulative improvement across evolution rounds. Extensive experiments show that SEES can be integrated with different VLA backbones to progressively improve their long-horizon performance. We also observe that continued gains on unseen tasks indicate transfer beyond the evolution setting.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "96bfb973ecc9beef8e65",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2610.36539",
-      "title": "CARD: Contact-Anchored Retargeting for Dexterous Manipulation",
-      "summary": "arXiv:2610.36539v2 Announce Type: replace Abstract: Humans are dexterous, but traditional data collection paradigms such as teleoperation, kinesthetic teaching, and wearable exoskeletons force humans to act through the robot embodiment, bottlenecking their dexterity. Retargeting can avoid this. However, existing methods purely translate kinematics and ignore the real-world contact dynamics essential for task success. We present CARD: Contact-Anchored Retargeting for Dexterous Manipulation, a simulator and object-free framework that retargets human demonstrations to robot actions by explicitly preserving contact force targets. CARD unifies human data sources including video, motion capture, and tactile gloves via a shared hand--contact representation and generates explicit contact force targets in addition to kinematics. To maintain these contact targets during hardware open-loop replay, CARD also introduces a tactile tracking controller. For video which does not contain an explicit tactile source, we present Vid-HACO, our video-to-contact model that sets a new state of the art. Across our video, glove, motion-capture data and the GRAB dataset, CARD maintains contact on $43$--$78\\%$ of contact frames, while kinematic and object-aware retargeting methods maintain contact on $<10\\%$ and $22.5\\%$ of the frames respectively. Further, integrating our formulation into physics-based retargeting improves strict task success from 12\\% to 32\\% on GRAB dataset. Finally, we show that our tactile tracker is critical to reproduce demonstrated forces during hardware replay. These results establish that contact preservation via CARD is a scalable interface for transferring human dexterity to robots.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "c20a42155f6563733414",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2610.37196",
-      "title": "Selectable Headroom: How Much Best-of-N Can Gain in World Action Models and Where to Find It",
-      "summary": "arXiv:2610.37196v2 Announce Type: replace Abstract: World action models (WAMs) enable test-time action selection by predicting the consequences of candidate actions. But how much can selection improve a fixed policy? Standard oracle estimates execute each candidate once and select the best realized outcome, mixing candidate quality with continuation randomness. We introduce a denoised counterfactual protocol that uses reproducible branching and held-out continuations to measure selectable headroom. Across four WAMs and two benchmarks, single-continuation estimates overstate the headroom of native samples: even an in-sample oracle using 17 continuations retains only 52-66% of the original estimate. Structured axis perturbations instead yield up to 16 percentage points of headroom over the policy chunk. For both WAMs with action-conditioned imagination, linear probes recover candidate-ranking information from imagined futures, whereas the Cosmos Policy value head captures little of this signal. Guided by these findings, a fail-gated selector raises closed-loop success from 76.9% to 81.6% on held-out episodes of training tasks and from 62.6% to 69.8% on tasks excluded from selector training.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "f3bf854353efa7fbe33e",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2610.39076",
-      "title": "Tactus: Tactile & Pose Sensing Glove for Natural Dexterity Data Collection",
-      "summary": "arXiv:2610.39076v4 Announce Type: replace Abstract: Collecting naturalistic human manipulation demonstrations with accurate contact force and hand pose is essential for robot dexterous manipulation policy and foundational world model learning - yet no existing wearable platform provides both calibrated fingertip force sensing and occlusion-resilient hand tracking in a form factor that preserves natural manipulation behavior. We present Tactus, a textile-integrated sensing glove that co-optimizes three design pillars: (1) a thin, conformal 3D-knit form factor (1.5 mm fingertip stackup) designed to minimize interference with natural manipulation, (2) strategically placed capacitive tactile sensors at manipulation-relevant regions informed by empirical contact studies, and (3) IMU-fused pose tracking that maintains accuracy through the hand-object occlusions where manipulation data is most valuable. Tactus includes a documented calibration pipeline for cross-glove consistency and per-session calibration for subject-dependent correction. To enable objective comparison, we introduce standardized benchmarking protocols for tactile force regression and hand pose estimation, and apply them to Tactus and two commercially available tactile gloves - to our knowledge the first quantitative cross-platform evaluation of this kind. Tactus resolves a minimum detectable force of 0.59 N at 95% confidence, 1.6 - 2.7x lower than the commercial baselines, and with 0.87 cross-participant consistency, while our pose tracking sustains 11.0 mm fingertip keypoint relative error during manipulation, when occlusion is heaviest. We show that these combined signals support object property estimation, slip detection, and representative recording of hand-object interaction - yielding demonstration dat",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "572cf87c2bc074a5d015",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2611.00634",
-      "title": "PREM: Prediction-Regulated Recurrent Memory for Robot Manipulation",
-      "summary": "arXiv:2611.00634v2 Announce Type: replace Abstract: A robot's next action can depend on recent motion or earlier visual evidence absent from its current observation. We introduce Prediction-Regulated Recurrent Memory (PREM), a recurrent visual-memory framework for vision-language-action policies. At its core, a recurrent visual memory (RVM) maintains a fixed-size spatial state across action decisions. It integrates incoming visual features with the preceding state and supplies historical context alongside current observations for action generation. This recurrence provides a common memory interface for recent motion and earlier task-relevant evidence, with state size independent of episode length. The memory is trained jointly with the policy, and action-conditioned future-feature prediction provides additional temporal supervision for learning its contents. Prediction discrepancy further enhances the recurrent updates by regulating how much candidate content is incorporated at each spatial location. Built on $\\pi_{0.5}$, PREM improves average success rate from 9.63% to 20.74% on DOMINO dynamic manipulation tasks and from 14.4% to 83.8% on the RMBench M(1) memory-dependent setting. Evaluations on LIBERO and LIBERO-Pro also show improvements in general manipulation and robustness to spatial perturbations. PREM incurs a mean inference overhead of 7.7 ms on a single NVIDIA H800 GPU. The code will be available.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "fa1851f82231770007bd",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2611.33144",
-      "title": "PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents",
-      "summary": "arXiv:2611.33144v2 Announce Type: replace Abstract: Learning for dexterous manipulation is limited by the scarcity of high-quality demonstrations: retargeting from human video is imprecise, teleoperation gives no force feedback to the operator, and exoskeleton-based collection is hard to scale up. We present PyRUA-Dex, a framework that enables coding agents to develop dexterous manipulation through programmatic policy, without the need of demonstrations. The programmatic policy is developed in two stages: during exploration, multiple agents explore in parallel for task skills and ways to compose them, and a distilling agent condenses the successful attempts into a task library and one program. During refinement, this program is improved through randomized layouts for enhanced robustness. In simulated environments, PyRUA-Dex achieves SOTA on the Bench2Dex leaderboard at the time of entry, with a score of 72.9, and reaches 81.0% success on DexJoCo under full randomization, ahead of every trained policy on both benchmarks; an ablation shows that parallel agents, shared memory and state resets are all needed. In real-world experiments on two bimanual platforms with different hands, the programs play the piano, write calligraphy and open a box, succeeding in 86 of 110 and 47 of 80 trials. These results suggest that PyRUA-Dex is an effective framework for developing dexterous manipulation policies with coding agents in the absence of high quality dexterous manipulation demonstrations.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "fca5d6717ee7a79be272",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2611.37770",
-      "title": "Propeller Damage Detection: Adapting Models to Diverse UAV Sizes",
-      "summary": "arXiv:2611.37770v2 Announce Type: replace Abstract: This study introduces a methodology to train a model for detecting propeller damage in unmanned aerial vehicles (UAVs), and demonstrates how this model can be modified for use in various UAV sizes through a novel domain adaptation method anchored in the vehicles' physics. The damage detection model is trained by simulating propeller failure, specifically by chipping away the tip of a propeller. A key feature is that the detection model uses only inertial sensors that are standard in commercial UAVs, making it broadly applicable without the need for additional hardware.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "8dde10b2671ed3c2b323",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2611.37909",
-      "title": "Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving",
-      "summary": "arXiv:2611.37909v2 Announce Type: replace Abstract: End-to-end driving policies that imitate human driving logs are limited by the state coverage of the recordings, which makes these models prone to compounding errors in closed-loop deployment. Addressing this via closed-loop training, such as reinforcement learning (RL), remains challenging. RL for end-to-end driving requires exploration in costly sensor simulations to optimize a reward function that specifies only a subset of the desired qualities of driving behavior. In this work, we propose Pisco Sour, a post-training recipe for end-to-end driving models that mixes on-policy distillation of a student policy from a privileged RL teacher (Pisco) with human demonstrations (Sour). The teacher is trained with RL in lightweight simulations of bounding boxes and maps, while our distillation in a sensor simulator uses about $700\\times$ fewer environment interactions than training the teacher. Regularizing the distillation with human demonstrations reduces undesired behaviors that the student would otherwise inherit from the teacher's limited observation space and reward function. In AlpaSim, Pisco Sour raises the distance driven per infraction of a 68M-parameter TransFuser from 1.7 to 3.1 km and of the 10B-parameter vision-language-action model FlashDrive from 0.9 to 5.6 km. Pisco gives most of the score gain, and Sour restores human driving norms at equal or higher score.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "d3794fe35b1c205976c9",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2611.40769",
-      "title": "RoboVerify: A Self-Verification Framework for Agentic Robotics",
-      "summary": "arXiv:2611.40769v2 Announce Type: replace Abstract: Large language model (LLM) agents are a promising way to control robots, but frontier agents are costly. A hierarchical design eases this: a vision-language-action (VLA) policy (System 1) executes most manipulation steps, and a tool-using agent (System 2) takes over only when it fails. This cuts agent calls and latency, but each call stays costly: reliable frontier agents are expensive, while cheaper models fail far more often. We find that this gap is mostly one of reliability, not capability: a cheaper model can often produce the right recovery action, but a single sample is unstable. We introduce RoboVerify, a model-agnostic, training-free self-verification framework that samples several candidate actions per decision and lets the same model verify them and choose one. At its core is grounded self-verification: the verifier judges candidates against code-computed geometric evidence pooled across samples, not their explanations. To evaluate failure-time takeover, we build TakeOver-520, a benchmark of 520 real pi0.5 failures in three simulation suites (RoboDojo, RoboCasa, PolaRiS). On TakeOver-520, RoboVerify closes 83% of the gap in recovery success between DeepSeek-V4.1-Flash and the frontier agent GPT-6 Astra, at 7.4-10.3x lower cost. It also transfers to complete tasks: on a real robot, it raises success from 20.8% to 75.0%, close to the frontier agent. These results suggest that, on some tasks, cheaper models can replace frontier models in robot control at much lower cost.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "7b93a7bd66f69ef2506d",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2611.40898",
-      "title": "Where Does the Symmetry Break? Retrofitting a Sim-Trained RL Insertion Policy to Tilted Holes",
-      "summary": "arXiv:2611.40898v2 Announce Type: replace Abstract: Reinforcement learning policies for sub-millimeter insertion are costly to retrain for every hole tilt. A cheap retrofit expresses a policy's pose observations and actions in a frame attached to the hole, where a tilted hole looks vertical. This rotates the task but not the robot: the base stays on the table and gravity still points down. We ask where this symmetry breaks for a grasp-carry-insert policy trained in simulation for a real cell, at a vertical hole and with a load on its hand. In simulation, started above the hole, the retrofitted policy retains nearly all its success at a hole tilted $15^\\circ$ away from the robot; its success falls from 91.0% at the vertical hole to 44.5% at $45^\\circ$. Correcting what the frame leaves unrotated -- the joint angles the policy reads, the arm's stiffness and damping, its joint limits, and the direction of the loads on the hand -- raises success at $45^\\circ$ to 87.5%. At $30^\\circ$ and $45^\\circ$ away from the robot, correcting the arm side alone recovers 60-74% of the drop in log-odds and turning the payload alone 34-38%; sideways, the symmetry also breaks after the part is released. Fine-tuning in the hole frame for a fifth of the original training lifts full-task success at three tilts away from the robot from 12-44 to 73-76%. Planned experiments will use the corrections to predict, before retraining, what redesigned policies lose at a tilt, and test the drops and the fine-tuning gain on the real arm, where the source already completes the full task in 18 of 20 trials.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "7a9be1dd27c57e042d18",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2612.04832",
-      "title": "Flow Once, Act Many: Towards Zero-Step Flow Policies for Robot Manipulation",
-      "summary": "arXiv:2612.04832v2 Announce Type: replace Abstract: Generative policies have become a leading approach to robot manipulation, but larger models increase inference costs on compute-limited platforms. One-step flow policies reduce sampling cost but still repeat visual encoding and flow prediction at every policy query. In this paper, we ask whether the flow vector must be recomputed for every action chunk. We propose 0-step Flow policy (0-Flow), which computes the flow once and reuses it for several subsequent chunks. Our key insight is that, during temporally coherent motion, the latent displacement from recent motion to future actions may remain similar across consecutive queries. In a one-step flow from the robot's history, this displacement is exactly the flow vector, whose prediction dominates inference cost. 0-Flow caches this flow vector and adds it to a starting point encoded from the latest robot states, generating new action chunks with zero flow-network evaluations on reuse queries. A reused vector alone does not guarantee accurate actions, so 0-Flow is trained to predict current actions using earlier flow vectors from the same demonstration. An adaptive reuse gate decides when to recompute. Compared with recomputing at every query, 0-Flow saves 55.4% of inference time on 15 LIBERO tasks and 54.6% on five real-robot tasks, with similar success rates. The adaptive reuse gate trades some time savings for more reliable execution, particularly on long-horizon tasks.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "76f5fee32244eef0465d",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2612.05294",
-      "title": "Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Humanoid Whole-Body Tracking via Dual-Space Jacobian Transformers",
-      "summary": "arXiv:2612.05294v2 Announce Type: replace Abstract: Existing cross-embodiment humanoid trackers predict black-box joint setpoints, which fail on unseen morphologies due to mismatched kinematics and unadapted PD gains. Inspired by shadow puppetry, we present Zero-Tracker, a zero-shot cross-embodiment humanoid whole-body tracker built on dual-space motion-wrench impedance admittance. Embedding analytical differential kinematics into a 100% shared Jacobian Transformer, Zero-Tracker projects human references onto each robot's reachable manifold and coordinates nine anatomical anchors via Jacobian routing and Gramian preconditioning. This yields low-chatter, impact-compliant control on standard position-controlled motors with zero target rollouts, gradient updates, or PD retuning. Across 33 simulated commercial humanoids (16 brands, 27 zero-exposure platforms), Zero-Tracker reaches 76.2% zero-shot SEED-200 success and lifts agile LAFAN-60 success nearly threefold from 10.7% to 30.4% over joint-setpoint baselines (25%-38% relative over same-protocol Transformers) while halving MPJPE. With 0% Unitree G1 training exposure, it transfers zero-shot onto a physical 29-DoF Unitree G1 running onboard at 50 Hz, succeeding in 10/10 untethered walking, turning, and dance trials. Project page: https://zero-tracker.github.io/",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "35940ea3a9230496e18a",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2612.06802",
-      "title": "GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models",
-      "summary": "arXiv:2612.06802v2 Announce Type: replace Abstract: Flow-matching Vision-Language-Action (VLA) models largely address 3D grounding, fast denoising, and execution cadence in isolation: external 3D modules add latency and complicate short post-training, while few-step denoising hits a Vision-Language Model (VLM) prefill bottleneck under fixed horizons. We propose GRACE-VLA, a unified geometric guidance framework built around a single observation-only forward-kinematics anchor aligned to the adaptive horizon upper bound. Learned in 3,000 frozen-VLM steps without depth encoders or flow distillation, this anchor is injected via a zero-initialized additive residual to sharpen contact precision and stabilize few-step denoising from the first Euler step; at inference, a sub-millisecond CPU HorizonRouterMLP reuses the same anchor with the step-1 Euler draft to contract horizons near contact and lengthen them in free space. Across SmolVLA and $\\pi_{0.5}$, GRACE-VLA ranks first overall among five baselines on $\\pi_{0.5}$ RoboMimic (0.50 ms head overhead) and improves four-seed Square success by +5.25 pp. On ToolHang's 1.25 mm per-side clearance, zero-shot LIBERO-calibrated HorizonRouterMLP sustains +13.50 pp over fixed $h=10$ across four SmolVLA seeds while cutting VLM calls by over a third, and on default-seed Clean LIBERO $\\pi_{0.5}$ reaches 5.52x speedup and 211.1 Hz amortized throughput at 98.25% success rate (100% on LIBERO-Long) on a single RTX 4090.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "a32ec06d4d9c920a1463",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2505.18083",
-      "title": "What Do You Need for Compositional Generalization in Diffusion Planning?",
-      "summary": "arXiv:2505.18083v4 Announce Type: replace-cross Abstract: In policy learning, stitching and compositional generalization refer to the extent to which the policy is able to piece together sub-trajectories of data it is trained on to generate new and diverse behaviours. While stitching is a strength of offline reinforcement learning, recent generative behavioural cloning (BC) methods have also shown proficiency at stitching. Yet, the main factors behind this are poorly understood, hindering the development of new algorithms that can reliably stitch by design. Focusing on diffusion planners trained purely via generative BC, we find two properties are key enablers of composition: shift equivariance and local receptive fields. We use these properties to explain data augmentation, data scaling, and inference choices in existing generative BC methods based on diffusion planning. We use our findings to develop Eq-Net, a new architecture for diffusion planners that enables compositionality while being trained and evaluated like a vanilla diffusion planner. We show that Eq-Net both produces much more diverse trajectories than existing diffusion backbones and can be trained on only short sequences while still generating consistent long-horizon plans. More information on our project page: https://rvl.cs.toronto.edu/eqnet_project_page/",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "02e7b76c00f617846b88",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2510.08442",
-      "title": "Gaze on the Prize: Shaping Visual Attention with Return-Guided Contrastive Learning",
-      "summary": "arXiv:2510.08442v3 Announce Type: replace-cross Abstract: Visual Reinforcement Learning (RL) agents must learn to act based on high-dimensional image data where only a small fraction of the pixels is task-relevant. This forces agents to waste exploration and computational resources on irrelevant features, leading to sample-inefficient and unstable learning. To address this, inspired by human visual foveation, we introduce Gaze on the Prize. This framework augments visual RL with a learnable foveal attention mechanism (Gaze), guided by a self-supervised signal derived from the agent's experience pursuing higher returns (the Prize). Our key insight is that return differences reveal what matters most: if two similar representations produce different outcomes, their distinguishing features are likely task-relevant, and the gaze should focus on them accordingly. This is realized through return-guided contrastive learning: we group similar visual representations into positives and negatives based on their short-horizon return differences and use the resulting labels to construct contrastive triplets. These triplets provide the training signal that teaches the attention mechanism to produce distinguishable representations for states associated with different outcomes. Our study on the ManiSkill3 benchmark with PPO and SAC shows that attention trained by the RL objective alone can collapse, that foveal attention with return-guided learning is the only learned-attention variant that never does, and that our method improves sample efficiency over a CNN baseline by up to 2.7x, without modifying the underlying algorithm or hyperparameters. The same module also applies to Meta-World, to transformer backbones, and to cluttered scenes.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "3fc565342760c4b68034",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2602.17677",
-      "title": "Reducing Text Bias in Synthetically Generated MCQAs for VLMs in Autonomous Driving",
-      "summary": "arXiv:2602.17677v2 Announce Type: replace-cross Abstract: Multiple Choice Question Answering (MCQA) benchmarks are an established standard for measuring Vision Language Model (VLM) performance in driving tasks. In this paper, we extensively study a known phenomenon that MCQAs are highly susceptible to hidden textual cues that allow models to exploit linguistic patterns rather than visual context. Our results across five driving datasets (two internal and three public) show that inference with frontier models without any visual context exceeds chance by 7-56% points. More critically, when we fine-tune open-weight models on the same benchmarks, blind answer accuracy increases to 37-74% points above chance, revealing a far more severe bias than indicated by pre-trained models. To ensure benchmark performance accurately reflects a model's perceptual understanding, we propose a simple and effective distractor selection method that removes hidden textual cues from LLM-generated MCQAs. On the newly debiased MCQA datasets, accuracy without visual context falls to less than 16% points above chance for frontier and open-weight models, and 1-20% points for fine-tuned models, all while maintaining strong performance when visual context is available. This indicates a significant reduction in textual shortcuts. Finally, to further prevent models fine-tuned with MCQAs from exploiting textual bias, we propose a curriculum learning strategy that enhances visual grounding. This results in models that reduce blind answer accuracy by up to 9% points while improving accuracy with visual context across all debiased datasets.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "78cd3508fdae65ba3118",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2611.13850",
-      "title": "Taxonomy-Agnostic Neurosymbolic Grounding of Robot Kinematics",
-      "summary": "arXiv:2611.13850v2 Announce Type: replace-cross Abstract: While symbolic reasoning for task allocation requires grounding a robot's physical capabilities, standard Unified Robot Description Format (URDF) files provide only low-level kinematics without the formal semantic context needed for reasoning. We present URDF2Ontology, an automated, taxonomy-agnostic neurosymbolic framework that transforms raw URDF files into populated, grounded OWL ontologies. It leverages a Large Language Model (LLM) for targeted semantic reasoning, coupled with an iterative sequential graph-purging mechanism to prevent context window saturation. To process complex kinematic structures, it employs a morphology-aware dual-track architecture featuring a bottom-up Tree Track for branching assemblies and a top-down Chain Track for serial limbs. Guided by neurosymbolic guardrails, the framework extracts functional sub-graphs and asserts populated ontologies aligned with arbitrary user-provided taxonomies. Empirical evaluation across a diverse fleet of heterogeneous robots demonstrates strong schema alignment, valid structural extraction, and a significant reduction in manual domain authoring overhead.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "fc30228fe2db6d4a5c8e",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2611.13971",
-      "title": "TransGHOST: Observation-Grounded Visual Reconstruction for Occlusion-Aware Surgical Perception in Ophthalmic Microsurgery",
-      "summary": "arXiv:2611.13971v4 Announce Type: replace-cross Abstract: Background: In robot-assisted microsurgery, precise manipulation depends on continuous visual information about the tissue surrounding and underlying the surgical instrument. Yet the instrument itself occludes this region during manipulation, creating a temporary blind area in the visual feedback available to the surgeon and robotic system. Methods: TransGHOST resamples the occluded region from a recent frame where it is visible, with per-pixel confidence, provenance and abstention. It was evaluated on ethics-approved veterinary recordings of canine cataract surgery against LaMa, ProPainter and SAM 2. Results: TransGHOST reached 31.89 dB masked PSNR at 51.7 ms median latency (95th percentile 85.5 ms); with matched masks it exceeded LaMa by 3.45 dB. SAM 2 segmentation increased latency for little restoration gain. ProPainter was six times slower, lost an observed marker TransGHOST restored, and filled unobserved regions where TransGHOST abstained. Conclusions: Observation-grounded reconstruction with pixel-level provenance and explicit abstention operates within surgical latency.",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "b7a0740871e9b43499b1",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2611.22855",
-      "title": "CaFe: Causally Faithful Conditional Traffic Scenario Generation",
-      "summary": "arXiv:2611.22855v2 Announce Type: replace-cross Abstract: Language-conditioned traffic simulation enables scalable test scenarios steered by natural language. The goal is to control selected agents while surrounding traffic reacts to their observed behaviour. For example, a vehicle instructed to cut in late should cause the following vehicle to brake only when the manoeuvre becomes observable. Yet simulators can leak private instructions across agents, causing surrounding vehicles to react before the instructed behaviour becomes observable. Such premature reactions defuse desired events and alter the ensuing closed-loop scenario. Existing benchmarks measure what agents do, not what they could have known, leaving this failure unmeasured. We formalise it as intent leakage and address it through evaluation, data and modelling. Our paired intervention test holds an instructed agent's executed trajectory fixed while varying its private instruction, isolating leakage-induced changes in surrounding agents. We also construct WOMD-PACT, an automatically generated, verifiable dataset of 531,099 WOMD scenes with timed behaviour tags with reaction episodes identified through a counterfactual ghost test and grounded private instructions. Finally, we introduce CaFe, a dual-stream diffusion-forcing simulator fine-tuned in closed loop that restricts inter-agent interactions to public beliefs, preserving legitimate anticipation without leaking private intent. Our evaluation reveals that existing conditioning designs displace 23-83% of nearby uninstructed agents through private-intent leakage, even when the instructed agent's executed motion is held fixed. CaFe eliminates measurable leakage while maintaining comparable WOSAC realism (0.763), demonstrating that causal faithfulness can be ",
-      "published_at": "2026-12-10T05:00:00+00:00",
-      "collected_at": "2026-12-10T16:48:01+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "31ab072a2d165e09ac86",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2612.03677",
-      "title": "C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer",
-      "summary": "arXiv:2612.03677v2 Announce Type: replace-cross Abstract: Predicting how a physical system behaves after a structural change, such as wiring a new generator into a power grid or reusing a leg model on another robot, is hard because the proposed configuration has no training data and testing it directly risks failure. We introduce C-PHAST, a compositional port-Hamiltonian world model that separates how components store and dissipate energy from how they interact. Repeated components share one learned local law, while power-preserving interconnections assemble them into new configurations without retraining and infer hidden starting states from partial measurement histories. For known linear systems, we establish when one component's damping drains energy from another and when an existing sensor improves estimation of a hidden state elsewhere. We also derive error margins under which predictions certify which of two proposed configurations scores better. Across microgrid reconfiguration, partial-sensing forecasting, and zero-shot quadruped transfer, C-PHAST outperforms compositional and black-box baselines. On real Boston Dynamics Spot recordings, a compact composed model matches far larger unconstrained world models on battery-cost movement selection. Probing those exact trained models without refitting exposes what trajectory replay conceals. Unconstrained baselines fit gait correlations and break under direct torque, coasting, or payload changes, whereas C-PHAST learns causal mechanics that stay passive, equivariant, and physically editable without retraining.",
       "published_at": "2026-12-10T05:00:00+00:00",
       "collected_at": "2026-12-10T16:48:01+00:00",
       "region": "global",
