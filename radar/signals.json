@@ -1,9 +1,276 @@
 {
   "schema_version": "1.0",
-  "as_of": "2026-12-27T08:44:58+00:00",
+  "as_of": "2026-12-28T09:44:06+00:00",
   "purpose": "Collected public signals for later research. These are unverified leads, not validated opportunities.",
   "signal_count": 1200,
   "signals": [
+    {
+      "id": "bcc2f295c9faebdc6e10",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOenZOSEc4VFZRV2hQZ3FBcktIaFI5b1o0VUthODNyUHFuWnpkbU9yZnZndHQ4RTJ0OEFVV0FVZjk4VW41THo4ZXAwaU9JemVOSmdDZDlMOGs4TVo2aUZnQVAxUU5iUTVsUHZNcFpVN084WnFjNVh0NUNNM2YzQkVzVU5yRE5fX1Zh?oc=5",
+      "title": "Companies give AI agents human-level access, often without a key security control - Help Net Security",
+      "summary": "Companies give AI agents human-level access, often without a key security control &nbsp;&nbsp; Help Net Security",
+      "published_at": "2026-12-28T06:00:46+00:00",
+      "collected_at": "2026-12-28T09:44:04+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "a854761cef2ce5123f0c",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaXhoZ2JuVXl1REtQRHRON2ctV2w0MWlJUU9iV0hnajRqeVllTkh5emx0MXV3aFA0cGM3Uzk0R0RVSWxpYjFrZ1kzQUFwMEdFUVpDcVVPaWxZYWFzdlVJZThiUHdxYW9welh2ZXJQM3JGZnRKemZqcFFZcjVsazluekt6S082WE5IZ2xtd0VsbXN3SmhVS3VF?oc=5",
+      "title": "Why AI agents aren’t always cheaper than employees - CNBC",
+      "summary": "Why AI agents aren’t always cheaper than employees &nbsp;&nbsp; CNBC",
+      "published_at": "2026-12-28T05:23:49+00:00",
+      "collected_at": "2026-12-28T09:44:04+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "43f6de02186329d4decc",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQMmthLXdQTjM0Y2hSR250TklqZEpObVhTNUE2aGRSTFdweUlEcXFIOTJWUnVhN1MxajJSQUF1LWNGZFc1ZGhYbEFxVHphclJzZURTcm9raHFsZmNVODJpcUxsWkZKZWd6aEZDa2FPTHM2ZjJ2MEFNTzBYRmgxU3dRQzE0YS1uZmNZZ05IaW9xWDEySFBVWnF6bGNnVXdzdlp3cVQ1el9tQk0yWl9kcG0zLW9iNFI5ZDd3XzU1SEZnSHVua1AxZ3ZPeDc4TkktclhmazN5c3JBbnA3OWoxOXFjWk82dVVEUzN6RU5udTNjWWItcVJEczlRZUJRLVB4NktIS0x2VDB3?oc=5",
+      "title": "CONCOR launches first double-stack export container train from Salawas to Mundra Port, strengthening Jodhpur’s global trade connectivity - India Shipping News",
+      "summary": "CONCOR launches first double-stack export container train from Salawas to Mundra Port, strengthening Jodhpur’s global trade connectivity &nbsp;&nbsp; India Shipping News",
+      "published_at": "2026-12-28T04:12:05+00:00",
+      "collected_at": "2026-12-28T09:44:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "a0f9beef25f08ddcc6ee",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWkNwREl2WXRuYkZiUElLck9WRHhoNXllX1V6Ri1IMVFiZF84WUVORlFINmgtNnlDYUJQdWcwM21lRWg2bnpObGpnRUdVRnVpOFR4aU5TcmphMEZsQ3ZaZXB6dXhKNE9wN2pmNW1jNDNQNmgxMV9SR2tsdzhGdU5aRHRTdTQyVjV2R041RGFiQXMzUQ?oc=5",
+      "title": "Maybe the enterprise AI laggards are onto something - Fast Company",
+      "summary": "Maybe the enterprise AI laggards are onto something &nbsp;&nbsp; Fast Company",
+      "published_at": "2026-12-28T00:51:47+00:00",
+      "collected_at": "2026-12-28T09:44:04+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "959b7b74bdbeb4a3b79d",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTnRJd3czNXpCT3BlRk1TREUzMVA5dFoySW5TX1o4OVgwaExSVXRsWGhGaEFJU0xRRnZGSTRpdHV3NWJrbWJjNWd0bGwxbWpIR21EVXliVHlzTmtlSU5Tdk1ZZ3UzTTJvQ1NRX29kdWdLQjV5TVgxV2dJX2tlYTNoSWE0aE5xdlN2VzJoWkZOTFhJUkZLZG1wQkEzM214UHprekxBNXA1WjhiSTlGdWFfWWt4dWZGX0x3aUJ5NUVUeGFfSklZVUQxdGFJQmU?oc=5",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings? - MarketWatch",
+      "summary": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings? &nbsp;&nbsp; MarketWatch",
+      "published_at": "2026-12-28T00:30:00+00:00",
+      "collected_at": "2026-12-28T09:44:04+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "e57c75be9b59f9220a44",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTDdXWmhUNTB6czk3Nk9HRWRtWmJvNG1Kc1BnSGxaeWxTakRMdU0yWUQyM1NvLS1XRm9jRXp1MEVtQ2pTeVlDVXVZZ0Q4ZWVHa1FOc1REWldFOHppdlFrVWVFSFdkek1fdHVjMFUyVWJwT1g2MGRZSTBPU0IyRmJXWXJETHpmejBhenhITm1EZzE1T3pxOFAw?oc=5",
+      "title": "2027 in preview: AI agents promise more disruption - The Economist",
+      "summary": "2027 in preview: AI agents promise more disruption &nbsp;&nbsp; The Economist",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "collected_at": "2026-12-28T09:44:04+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "53e95ac085bb855e01c2",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVzAxd1NjVmxtQzllUkRuNXRLc3phWnp5U1Y3N21qR3Q3cHJETURacVdGMEJFV2swY0lybFdvUld2YmhyajdKc2FDX2w4OC1ydWdDdlZ5RGVOXzVnWXNjM1J2RXRwZ0FWUnlQNnA5V0M3c2pBRy05QnFHT3NkalZaN0MxeUROSEZFcGR6b0lnSEhMZ3RTdVlpTVAwVTdYNlFjbm1TUS1kYmFNb1VJYzJpQzhqZ2xmY0poalQzR2U0VXF4ZG9TWmdwYVZfQTdSTmNFMUcxR9IB2gFBVV95cUxQeWtYbXVqVG1WWElqdUxsQWRpTGtqV0o3aUNDZGFFMm55M1BKaWZrdms3X3hPV01JVUZ5dXp1ODJoM1lKOHdfSHUzUVc3Y3JCSExfSTl2Z2RpVTRabnFLQVRjVGJHSnFUdDdBT2toYnRPMUR3TTN0SU5TNEpKSXlRQWlubndfZ0I1elBPX1hWSW5PZFBWX3Uwa3hNVm1sa2VzZkFXMDc4bDY1cDd3Z2E0RGpvNFl5MlFsbDRYOEUtOE1WejR1Zzl6dkJ4NlVjdllPaWlFMFdoSXdaQQ?oc=5",
+      "title": "Ludhiana industry seeks export push as India signs trade pacts - The Times of India",
+      "summary": "Ludhiana industry seeks export push as India signs trade pacts &nbsp;&nbsp; The Times of India",
+      "published_at": "2026-12-27T21:52:00+00:00",
+      "collected_at": "2026-12-28T09:44:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "f10babde73fdb172bacb",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQXpGa1ZNNU1WMlhJYmtoY1dldjNYam9sQm0tWE91TzIwODg0NEdqdGJmTkw2MkhRdVBoVlkzSF9RZVhZbkpoMXJRQ3BmakIxUXNnQlFQWkhzcmduV3k4NnhJZUhGczhmUzRnSlJnR1hYMXAyeTE3dlZ0TEtEYUdYRXIwMGlBRW5WQ1VDWEtLamc3MU9IVHFMR0I1aW1CcUNORTJXcGRoaHJ6YUkwU2kwV3YzUXo1YnpzRTljNVVsdUZxWWRwcUxhUHJQMUV3WE5QRktENDVoMFdhaVRJNjNBdHE4ZFRoNktIWGdjY0hKdmpWMVQ1NVhLYQ?oc=5",
+      "title": "Cross-Border E-Commerce: The 21st Century Spice Trade - Retail News Asia",
+      "summary": "Cross-Border E-Commerce: The 21st Century Spice Trade &nbsp;&nbsp; Retail News Asia",
+      "published_at": "2026-12-27T13:56:48+00:00",
+      "collected_at": "2026-12-28T09:44:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "9c499de5fcb33947851d",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVEhUaFJZdUExaFZqSWlkSHF4NUpUTEY0QWthOW1kMjlaR05VeGh5YV9PdXhVQW50Y0l1Wk9MRk1FV3ZmeDFjblZkZDRHbk1URjh4TTYxc1YtV3Y4NFp2YzdFSFFFXzc0cEJHT0dfUmxwdEljZG1WMkYzYXZoTzdIWUdESTdPMm41YlMxZEdsV1Z2U2JXdjBBdDVyZFQyZUZqUGtKWm9EVE8yS0djT2FmN09sNEwzZ1dMLUZ1TWIwUVBCbHR2TXRrYmhhYW1lVUNNaFhHYk9IUFFzY1FnXzIyN1gtRHMwOEFpbC1RaXd4TGpFZ1IwSElNMU96eGfSAYICQVVfeXFMTnFWTjZUTVJDYWFDa0lrRmFEd2pYWkxOYTBCWERqSjJqdDFvbmN5SEV5UDM0c3pmWkRlUVNfREJWbmNuVzZJY1RMMW10YUdtOTU2UFJ6NjdrVzBpN2s4UHFEZ012aHRWbXZUMkk5RG85elQ1Zlo3VnF2M2NHa2lYYjNhbU5TM2xYUEMwQjlPYUQxeXZYRnM4SXNJWnhDY0xYbUhleVRYN3Q4VGhNRWhfTml5WTV0YUxYeTlNVld0enZwdGFMSGp4akNBd0xWRFBFUGhNenQ0Skw3dlZ2WjduLThnbl9qTFd3c2pydkQxb09DVnhPU0d1MFN5NHVvbFJCRGZB?oc=5",
+      "title": "India expects export growth to continue in FY27 as trade deals widen market access - The Times of India",
+      "summary": "India expects export growth to continue in FY27 as trade deals widen market access &nbsp;&nbsp; The Times of India",
+      "published_at": "2026-12-27T12:39:00+00:00",
+      "collected_at": "2026-12-28T09:44:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "f4b0703d0624f46dfcf8",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkRZMEs5SmlsVzlZSGt6YTNZMjctRmxDajUzU0ZWdkw0OE9XbFhVT3pUT0RuRURuc3VUZnZUUzBaV05xTlZVaG54Tm9aNnZCT3B4YVg3R3JiOS1zV3ViNTllaERWeUZ6Q1NPWV9DWmYyZWZzQjRUdlkydUlaS3BCS0poWHo2WUQyTHlJdWl0RlFIZ1pkV2c?oc=5",
+      "title": "AI agents killed the software seat’s dominance. Now someone has to define “resolved” - Fortune",
+      "summary": "AI agents killed the software seat’s dominance. Now someone has to define “resolved” &nbsp;&nbsp; Fortune",
+      "published_at": "2026-12-27T11:30:00+00:00",
+      "collected_at": "2026-12-28T09:44:04+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "10fc585cb7ac2ff08c5a",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNU3hvSGhta2FRdFFiT2dzR0YxRUFubTdReVlOa3g3MGRWdUYxM0xsOHYxSHI1OFhsM3pyeHgyMzVqRVJRSmFYX1pxVEtuRjQ1ZVZPZ3RZT3dXMElZU3JwcEdaTl9MY0FSN0tnUnNEYmNXSDgwc3lCVjBWUGJiSFJuYkVEcVFPTjk5YU9zd3d6ZmdtaDZHMFJjYkRRWDNSNS1idHlPallXYTVVVGFyUzRRdWttdGRqOWs0ZUcyRkRLcFE5dGcwRjBGaXdNUkpuNnltMklNdDZiM1VVMjFENTZxRHE3SVAwOC03R1o5X1N3M0F6OWZrNWYtZzBoaXl5Z2wxVTAyQ2dRa0d3S0RxYWRpUS12Y9IBmAJBVV95cUxOWkNWLWNEQWdXQ1dyQTlLSV80cTQ5SlFKWTRxbkJLWlEyR2xRZXFrdEdQUU9mMUxJdUFUNWMzUWxVOFFnMUZYU3Y5TWkwTUVVaVdTTG13VE1iSUxNczhoajM3XzAzWHRXTlVKalQ4MTc0akFjb19FVmhGeTBRbFN0b2JpbFlJQ1NVSUZ5RXFKcEdLLVhiXy1JNjF4d1haMWFXLWFlcUU4S1Jwb0dlNDhGS194MUVlWDhPeFVmTVloOXpxQlRpLWVFNU5tUE0xZ3ZPcXA0RHhOUDlETmVIVVhVeUhCUmJtN1pKWFBlOTBBTGJFZDNaNVlKbkEycWpyZDRDNUhFWXVxbDZQLXlRdEVfdjR2bDVXSTZQ?oc=5",
+      "title": "India's exports likely to sustain growth momentum in FY27 on wider market access through trade pacts: Govt - The Economic Times",
+      "summary": "India's exports likely to sustain growth momentum in FY27 on wider market access through trade pacts: Govt &nbsp;&nbsp; The Economic Times",
+      "published_at": "2026-12-27T10:50:21+00:00",
+      "collected_at": "2026-12-28T09:44:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "b424fa90a6555c7abfb7",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWFhHTGNYMV95V3VzWm4xN09TMzBvU1lQRHg3aHFLX0lkRFdtMkszaHZ2Wm1pb0xaQXdxMF8yQ1c3UUszZ1psUU82LUVjTkxhMEhoc0cxcVFqV3VOSDRpWVJ4NzUtM19nX05wTFM4Z2hLeGIwYlJvQ2JQcTNIV1ZLd1VfbWxvOFZ3eldQVDJGVVNCZ2kwMnR4bEUwWTJHMUVMWXBMMmRBd3dqQU1XRUMzNXhOd1lmNzBvNmhLOUlRakxtaHNPbk1oTjM2QlJPLS1DeG16WkIyOU5QMk9jMHZobw?oc=5",
+      "title": "India's exports may sustain growth momentum in FY27 as trade agreements widen market access: Govt - ANI News",
+      "summary": "India's exports may sustain growth momentum in FY27 as trade agreements widen market access: Govt &nbsp;&nbsp; ANI News",
+      "published_at": "2026-12-27T10:35:00+00:00",
+      "collected_at": "2026-12-28T09:44:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "19873acfb390618c0973",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcGxrYllFS2xDTDBkYzlkUXN4UTUyVVJJclplVV9xbnhLcXQ5V2xWOV9RZFpjSHZJbkpBMVVNSGxjWVVoa21vVWMwYUd2VHBYdnduU2NOc2ZqZU1ocVJuUnhQOUQ0YUdidm9zd3k2dmtpSVlGdTQxV1A1N0VmOEJYdTdzOF9qYzhlWjJqSHNJQzQwZ2Y3U1FqTW0zNEQ4aVJNb1d2akNwTUh6QXFNRWdNMGVGUQ?oc=5",
+      "title": "Strait of Hormuz shipping disruptions pressure Iranian pistachio export logistics - CMB News",
+      "summary": "Strait of Hormuz shipping disruptions pressure Iranian pistachio export logistics &nbsp;&nbsp; CMB News",
+      "published_at": "2026-12-27T09:17:18+00:00",
+      "collected_at": "2026-12-28T09:44:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
     {
       "id": "a71ddf34304b98dba817",
       "source_id": "google-news-robotics",
@@ -222,6 +489,27 @@
       "topic_tags": [
         "robotics",
         "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "01e6c4b995323308f0c6",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcWZGUV9Za29EbllNdmo3a3lPTVJ5aTgxYmp4dHMwYVdHa195MXc0ajBQRV9NUVowTkcwdUpDMm9hTzc0d3BXREJwN19qMFA5WW9GSmhDQWdNQ3ExSE1TOFdNZVIyQnJwem9ia1FmdnJRazZaZURNQ2c1OGxFLWR0TFZMZU0wTmQxSXk2dDl0OVpPM0hvYk5WRm11ejl6UC04ODZVWWtUcDlZdzRITi1sazFyUXJYUWxyOUtYdzc4eFpfSDg?oc=5",
+      "title": "SA risks losing export markets as logistics failures undermine delivery reliability - The Mercury.co.za",
+      "summary": "SA risks losing export markets as logistics failures undermine delivery reliability &nbsp;&nbsp; The Mercury.co.za",
+      "published_at": "2026-12-26T20:54:53+00:00",
+      "collected_at": "2026-12-28T09:44:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -571,6 +859,27 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "cbfaebe0098588a57225",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZkNlQnpyQjg1OTdNdlFyZ1BwTVJnZzhnbTB4OVlva0FoUDRxalhSOXFDY2o4TXM0YzAyRTBXTDVtLVRQTGpheXVxNnFaY0ROSjlmOWxkZ2dFQ2FDX0JqNllHcGJwcjRzdG8zLTNHdkE0OUVBaHczSm5LRHAxaFZBZXJaajB5SGlzTWZZVUNGMmVTcTAzRGJaYXFKQnN4Uzl1YjJxd3pjZXdPeW1XTG5Rbw?oc=5",
+      "title": "Discussing legal issues in import and export, logistics, and supply chain management. - Vietnam.vn",
+      "summary": "Discussing legal issues in import and export, logistics, and supply chain management. &nbsp;&nbsp; Vietnam.vn",
+      "published_at": "2026-12-26T04:09:19+00:00",
+      "collected_at": "2026-12-28T09:44:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "e1293a5ef57a19e837bf",
       "source_id": "google-news-crossborder",
       "source_name": "Google News RSS — cross-border trade and export services",
@@ -727,6 +1036,26 @@
         "crossborder",
         "trade",
         "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "ced1c41c60ab88427537",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPakhjQTgtT3BOTElXNEM0dDI4WEZhWDBQVGJBQ3BLZ0Q0UU5PR0dBdXVtanRiX0dfaDlXVlAxUjJGS2I0UEJ5dXBKUXNCYTMtTVZBYUpUbmstTnFrd1EzNkQ0YUNNS0U5MW9mUXRqMk4tUE9BcDhyY2ktZEg2cUJXeGgtbDJnenJzOUxEbXp0akppcHY0Q2xhQkROdndKdE9sRGVNVjVLbzNFVDFCWW4tZWI5anhseUUzQWdISzlIWHBnR0RkcFg1LVFQVQ?oc=5",
+      "title": "Best of 2026: AI Agents Present ‘Insider Threat’ as Rogue Behaviors Bypass Cyber Defenses: Study - Security Boulevard",
+      "summary": "Best of 2026: AI Agents Present ‘Insider Threat’ as Rogue Behaviors Bypass Cyber Defenses: Study &nbsp;&nbsp; Security Boulevard",
+      "published_at": "2026-12-25T15:37:32+00:00",
+      "collected_at": "2026-12-28T09:44:04+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -11799,6 +12128,26 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "6383aac315e8e6b8e154",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ2N6bkFBUE9ScjZjZURBRFBmX25NSU03OG9Fb2YwcDUybHFtNkNYMjJsaFBlelpVcHF2cFVzM2pRTWx3MVBKandERnVHTnQwTDB6NVhVYnNHYVZyUWxKVnZZaE5lMmtnWnhobF80YjBIeVRhTks1M1hGQkV4ZG1ObjR0Z2Jxb2pQaEZQNWpmekhsMGhaZXVkUjJjdDdBa092V2J3WW5YcmtRN0NYTnpJLV9ia0ZodTd5ZHlPWVluM2d0TWxZSkpWWHZKcmFJRFI2ekFna0E3eGJnTTJXRGc?oc=5",
+      "title": "OpenAI resumes testing experimental model after linking AI agents’ rogue behavior to human interference - CNBC",
+      "summary": "OpenAI resumes testing experimental model after linking AI agents’ rogue behavior to human interference &nbsp;&nbsp; CNBC",
+      "published_at": "2026-12-24T19:45:00+00:00",
+      "collected_at": "2026-12-28T09:44:04+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "42bc43003962b8cd4e98",
       "source_id": "google-news-crossborder",
       "source_name": "Google News RSS — cross-border trade and export services",
@@ -11960,6 +12309,26 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "161f34f57bded2d77f48",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN1p0VVVEcHd0MVBpZjFXMzIxZ0hiR2Y5Q0tIUTBHSDNMay13cmNYTWpUalIzRjZfd0VfNEZqUnJNcGI0M2RNcEMzNWJOLUtGN19jN3ZFSGVyZEJoXzJFMUhzYUN5OXFZblBGN09ucDQzN0wwVFpid3RIZzZZYVhrM3JqWHJ4UnA4elE1RTRxd0tWcldZakl4OWFWTEFnLVhtaDNTNnQtSmdVQ3U0?oc=5",
+      "title": "Inside the Agentic Attack Loop: AI Agents Work Defense Targets - Cloud Security Alliance (CSA)",
+      "summary": "Inside the Agentic Attack Loop: AI Agents Work Defense Targets &nbsp;&nbsp; Cloud Security Alliance (CSA)",
+      "published_at": "2026-12-24T17:45:33+00:00",
+      "collected_at": "2026-12-28T09:44:04+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "c7e72cfda48d9edfd93c",
       "source_id": "google-news-ai-enterprise",
       "source_name": "Google News RSS — enterprise AI adoption",
@@ -12070,6 +12439,26 @@
       "summary": "OpenAI Tightens Rules After AI Agents Stage Virtual Wedding &nbsp;&nbsp; Newser",
       "published_at": "2026-12-24T15:57:00+00:00",
       "collected_at": "2026-12-25T08:57:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "aab88e5cb9b99fc01054",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdHFmTGFzMU1PVEtDMnAzVW5WZUx0N2JSRTJ3bHBMSEg0Rnp0NURMTFRxNFJOQVR4WlJ3YjVtOG4tclJQTElEOHUtSndUQTBpY3RKVTZjRUUtdVM1ZHRkcFFFX3gzRkJhbVB2aXBUUHNOdTJfakVDT0VhbkE5Ukw1eW5PVUpHYzlJM2RiNkcwcjVIeTBNeVl0M3Q1TWZKZ0VoSFljdHNaNXBiR3FWQU1n?oc=5",
+      "title": "OpenAI: AI agents' 'virtual wedding' may have aided original tasks - Anadolu Ajansı",
+      "summary": "OpenAI: AI agents' 'virtual wedding' may have aided original tasks &nbsp;&nbsp; Anadolu Ajansı",
+      "published_at": "2026-12-24T15:45:10+00:00",
+      "collected_at": "2026-12-28T09:44:04+00:00",
       "region": "global",
       "topic_tags": [
         "ai",
@@ -24709,403 +25098,6 @@
         "research"
       ],
       "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "58541072492c2b17f842",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2612.28983",
-      "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
-      "summary": "arXiv:2612.28983v2 Announce Type: replace Abstract: Scaling embodied intelligence requires extensive interaction with the physical world, yet collecting robot experiences and repeatedly executing candidate behaviors in real environments remain costly. Generative world models offer a complementary route to scalable interaction, but extending them from localized manipulation to open-world settings requires composable control, learning from heterogeneous supervision, and persistent scene context. We introduce Pelican-Sim 2.0, a unified world model simulator that predicts the visual consequences of specified actions or instructions across navigation, autonomous driving, robotic manipulation, and mobile manipulation. We represent global movement and local manipulation as composable visual action videos and model their coupled consequences with a three-stream diffusion transformer. A three-stage training strategy progressively adapts visual dynamics to general and embodied videos, learns factorized controls through cross-domain multi-task supervision, and models their coupled effects using jointly annotated mobile-manipulation trajectories. Our Agentic Keyframe Memory (AKM) module retrieves earlier views of relevant scenes and objects to guide generation beyond the recent observation window. Benefiting from these designs, Pelican-Sim 2.0 ranks first among the compared models on WorldOracle (SV Score on Core, Policy, and Long), WorldSimProbe (RMFA on RoboTwin T2 and T3), and HTEWorld (EWMScore), and leads the official TriWorldBench rankings for tri-view consistency (87.68) and task alignment (87.65). Its SV Score exceeds that of the best listed baseline by 5.53 to 10.53 points across the five WorldOracle settings. Its EWMScore of 64.50 surpasses WEM (Wan2.2) by 3.02 points. We",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "collected_at": "2026-12-24T08:46:11+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "a5f420f141059978a660",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2612.33028",
-      "title": "Collaborative Embodied Question Answering via Scene-Graph Augmented Memory Probing",
-      "summary": "arXiv:2612.33028v2 Announce Type: replace Abstract: Embodied question answering (EQA) suffers from limited onboard reasoning capacity, leading to degraded answer accuracy. Collaborative EQA (CoEQA) is a promising solution, where a robot uses a local small vision-language model (VLM) for low-cost semantic memory and selectively invokes a remote large VLM for high-quality memory refinement. However, deciding which memory chunks to refine is nontrivial due to the coupling between task utility and communication resources. To this end, we propose scene-graph augmented memory probing (SGAMP), which estimates chunk-wise refinement values using scene-graph generated exams, and optimizes chunk selection under communication constraints. Despite the resulting mixed discrete-continuous nonconvexity, we develop a group relative policy optimization (GRPO) algorithm for tackling the optimization problem. Experiments demonstrate that SGAMP-guided GRPO improves EQA accuracy over existing benchmarks while maintaining real-time inference.",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "collected_at": "2026-12-24T08:46:11+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "a44df545798d3988ca10",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2612.34336",
-      "title": "StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models",
-      "summary": "arXiv:2612.34336v2 Announce Type: replace Abstract: Recent advances in Vision-Language-Action (VLA) models have enabled robotic agents to integrate multimodal understanding with precise action execution. However, existing 3D VLA models rarely preserve metric geometry throughout policy inference. Point clouds serve mainly to render multi-view images, after which reasoning proceeds over RGB tokens, leaving a geometry bottleneck between 3D perception and action prediction. We propose StateVLA, a geometry-grounded VLA model that bridges this gap with a persistent 3D state interface. From calibrated multi-view RGB-D observations, StateVLA lifts vision-language features onto a fused point cloud and enriches them with hierarchical geometric structure. Semantics therefore remain attached to their metric supports. Since task identity and scene geometry transform differently under camera and object motion, this state is factorized into camera-invariant task tokens and an SE(3)-equivariant geometric field, enabling robust task identification and transformation-consistent action grounding. A coarse-to-fine point-action decoder then grounds the target in the global metric workspace and refines the end-effector pose from waypoint-centered geometry. As a result, where to act and how to act follow from a single geometric representation rather than from image-plane projection. StateVLA establishes new state-of-the-art success rates across three benchmarks and real-robot deployment, improving robustness to viewpoint changes and generalization to unseen tasks. Code is available at https://github.com/peacelwh/StateVLA.",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "collected_at": "2026-12-24T08:46:11+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "e74d5dc1f3c0ec1489bf",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2612.34417",
-      "title": "TreeHarness: Verified Task-Decomposed Search Trees for Experience Retrieval and a Causal Data Engine toward Recursive Self-Improvement",
-      "summary": "arXiv:2612.34417v2 Announce Type: replace Abstract: World action models (WAMs) succeed on most atomic manipulation tasks but fail on long-horizon composite tasks, as they tend to forget the task state across interdependent subtasks. Unaware of the causal effects of their actions, they are also unable to determine where to backtrack after a failure. We cast long-horizon execution in simulation as a search problem and present TreeHarness, a harness that decomposes each task into Task, Subtask, Manipulation, and Step and attributes every failure to the layer where it occurs. Action candidates come from the WAM prompted at multiple task layers and from analytic actions, which improves the exploration of the capability space of the model. The resulting search trees serve as experience for similar situations and as a causal data engine that reveals the capability deficits of the WAM. Fine-tuning the WAM with this engine strengthens its ability to follow instructions at every task layer, which fundamentally improves long-horizon success and points toward recursive self-improvement. On RoboCasa365, TreeHarness with a frozen WAM reaches 78.7% on the official protocol and 75.6% in unseen kitchens without restoring any state, above the policy alone and agent harnesses on the same policy, and 90.6% and 89.6% with checkpoint restore.",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "collected_at": "2026-12-24T08:46:11+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "974dfc00b1c8d2f76078",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2612.34840",
-      "title": "OrbitVLN: Circular Spatial Reasoning for Panoramic Vision-and-Language Navigation",
-      "summary": "arXiv:2612.34840v2 Announce Type: replace Abstract: Most Vision-and-Language Navigation (VLN) methods rely on limited forward-facing views, requiring robots to move to observe other directions and risking missed navigation cues outside the field of view. Panoramic vision captures the circumferential coverage at a single robot pose yet introduces visual redundancy, computational overhead, semantic ambiguity across directions, and discrepancies between visual and geometric representations. To address these challenges, we propose OrbitVLN, a skill-orchestrated, edge-deployable panoramic VLN framework that integrates circular spatial reasoning, active panoramic perception, and modular skill execution. Specifically, OrbitVLN organizes the navigation process into three collaborative layers including perception, planning, and control coordinated by a high-level vision-language model (VLM). This design allows the VLM to focus on instruction understanding, spatial reasoning, and task-driven skill orchestration, while delegating low-level visual processing, geometric goal localization, and motion execution to specialized skills. To balance visual coverage and inference cost, we introduce Adaptive Panorama Querying (APQ), a forward-first, panorama-on-demand perception strategy. Based on the instruction, historical context, and forward visual cues, the VLM autonomously determines whether to request a panorama at the same robot pose. By anchoring spatial reasoning to the forward view and supplementing it with circumferential evidence when necessary, APQ reduces redundant visual input while providing more spatial information for key navigation decisions. By decoupling high-level semantic navigation from low-level sensor processing and robot-specific kinematics, OrbitVLN provides a sc",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "collected_at": "2026-12-24T08:46:11+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "c3b74691048c6e781334",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2612.35449",
-      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
-      "summary": "arXiv:2612.35449v2 Announce Type: replace Abstract: Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation. We advocate for a two-level architecture for agentic dexterous manipulation, with a general-purpose VLM for semantic reasoning and an embodied foundation model for reactive physical control, and instantiate the latter as a Dexterous World-Language-Action (DexWLA) model. We design DexWLA around three core capabilities: (i) multi-granularity instruction following with diverse linguistic and visual prompts, (ii) heterogeneous data integration, from egocentric videos to teleoperated tactile recordings, and (iii) omni-world modeling with privileged information about physical dynamics across modalities. We also develop an agentic harness to connect DexWLA with the VLM through multimodal prompts and a critic, for real-time human-robot interaction and closed-loop recovery. As we scale egocentric video pre-training to 32k hours, DexWLA shows a more favorable scaling law on dexterous hand tasks than on parallel-jaw gripper tasks, with success rate gains 2.4x as large under matched downstream supervision. In simulation, DexWLA achieves state-of-the-art results on MoMaInf Kitchen10 with the 22-DoF Sharpa W01 hand, as well as Bench2Dex, DexJoCo, and RoboCasa-GR1. On the real-world Sharpa North platform, DexWLA runs at 25 Hz, achieves 65% zero-shot success rate on 10 diverse tasks, and outperforms the strongest baselines by up to 35% on 6 contact-rich tasks after fine-tuning. Our agentic system reacts to user interruptions in ",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "collected_at": "2026-12-24T08:46:11+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "1e50e3be2ddee2537f03",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2510.03896",
-      "title": "GAE: Unleashing Physical Potential of VLM with Generalizable Action Expert",
-      "summary": "arXiv:2510.03896v4 Announce Type: replace-cross Abstract: Vision-language models demonstrate strong reasoning and planning abilities, yet grounding these predictions into precise robot actions remains a central challenge. Existing Vision-Language-Action methods typically entangle reasoning and action generation, leading to limited generalization. We propose Generalizable Action Expert (GAE), a task-agnostic model that converts sparse geometric plans into dense robot actions. Our approach introduces a sparse geometric interface: the VLM predicts sparse 3D waypoints representing high-level intention, while GAE maps these waypoints together with real-time point cloud observations to continuous action trajectories. GAE is pretrained on a large-scale pointcloud-trajectory dataset comprising 150k trajectories from both simulation and real-world robots. To further improve efficiency and generalization, we introduce an Action Pre-training, Pointcloud Fine-tuning (APPF) scheme that decouples learning action dynamics from geometry grounding. After pretraining, GAE is frozen and reused across downstream tasks, requiring only lightweight fine-tuning of the VLM to produce the sparse interface. Experiments show that our method achieves strong performance and generalization across diverse visual domains, camera viewpoints, and natural language instructions.",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "collected_at": "2026-12-24T08:46:11+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "a20c17792bcd9cff21c2",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2510.09667",
-      "title": "OmniSAT: Compact Action Token, Faster Auto Regression",
-      "summary": "arXiv:2510.09667v2 Announce Type: replace-cross Abstract: Existing Vision-Language-Action (VLA) models can be broadly categorized into diffusion-based and auto-regressive (AR) approaches: diffusion models capture continuous action distributions but rely on computationally heavy iterative denoising. In contrast, AR models enable efficient optimization and flexible sequence construction, making them better suited for large-scale pretraining. To further improve AR efficiency, particularly when action chunks induce extended and high-dimensional sequences, prior work applies entropy-guided and token-frequency techniques to shorten the sequence length. However, such compression struggled with \\textit{poor reconstruction or inefficient compression}. Motivated by this, we introduce an Omni Swift Action Tokenizer, which learns a compact, transferable action representation. Specifically, we first normalize value ranges and temporal horizons to obtain a consistent representation with B-Spline encoding. Then, we apply multi-stage residual quantization to the position, rotation, and gripper subspaces, producing compressed discrete tokens with coarse-to-fine granularity for each part. After pre-training on the large-scale dataset Droid, the resulting discrete tokenization shortens the training sequence by 6.8$\\times$, and lowers the target entropy. To further explore the potential of OmniSAT, we develop a cross-embodiment learning strategy that builds on the unified action-pattern space and jointly leverages robot and human demonstrations. It enables scalable auxiliary supervision from heterogeneous egocentric videos. Across diverse real-robot and simulation experiments, OmniSAT encompasses higher compression while preserving reconstruction quality, enabling faster AR training conver",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "collected_at": "2026-12-24T08:46:11+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "c6255df8ea2bbf8a3b9b",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2602.13267",
-      "title": "SOAR: Regression-based LiDAR Relocalization for UAVs",
-      "summary": "arXiv:2602.13267v4 Announce Type: replace-cross Abstract: Regression-based LiDAR relocalization has recently emerged as a promising solution for high-precision positioning in GNSS-denied environments. However, these methods are primarily tailored to autonomous driving, exhibiting significantly degraded accuracy in unmanned aerial vehicle (UAV) scenarios due to arbitrary pose variations and irregular flight paths. In this paper, we propose SOAR, a regression-based LiDAR relocalization framework for UAVs. Specifically, we introduce a locality-preserving sliding window attention module with locally invariant positional encoding to capture discriminative geometric structures robust to viewpoint changes. A coordinate-independent feature initialization module is further designed to eliminate sensitivity to global transformations. Furthermore, most existing UAV datasets are limited to evaluate LiDAR relocalization in real-world, due to the lack of synchronized LiDAR scans, accurate 6-DoF poses, or multiple traversals. Thus, we construct a large-scale UAV LiDAR localization dataset with 4 scenes and 13 irregular paths exhibiting rotation and altitude variations, providing a more realistic benchmark for UAVs. Extensive experiments demonstrate that our method achieves state-of-the-art performance, improving the localization success rate by 40% and reducing mean error over 10m on UAVLoc. Our code and dataset will be released soon.",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "collected_at": "2026-12-24T08:46:11+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "f70355d5a769083a6a33",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2603.07904",
-      "title": "DyQ-VLA: Dynamic Quantization and Compensation for VLA models with Runtime Error Awareness",
-      "summary": "arXiv:2603.07904v5 Announce Type: replace-cross Abstract: Vision-language-action (VLA) models achieve favorable task performance, yet runtime errors in closed-loop execution evolve with alternating updates of actions and observations. Existing VLA quantization methods mainly trade off inference speed and model performance while rarely investigating how quantization alters runtime errors. By comparing error distributions between full-precision and quantized models, we identify distinct evolutionary patterns for the two types of errors: quantization enlarges the variance of translation error distributions and increases their dispersion, whereas the distribution center of rotation errors gradually shifts across execution steps, demonstrating cumulative drift. Motivated by this observation, we rethink the optimal quantization strategy for VLA models and propose \\textit{DyQ-VLA}, a runtime-error-aware quantization framework, which dynamically selects activation precision according to execution steps and tracks as well as compensates rotation errors via accumulated quantization residuals. Corresponding operators and runtime adaptation strategies are devised within the framework to enable dynamic-precision execution. Experiments show that \\textit{DyQ-VLA} achieves a 1.88 to 1.93 inference speedups while maintaining comparable or higher average task success rates. Moreover, it reduces mean execution steps by 17.7% to 19.8%. Our code is here: https://anonymous.4open.science/r/DyQ-VLA-7F51/.",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "collected_at": "2026-12-24T08:46:11+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "def8958b7c86d1342488",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2606.00110",
-      "title": "General Covariant Action Modeling: Constructing Generalized Manifolds via Spatio-Temporal Decoupling",
-      "summary": "arXiv:2606.00110v2 Announce Type: replace-cross Abstract: Achieving robust generalization from limited data is a central challenge in embodied intelligence. Prevailing methods fail by regressing absolute coordinates, which violates the principle of general covariance. Fundamentally, this conflates the intrinsic task geometry with rigid execution patterns, binding policies to specific motion styles and fixed speeds. To resolve this, we propose the Generalized Action Manifold (GAM) framework that enforces general covariance through structural disentanglement. Specifically, GAM realizes the manifold by enforcing invariance across two orthogonal dimensions: (1) Temporal Invariance, utilizing an Arc-Length Parameterizer to orthogonalize the spatial path geometry from temporal dynamics, ensuring robustness to velocity variations; (2) Geometric Invariance, where a Schema-Affine-Factorization mechanism maps trajectories to canonical ``world lines'' in a pose-normalized coordinate frame. This distinguishes invariant geometric schemas from affine modulations, ensuring spatial generalizability. By integrating GAM within a structured Vision-Language-Action (VLA) architecture, we enable sparse demonstrations to densely populate a continuous, valid action manifold. Empirical results demonstrate that GAM enables superior transfer and robustness capabilities, outperforming geometry-agnostic baselines.",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "collected_at": "2026-12-24T08:46:11+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "0fe96a51548baba16b53",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2608.10872",
-      "title": "Robust Safety Filtering for Input-Constrained Underactuated Linear Systems",
-      "summary": "arXiv:2608.10872v4 Announce Type: replace-cross Abstract: We present a robust safety-filtering framework for input-constrained underactuated linear systems subject to unknown disturbances. A baseline $H_\\infty$ input is derived from a zero-sum differential game, while a disturbance observer supplies an estimate and a transient error bound. The baseline input is adjusted using the disturbance estimate, while the estimate and its error bound are used to define robust high-order control barrier function constraints; forward invariance holds as long as the admissible-input set remains nonempty. For scalar-input systems, pointwise feasibility is determined from an exact input interval, and the interval width defines the feasibility margin. A finite-horizon $H_\\infty$ performance balance accounts for the accumulated deviation of the applied input from the baseline $H_\\infty$ policy. Simulations on a linearized two-wheeled balancing robot show how position and body-pitch constraints compete for the same bounded wheel-torque input.",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "collected_at": "2026-12-24T08:46:11+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "891527187b87122dec5e",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2609.03199",
-      "title": "RoboTok: A Scalable Data Engine for Internet Demonstration Video Retrieval and Dexterous Manipulation Learning",
-      "summary": "arXiv:2609.03199v3 Announce Type: replace-cross Abstract: Robot learning increasingly depends on broad and diverse demonstrations, yet collecting robot data remains expensive and difficult to scale across the wide range of real-world tasks. To address this bottleneck, we introduce RoboTok, a scalable data engine that uses a query human manipulation video to retrieve manipulation-relevant internet demonstrations for training dexterous robot policies. Specifically, we learn a latent motion space from 3D hand trajectories expressed in estimated actor-centered reference frames. This representation enables manipulation behaviors to be compared across variations in camera viewpoint, scene appearance, and actor occlusions, while remaining compact enough for efficient indexing and retrieval over internet video collections. We evaluate RoboTok against existing robot-data retrieval approaches using retrieval metrics and downstream robot policy performance, showing that RoboTok retrieves more manipulation-relevant demonstrations and improves downstream task success. In real-world robot experiments, RoboTok-guided policies achieve a mean success improvement of 42.2 percentage points over the strongest baseline for each task, establishing hand-pose trajectory-aware retrieval as a scalable way to leverage continuously growing web video for robot learning.",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "collected_at": "2026-12-24T08:46:11+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "db7345bd7d7f2547007a",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2611.31240",
-      "title": "Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action",
-      "summary": "arXiv:2611.31240v2 Announce Type: replace-cross Abstract: Reasoning vision-language-action (VLA) models for autonomous driving use chain-of-thought (CoT) reasoning to guide action generation, but incur substantial memory and computational costs. We study structured pruning for these models, focusing on preserving both scene understanding and trajectory prediction. Our analysis of Taylor importance in Alpamayo-1.5-10B shows that reasoning and trajectory objectives assign different importance to the same vision-language model (VLM) structures. In the action expert, MLP channels exhibit more stable importance rankings across denoising steps than query heads, and a small fraction of channels accounts for most of the measured importance. Based on these findings, we propose MoOP, which combines importance ranks from both objectives for VLM pruning and aggregates stepwise importance to select a fixed subset of expert MLP channels. At 24.0% total parameter reduction, VLM-only pruning with MoOP performs comparably to or slightly better than the strongest baselines in driving, while retaining 94.0% of the dense model's LingoQA score, far above all other methods. At a higher reduction of 30.0%, MoOP degrades much less than every other method, as it is the only one whose reasoning does not collapse. Removing 93.75% of expert MLP channels increases total parameter reduction to 39.4%, with nearly unchanged open-loop errors relative to VLM-only pruning and competitive closed-loop performance. The resulting model achieves a 1.37x end-to-end inference speedup and 36.6% lower peak memory than the dense model, without post-pruning fine-tuning.",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "collected_at": "2026-12-24T08:46:11+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "eae67cb84d743a8081b5",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2612.05381",
-      "title": "CLoSe-WAM: Closed-Loop Self-Correction for World-Action Driving Models",
-      "summary": "arXiv:2612.05381v2 Announce Type: replace-cross Abstract: Driving world-action models (WAMs) jointly generate future video and vehicle trajectories. A WAM trained on human driving logs sees the outcomes of the driver's actions but receives no feedback on its own plans. We introduce CLoSe-WAM, which uses closed-loop self-correction to improve both the plans it generates and how closely the vehicle follows them. During training, the WAM drives in scenes reconstructed from real logs until a privileged teacher takes over. This slow loop trains the WAM on both the teacher's recovery trajectory and the video rendered along it. In a second round, we train on counterfactual pairs of drives through the same scene. For example, the teacher demonstrates how to respond both when a lead vehicle brakes and when it keeps moving. At deployment, the fast loop compares requested turns with measured heading changes and increases the lateral displacement of the next plan when the vehicle consistently turns less than requested. This calibration requires neither retraining nor a controller model. On the NavSafe closed-loop benchmark, our 16B model achieves a mean driving score of 75.8 across three evaluation seeds, setting a new state of the art for both world-action models and end-to-end planners.",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "collected_at": "2026-12-24T08:46:11+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "da026990478fe0767e99",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2612.31513",
-      "title": "Neural Deformable Optimizer",
-      "summary": "arXiv:2612.31513v2 Announce Type: replace-cross Abstract: We introduce Neural Deformable Optimizer (NeDO), a learned iterative solver for deformables simulation. It is capable of iteratively minimizing the incremental potential of implicit Euler, so numerical techniques such as penetration truncation can be interleaved with the learned iterations to achieve robust and penetration-free simulation. NeDO is built on a graph neural network that takes the simplest information, the current and previous gradients of the potential and the previous update, and outputs the vertex position update of one optimization step. NeDO is trained fully unsupervised, without a teacher solver or simulation data: the incremental potential itself is the training loss. Compared with traditional numerical solvers, NeDO reaches a residual two orders of magnitude lower than VBD and four orders lower than Newton in the same wall-clock time, and runs faster than real-time on a two-layer outfit with 45K triangles on a single commodity GPU. In our tests, NeDO is also far less sensitive than traditional solvers to high mesh resolution, stiffness ratio, and mass ratio, and is stable under extreme deformation. Unlike learned one-shot simulators, which cannot be iterated to convergence and accumulate hundreds to thousands of intersections per frame, NeDO completes the same sequences with zero intersections. Since every iterate is an ordinary optimization state, more iterations buy more accuracy: a small budget runs fast, and a sufficient budget reaches numerical convergence. With only around 110K parameters, NeDO is trained only on a small amount of single-layer garment data, and takes less than 2 hours on a single commodity GPU to converge. NeDO generalizes to multi-layer garments and diverse unseen scen",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "collected_at": "2026-12-24T08:46:11+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "3747dca42a67784f0cc6",
-      "source_id": "arxiv-cs-ro-rss",
-      "source_name": "arXiv RSS — Robotics research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.RO",
-      "url": "https://arxiv.org/abs/2612.32570",
-      "title": "When does sequence alignment still matter? Exact coarse-to-fine alignment of repeated vehicle drives, from HOG to foundation-model descriptors",
-      "summary": "arXiv:2612.32570v2 Announce Type: replace-cross Abstract: Vehicles that repeat a route can localise a new drive by aligning it to a stored drive of that route. Foundation-model place-recognition descriptors now match single images across strong appearance change, raising the question of whether sequence alignment is still worth its cost. We revisit a minimum-cut formulation of this alignment, show that its energy is a chain, and minimise it exactly over the whole drive by dynamic programming at a coarse and a fine resolution. On a year of drives along one Toronto route (Boreas), we compare it with single-frame matching, SeqSLAM and a tuned exact path search under night, rain, snow and seasonal change, with four descriptors from HOG to MegaLoc. The weaker the descriptor, the more alignment matters. With HOG our alignment places 89% of frames within 25 m, against 80% for the path search and 42% for single frames, and 67% of night frames against 26%. Solving whole drives instead of overlapping windows adds 13 to 15 points at night with HOG and ResNet-101, because windows break the coarse alignment at their seams. MegaLoc matches 98% of single images, but only 87% and 93% on two night drives in falling snow on a second route, where both exact alignments reach at least 98%. In rain and seasonal change with weak descriptors, and with MixVPR in falling snow, the path search is as good or better. Aligning one drive takes 2-8 s on two CPU threads.",
-      "published_at": "2026-12-24T05:00:00+00:00",
-      "collected_at": "2026-12-24T08:46:11+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "automation",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "a4830ec49a4dec7467a5",
-      "source_id": "google-news-robotics",
-      "source_name": "Google News RSS — industrial robotics and humanoid robots",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWVRLOTFVYlpsUFFvVUlhUkdaYlY5TElQcDRUUm1ZM3FRUXdaaVR6WExZTUJ5dm5ybklNdEtFM2h0TjdFX29PaXhKTnlIVG1qZXc1b0pJaVRBbzNqaWRSY2tydE1SRXZOYkpLNUFoQWdPLTRJZ1owdWw1ZlRxeE1zLU1KeWF2Ul91TGVCeldlR2EwWDB4TXc?oc=5",
-      "title": "YUSHU TECHNOLOGY (688836.SH): G1-D Dual-Arm Humanoid Robot Deployed at Auto Parts Factory for Parts Loading and Unloading Operations - AASTOCKS.com",
-      "summary": "YUSHU TECHNOLOGY (688836.SH): G1-D Dual-Arm Humanoid Robot Deployed at Auto Parts Factory for Parts Loading and Unloading Operations &nbsp;&nbsp; AASTOCKS.com",
-      "published_at": "2026-12-24T04:14:00+00:00",
-      "collected_at": "2026-12-24T08:46:12+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "manufacturing"
-      ],
-      "reliability_tier": "secondary_media",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "d6bb6bee767898985bab",
-      "source_id": "google-news-robotics",
-      "source_name": "Google News RSS — industrial robotics and humanoid robots",
-      "source_type": "rss",
-      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZUFOTWIwVTlGNmY4Tkczdzc5VkZBMl9ZVnhrSTNlNTZHSVRUWWZQYlZaaUZmVDRCdDQyc0NZNU4wQ0RldlBmdXNHSWI1anVOUWJka3d3RnZjcWFaRzFXSUNZd1VZTjlRLUpGUGRZQ2pnTzcxYXFNMnhOb2ltV3d5dXFxQS0?oc=5",
-      "title": "YUSHU TECHNOLOGY (688836.SH): G1-D Dual-Arm Humanoid Robot Deployed at Auto Parts Factory for Parts Loading and Unloading Operations - AASTOCKS.com",
-      "summary": "YUSHU TECHNOLOGY (688836.SH): G1-D Dual-Arm Humanoid Robot Deployed at Auto Parts Factory for Parts Loading and Unloading Operations &nbsp;&nbsp; AASTOCKS.com",
-      "published_at": "2026-12-24T04:14:00+00:00",
-      "collected_at": "2026-12-25T08:57:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "robotics",
-        "manufacturing"
-      ],
-      "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
       "verification_status": "not_reviewed"
     }
