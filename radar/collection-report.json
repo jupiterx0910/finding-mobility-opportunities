@@ -1,52 +1,53 @@
 {
   "schema_version": "1.0",
-  "started_at": "2026-12-29T09:27:49+00:00",
-  "finished_at": "2026-12-29T09:27:52+00:00",
+  "started_at": "2026-12-30T09:16:06+00:00",
+  "finished_at": "2026-12-30T09:16:10+00:00",
   "sources_configured": 5,
-  "sources_succeeded": 5,
-  "sources_failed": 0,
-  "items_new_this_run": 145,
+  "sources_succeeded": 4,
+  "sources_failed": 1,
+  "items_new_this_run": 551,
   "items_retained": 1200,
   "results": [
     {
       "source_id": "arxiv-cs-ai-rss",
       "source_name": "arXiv RSS — Artificial Intelligence research",
       "status": "success",
-      "items_seen": 0,
-      "items_new": 0,
-      "duration_ms": 147
+      "items_seen": 358,
+      "items_new": 355,
+      "duration_ms": 165
     },
     {
       "source_id": "arxiv-cs-ro-rss",
       "source_name": "arXiv RSS — Robotics research",
       "status": "success",
-      "items_seen": 0,
-      "items_new": 0,
-      "duration_ms": 26
+      "items_seen": 125,
+      "items_new": 121,
+      "duration_ms": 28
     },
     {
       "source_id": "google-news-ai-enterprise",
       "source_name": "Google News RSS — enterprise AI adoption",
       "status": "success",
       "items_seen": 100,
-      "items_new": 76,
-      "duration_ms": 433
+      "items_new": 65,
+      "duration_ms": 419
     },
     {
       "source_id": "google-news-robotics",
       "source_name": "Google News RSS — industrial robotics and humanoid robots",
-      "status": "success",
-      "items_seen": 100,
-      "items_new": 62,
-      "duration_ms": 418
+      "status": "failed",
+      "items_seen": 0,
+      "items_new": 0,
+      "duration_ms": 512,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source_id": "google-news-crossborder",
       "source_name": "Google News RSS — cross-border trade and export services",
       "status": "success",
-      "items_seen": 20,
-      "items_new": 7,
-      "duration_ms": 300
+      "items_seen": 23,
+      "items_new": 10,
+      "duration_ms": 321
     }
   ]
 }
