@@ -1,9 +1,352 @@
 {
   "schema_version": "1.0",
-  "as_of": "2027-01-01T09:41:58+00:00",
+  "as_of": "2027-01-02T09:03:07+00:00",
   "purpose": "Collected public signals for later research. These are unverified leads, not validated opportunities.",
   "signal_count": 1200,
   "signals": [
+    {
+      "id": "8c6733256ef8a381d259",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uX2gxN1QtTmctUEM5aGdEQmNNQTdzUHB6T2lZU2NkWGxFNmN0dDdnRGp6YVQtWnF4MVlBaDhSOWYyaXBsQzZHSWVwSkF2SUhQcWpVX3JxdnQyMjFDZFVCbS1MNFN2ODl5RkJoSXI2X1JaWHJZUVE?oc=5",
+      "title": "2027 Humanoid Robot Shipment Forecasts Diverge Sharply: Goldman Sachs Calls for 150,000 Units, Bank of America 290,000, SA Cuts to 90,000 - BigGo Finance",
+      "summary": "2027 Humanoid Robot Shipment Forecasts Diverge Sharply: Goldman Sachs Calls for 150,000 Units, Bank of America 290,000, SA Cuts to 90,000 &nbsp;&nbsp; BigGo Finance",
+      "published_at": "2027-01-02T08:25:00+00:00",
+      "collected_at": "2027-01-02T09:03:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "cffb255e8133673f353d",
+      "source_id": "arxiv-cs-ai-rss",
+      "source_name": "arXiv RSS — Artificial Intelligence research",
+      "source_type": "rss",
+      "source_url": "https://rss.arxiv.org/rss/cs.AI",
+      "url": "https://arxiv.org/abs/2608.01260",
+      "title": "Is Serving-Time Language-Model Inference Necessary for Recommendation? Evidence from Generative and Agentic Settings",
+      "summary": "arXiv:2608.01260v4 Announce Type: replace-cross Abstract: Language models (LMs) are increasingly used in recommender systems to generate recommendations or coordinate recommendation tools. However, does their strong performance imply that serving-time LM inference is necessary? We examine this question in the setting of single-turn next-item ranking. We introduce recovery-based mechanism auditing, which tests whether independent alternatives can achieve the accuracy of LM-based recommender systems without the audited inference mechanisms under controlled information and evaluation conditions. For generative recommendation, we propose LIME-Rec, which combines sequential, collaborative, and offline semantic information without autoregressive LM decoding. On three Amazon Reviews datasets (Beauty, Toys, and Sports), LIME-Rec achieves the highest reported mean in all 12 dataset-metric combinations, with up to a 15.2% relative improvement in Recall@10 over GRAM, an LM-based generative recommender. For agentic recommendation, we propose DART-Rec, which replaces LM-based tool control with deterministic fusion and fixed expert selection. On 1,000 Beauty users, given the same candidate items and expert scores, deterministic fusion achieves a 16.7% relative improvement in Recall@10 over a Qwen3-4B controller fine-tuned to imitate the fusion rankings. With at most two tool calls, fixed expert selection matches the LM controllers' Hit@10 outcomes for every user in 17 of 18 comparisons. The two methods can still return different ranked lists. Under the evaluated conditions, independent alternatives can match or exceed the observed ranking accuracy while retaining offline text representations and omitting the audited serving-time LM operations. To support reproducibility, code is avai",
+      "published_at": "2027-01-02T05:00:00+00:00",
+      "collected_at": "2027-01-02T09:03:04+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "agents",
+        "research"
+      ],
+      "reliability_tier": "primary_research",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "9e285a379dba5530a03a",
+      "source_id": "arxiv-cs-ai-rss",
+      "source_name": "arXiv RSS — Artificial Intelligence research",
+      "source_type": "rss",
+      "source_url": "https://rss.arxiv.org/rss/cs.AI",
+      "url": "https://arxiv.org/abs/2612.44721",
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "summary": "arXiv:2612.44721v4 Announce Type: replace-cross Abstract: We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregressive and block diffusion objectives in a shared backbone for self-speculative decoding, while Talker achieves ~10~ms first-frame latency with fine-grained control over prosody, emotion, dialects, and paralinguistics. LLaDA3.0-Live scores 94.3 on the Artificial Analysis Intelligence Index Conversational Dynamics benchmark (600~ms interruption and 990~ms resumption latencies) and 53 on Full-Duplex-Bench v3, while surpassing GPT-Realtime-2 in streaming speech synthesis quality.",
+      "published_at": "2027-01-02T05:00:00+00:00",
+      "collected_at": "2027-01-02T09:03:04+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "agents",
+        "research"
+      ],
+      "reliability_tier": "primary_research",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "419bd31294b051b0567e",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZnE0Nm91aEk4eFdoVGJiNmpNeVpwbDgxUDk3eGdlTXRQenI0QTJ3ZGRRZ1c3aDNEVUE1NkxWWnVCYno4SkJ3WnRGNFdNbE9Za3o1UG9xNGV3Nk1YcnVrLS1FdFNwZldEQUpDUHkydmNQZXhwblN5eFota0xmTmxFdjN3ZmZkX2tmdnd3RjFBNktGR2RLbUpQTURB?oc=5",
+      "title": "Fintech Regulation: Stock Perps, Quantum Sandbox, AI Agents - FinanceX Magazine",
+      "summary": "Fintech Regulation: Stock Perps, Quantum Sandbox, AI Agents &nbsp;&nbsp; FinanceX Magazine",
+      "published_at": "2027-01-02T04:58:32+00:00",
+      "collected_at": "2027-01-02T09:03:05+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "021a1c4715bc9dde0e52",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOVRaMm9qSXZNRmctbFlEQ0RUWWRfdFpJOG1hMFVaQ1h5eGg0R21EQVUyb1JJUEpUcVdtOU0yTDBvc181OU1KaTNtUEtpMGFaTjBRenJxOFBSYjBnMTRLbWo5UXpscVlGT0xKV2xkRHFoZXpKdjNRSHl6N01CcWdKcFpBNW9LSGVfUTE1OFlobWpzREJ2YmMzM3hpMlcxRXM?oc=5",
+      "title": "Torso 4 humanoid robot puts fluid-driven artificial muscles to work - Interesting Engineering",
+      "summary": "Torso 4 humanoid robot puts fluid-driven artificial muscles to work &nbsp;&nbsp; Interesting Engineering",
+      "published_at": "2027-01-02T04:35:00+00:00",
+      "collected_at": "2027-01-02T09:03:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "4be1caee31dcbae743ad",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGF5cl8wdTF0YkJaNkpfZ3RxcFlWYi1nZTFZdWZtVGlIX2hGZ1ZOS2xlUlNHdVNaRnFGVkZWUUc5dUh6QTduUDkzTnFlMkJrendRbnFWZ2pTeENTeGt2c1p4YkpNbll4X1pMOWdNUnlDcVVnd24xU1hNMkVLSzEyakZ6U2I4Q0dPc19UZjF4R3M?oc=5",
+      "title": "Military humanoid robot Phantom MKII fist-bumps locals on holiday walk in San Francisco - Interesting Engineering",
+      "summary": "Military humanoid robot Phantom MKII fist-bumps locals on holiday walk in San Francisco &nbsp;&nbsp; Interesting Engineering",
+      "published_at": "2027-01-02T00:22:00+00:00",
+      "collected_at": "2027-01-02T09:03:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "ce4df2af86e6f24f0180",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ25IX3NPaG1JSU1jazN0Z1k3SmZkd0V3TXc3R2RNVTIwdGw1aDUzZW1VcW5CU1djMG9TWEpwSGt4dkRJeDByU2k1ekI3UWExbnd6OFBtbUhYNVVWZUhfakEwREY1aENIZU5JcmR0WmpQaWtub0lTYnpqSC1KM2lKVXNJU0U4S2lmd1EwQkppcmZVbl96eWpfXy12UVNndw?oc=5",
+      "title": "ProjectDiscovery Says Its AI Agents Put a Stealer in Nuclei Templates - Startup Fortune",
+      "summary": "ProjectDiscovery Says Its AI Agents Put a Stealer in Nuclei Templates &nbsp;&nbsp; Startup Fortune",
+      "published_at": "2027-01-01T18:39:32+00:00",
+      "collected_at": "2027-01-02T09:03:05+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "959b7b74bdbeb4a3b79d",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTnRJd3czNXpCT3BlRk1TREUzMVA5dFoySW5TX1o4OVgwaExSVXRsWGhGaEFJU0xRRnZGSTRpdHV3NWJrbWJjNWd0bGwxbWpIR21EVXliVHlzTmtlSU5Tdk1ZZ3UzTTJvQ1NRX29kdWdLQjV5TVgxV2dJX2tlYTNoSWE0aE5xdlN2VzJoWkZOTFhJUkZLZG1wQkEzM214UHprekxBNXA1WjhiSTlGdWFfWWt4dWZGX0x3aUJ5NUVUeGFfSklZVUQxdGFJQmU?oc=5",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings? - MarketWatch",
+      "summary": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings? &nbsp;&nbsp; MarketWatch",
+      "published_at": "2027-01-01T17:45:00+00:00",
+      "collected_at": "2027-01-02T09:03:05+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "fc9c907c52dcfdd33757",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUEt2N1ZRSjQ2a2F1VzFXd3p0aHFPRGZMNzljNzlFWUpWbWJrYUtxM2tjaXh0Vno4RjZaY0pJOVBRNEVndXJZWVFtdkxKaG1uVGJqUXhvQkp6eUhuR0lLdjAzNjJGQ01mbmR0b0RYNUxWQjUxMjhrRTRER3dEcTUzWEs1eWdTUlNleGc?oc=5",
+      "title": "South Korea's SARAM-H Humanoid Robot Advances to Clinical Validation Phase - Latin Times",
+      "summary": "South Korea's SARAM-H Humanoid Robot Advances to Clinical Validation Phase &nbsp;&nbsp; Latin Times",
+      "published_at": "2027-01-01T15:53:20+00:00",
+      "collected_at": "2027-01-02T09:03:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "512371980c4d68927e9e",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVlfWVF0ZHNnNEJFeEtYNVAyYTlpenJDcmNaaURjN2Rra1JGaTFmV2VjQkZLSlI3X3A1MmdPaTZjM3JaZGwxd3Byam04eThMZ0xSWkp2WjlmeUVmYkZGaFVJZy1EZmVhRmxURUQ0OWJpVkNucEQ5UnVlRkljSlcyX3Y4SUNqdXNVRjNKdDg1OHNDSjllUnJDY2xDUXRfeVZJMFpYNTUxVjZZTnZY?oc=5",
+      "title": "Circle Test: AI Agents Scored Higher With USDC Budgets and Purchasing Tools - The Defiant",
+      "summary": "Circle Test: AI Agents Scored Higher With USDC Budgets and Purchasing Tools &nbsp;&nbsp; The Defiant",
+      "published_at": "2027-01-01T14:58:54+00:00",
+      "collected_at": "2027-01-02T09:03:05+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "8dafb6a07c8fb1f4c08c",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeGtvMDZRbEkwcW5nRFZzQWxoTnd0UlJwSmpKaXV6V1VPNU1nTG9BaWNEQllnd05KR3Y5YlBlR05JRW5SbEV5OFBvZUg4SzlRd2luMWxVT1FWTTdXd1hja1BvTkYtT0U4eTlJenBZN0hUUHBBejBjUFB2STExdF9GUGt5aUpPVFdZa1pUR1UzZV9DSDVCMHJVY3Q0THRad1RlYzJUOFhyMnh1MlZVU3hZeXpBc3F6QQ?oc=5",
+      "title": "India’s Export Journey 2026: Expanding Horizons, Strengthening Global Reach - Business News This Week",
+      "summary": "India’s Export Journey 2026: Expanding Horizons, Strengthening Global Reach &nbsp;&nbsp; Business News This Week",
+      "published_at": "2027-01-01T14:26:49+00:00",
+      "collected_at": "2027-01-02T09:03:07+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "4057825b9f65ab403700",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSy10RndBVXlVbEYzQTN4VnhWTHItMWVQVUlIUzhsd3FtZXJpWXc4YUVaY0ZTTEJvWk5mek1rUEhBRFhZUnQzZ05Ka1J2X0RnVU8xYkxUX2cwRkJRU24wRGN6eDdZTWEtZmhZTTZqdzlLY1BoYTRVLVJDdkVhbGtTYUU5VjZDQQ?oc=5",
+      "title": "25 Startups in the Top 100 B2B Apps, Graded by AI Agents - saastr.com",
+      "summary": "25 Startups in the Top 100 B2B Apps, Graded by AI Agents &nbsp;&nbsp; saastr.com",
+      "published_at": "2027-01-01T13:19:27+00:00",
+      "collected_at": "2027-01-02T09:03:05+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "d755b701a4e2cc422fdb",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV3BibzhRMXRpSVZwOVpWWGNrTkRRRW5NZ21rWEZUU3lUaFNLUjRjc2prc3g0UUpMNXp1bnZVcl9TN2pYM2t4TlpnV0xQQzJ3THZIOUdNZVJfYlp0Zm1fZ0ZxY3pPeHRkY1I1VUE0b2pFc3pzWWd0Z245ZlMzelVIZHJxQVYzR0RXV0dIXzJXb2gyTlEtakVuYndzNjNVVWhPamlPc2VHQXpSbkItdy05Z1NhN3hRYTRKQlpSTU5ISQ?oc=5",
+      "title": "Car buyers send AI agents to negotiate as software supplier develops bot-detection tools - Superpower Daily",
+      "summary": "Car buyers send AI agents to negotiate as software supplier develops bot-detection tools &nbsp;&nbsp; Superpower Daily",
+      "published_at": "2027-01-01T12:48:36+00:00",
+      "collected_at": "2027-01-02T09:03:05+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "46beb5933eaccffa97e1",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQmtPRFZWWFZnU1kwa3Z4Y2dGbHhuMGJYQVZlb1lWZFN3VDBCQnRmcjZKdkJtVVdlLUZoSlVwaEF5NU0wZmNvZUxKbEZMWlhuSXRtSFlYUlI4MjVZRm9SeXREWTAybXBYWFFTdjktMERWRHBTLXMtSVR1bW1CTUt4dg?oc=5",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates - The Hacker News",
+      "summary": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates &nbsp;&nbsp; The Hacker News",
+      "published_at": "2027-01-01T11:20:00+00:00",
+      "collected_at": "2027-01-02T09:03:05+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "2435a9bc017f3fe3bbbc",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNXliWVRGN3ZESHZsTUR2S2tBc3BJV2tDMWVKb01EYmxyVzZydEF3RG1nRUR4ZHNQUTBxWmxSOHdVZEVVWGlwbzZZWnNIbzBSdHFjU19uR1VLYmtzamtHRXV4UWc4RnphUGtyUTNuWkVOanJCbXIwRTU5b1psaEtyTzRfSWdFMVNDVTgtZUZiUQ?oc=5",
+      "title": "How Much Damage Can Your AI Agents Do? - Security Magazine",
+      "summary": "How Much Damage Can Your AI Agents Do? &nbsp;&nbsp; Security Magazine",
+      "published_at": "2027-01-01T11:00:00+00:00",
+      "collected_at": "2027-01-02T09:03:05+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "789471e200ba936db3c8",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFotVHRMOXZxLTFXOWo0MklKX296MS1vRjRBT2pGTXJGY25QMzA0LWZnTDE2ZGt4VVYtei1PRW9fRVZ3S1QxdFRHUDRvak9zSmlKVnZVaUlsU2RteW1USy12SG5jLThQeHVZVGFRTVl1bUxxZWFwZXgxUTlkVFZFRnJmbXpfN2xZei1vMS1IOTlVOVAwR3c0Vmx2SXg?oc=5",
+      "title": "Snap SVP Says Engineers Are Now Holding Standups With Their AI Agents - Business Insider",
+      "summary": "Snap SVP Says Engineers Are Now Holding Standups With Their AI Agents &nbsp;&nbsp; Business Insider",
+      "published_at": "2027-01-01T10:16:00+00:00",
+      "collected_at": "2027-01-02T09:03:05+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "86138be92b1790f9b105",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNanRpQ0tnSVZYU1lPMFMwMUo4ZUhJTGxGaFc0VGNCZFBpZXRFM0JyeW9nd3RhZ0QtX1VsOXhhTjZ0c25BRExiMkU0TllZdTZJRHBGdTFLS1lwRWhYVHlmejBOdnptejVyVUlsbUpOeExXT0h1RkdsY2VKaEhmTG9YTWxNSkZBNm5mUTh4MTFqZGQ?oc=5",
+      "title": "Video: Galbot’s humanoid robot learns breakdance moves by watching human dancer perform - Interesting Engineering",
+      "summary": "Video: Galbot’s humanoid robot learns breakdance moves by watching human dancer perform &nbsp;&nbsp; Interesting Engineering",
+      "published_at": "2027-01-01T10:00:00+00:00",
+      "collected_at": "2027-01-02T09:03:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
     {
       "id": "004ccd9e0f6732aea118",
       "source_id": "google-news-crossborder",
@@ -9658,6 +10001,26 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "5541b5bebfdd571eb1c9",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa2VrZEFmRXVyOWxxVmduZmhId1cyTkJSM0x1emJVWk9nX2J6MDdJczJTY1JZM1lCdHQ5VUkwaDJGTVRpNXhYdEEtbDNza1RjM3lmQnFUOEJycjZkc1dVaks2TXpmTWJGTFJ1VUlpeG52ZVZmdm8xeE9mSXdlelpFTVVNcjcxeGlEcTZOOGprRElCOC1nSGdycA?oc=5",
+      "title": "From robo-hands to AI drones: 2026 was the year of the future - DW.com",
+      "summary": "From robo-hands to AI drones: 2026 was the year of the future &nbsp;&nbsp; DW.com",
+      "published_at": "2027-01-01T02:40:24+00:00",
+      "collected_at": "2027-01-02T09:03:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "b16dc2e6ed9714000ff7",
       "source_id": "google-news-crossborder",
       "source_name": "Google News RSS — cross-border trade and export services",
@@ -9699,6 +10062,26 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "58b756708373aa53ca6f",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaE5USnFJOEY3QndSZmsxMlVrTU9KNWdDeldfSXF2bDNESENyaUNNN2oyR3psMFgzLU1UVGNzallJX0pSa1RLMngxNzlXRk94WElDUnp3cmJESzN3MVVBdkJLek13NXRIS0VNNElnVkw1MUF4VjNzdzJ0ck5UNmJPTXZMQnpLbzVWS1lkVjNUNEYtZnpQSXc?oc=5",
+      "title": "TSLA: Tesla Unveils Optimus Gen 3 Humanoid Robot Demo - GuruFocus",
+      "summary": "TSLA: Tesla Unveils Optimus Gen 3 Humanoid Robot Demo &nbsp;&nbsp; GuruFocus",
+      "published_at": "2027-01-01T02:04:06+00:00",
+      "collected_at": "2027-01-02T09:03:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "86e4aa1c7483dcfa1764",
       "source_id": "google-news-ai-enterprise",
       "source_name": "Google News RSS — enterprise AI adoption",
@@ -9713,6 +10096,46 @@
       "topic_tags": [
         "ai",
         "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "1f413d0faa2b3bc18893",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS245WkZEMUFaRV9DN1NBVnRKY2tFeUp1c095R2V5N1pyWGwxdi1aaDI0TjJsSjJRa2EzRnRYejBDS2VmcHBzQXI0QVVoejhUemhjZ3lfUGp6eUZUQ3JCaEVFRUxBQ2ItV29vN3MzdmdnUmhIRWlUM09acFNwTF91LS0xekhCcnVTOUVqU1A2bjRTb2VrTV82UjVsZEFUYlJXYjVSSlpB?oc=5",
+      "title": "XPeng expects humanoid robot business to outpace car profits within four years - Asaase Radio",
+      "summary": "XPeng expects humanoid robot business to outpace car profits within four years &nbsp;&nbsp; Asaase Radio",
+      "published_at": "2027-01-01T00:29:42+00:00",
+      "collected_at": "2027-01-02T09:03:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "311bce25daf6602fc690",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnQ1pGd0JPenQ4SHhPMHRMYThQczZOcjZpVnNvbklsRjBrc09uZVk3VkhQblFZdXZWeG9FMlF2UjFjUThDVmk1djdjd1J6LXViZkhWZ3AtdXA3UXZSTldWOHRqb1ZvRG9mU2c?oc=5",
+      "title": "Technical Analysis of MIRAE ASSET TIGER KOREA HUMANOID ROBOT INDUSTRY ETF Units (KRX:0148J0) - TradingView",
+      "summary": "Technical Analysis of MIRAE ASSET TIGER KOREA HUMANOID ROBOT INDUSTRY ETF Units (KRX:0148J0) &nbsp;&nbsp; TradingView",
+      "published_at": "2027-01-01T00:15:16+00:00",
+      "collected_at": "2027-01-02T09:03:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -9769,6 +10192,26 @@
       "summary": "WhatPopped Launches Outlier Video Finder for Creators and AI Agents on YouTube, TikTok and Instagram &nbsp;&nbsp; The Courier-Journal",
       "published_at": "2026-12-31T23:42:03+00:00",
       "collected_at": "2027-01-01T09:41:56+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "72cd7a09c1cd61f54f7e",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeFVQSUZyOXBPbENDajUxd0Q0X2UtT2tYTmFoZFFteUYwSFBYTzl5anhCc0NHUnlkWTlfVDlKTTRpRzVzbHo4SDRMS2hSUTVFam1NMUZOY0ppbDA1b0xaTnljTFRsZm0zT3N4WExUMWlQYjZ5dWFTRU1FMFlqblBxV2F0S1dJRERqenBfNUEwbXRhaTZrNE9HY3pORHZLTE5Hdk52WVdZeHNDc0d1NldDdlNMRTdQRzd6LVBHQ01HNlZ2SFd4ZnNzR2pmaHA4aW9aamo3UVNyLTBhV0dtOVhtU0pzSDRYZnAwXzU3Rl9B?oc=5",
+      "title": "WhatPopped Launches Outlier Video Finder for Creators and AI Agents on YouTube, TikTok and Instagram - Akron Beacon Journal",
+      "summary": "WhatPopped Launches Outlier Video Finder for Creators and AI Agents on YouTube, TikTok and Instagram &nbsp;&nbsp; Akron Beacon Journal",
+      "published_at": "2026-12-31T23:40:02+00:00",
+      "collected_at": "2027-01-02T09:03:05+00:00",
       "region": "global",
       "topic_tags": [
         "ai",
@@ -9873,6 +10316,26 @@
       "topic_tags": [
         "robotics",
         "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "07f36b3c06f70bf5d591",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNFdKZXdWRU5EOTJmdlFjRHAtOUpYYnFVM0ZjNjZ6VE8wa2JtV1lMbzA3b3JxV0JKOTRmOG9DVVpjNGRuOXNmQWRZaHFhdWloS3UtZXZhbG5YelR5VE84al9DeHNCWmhBSzhzb0w4ZU96WlFubng4NF9WVHl6bE5CclBKMDhhR1NrWHBkb2Fycm9ZcVVFSDZrRXliUlFuRXM2cW5yWDlMYUVFbDlRaGxMY2930gGyAUFVX3lxTE00V0pld1ZFTkQ5MmZ2UWNEcC05SlhicVUzRmM2NnpUTzBrYm1XWUxvMDdvcnFXQko5NGY4b0NVWmM0ZG45c2ZBZFlocWF1aWhLdS1ldmFsblh6VHlUTzhqX0N4c0JaaEFLOHNvTDhlT3paUW5ueDg0X1ZUeXpsTkJyUEowOGFHU2tYcGRvYXJyb1lxVUVINmtFeWJSUW5FczZxbnJYOUxhRUVsOVFobExjb3c?oc=5",
+      "title": "Guest Essay: Newton students need permission to use AI. AI agents should need it, too - The Newton Beacon",
+      "summary": "Guest Essay: Newton students need permission to use AI. AI agents should need it, too &nbsp;&nbsp; The Newton Beacon",
+      "published_at": "2026-12-31T20:54:21+00:00",
+      "collected_at": "2027-01-02T09:03:05+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -10059,6 +10522,26 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "7e1862b19110de011616",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdW5fRXlTV3EzeUdIcm1iSU8xTWdRekV0al82cDFtTUlLOGRxRWdib1BsbzJqejNYZ3ZpNnJYNk5lcUgxQTlLdHZXb0R4cl9tNHpGcllRNVF2dzRMTzFzeE9UenVXQWNnR0dXUjlVM2FndmxvQlc4aTZFbmRrWkZVRHVSbTZhWDBYLUxhS0VFWlA1dnJ3VVJfZg?oc=5",
+      "title": "7 Actions To Take Before Handing Over More Control To AI Agents - RamaOnHealthcare",
+      "summary": "7 Actions To Take Before Handing Over More Control To AI Agents &nbsp;&nbsp; RamaOnHealthcare",
+      "published_at": "2026-12-31T13:51:16+00:00",
+      "collected_at": "2027-01-02T09:03:05+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "7ef599ef53cbad835f13",
       "source_id": "google-news-ai-enterprise",
       "source_name": "Google News RSS — enterprise AI adoption",
@@ -10089,6 +10572,26 @@
       "summary": "Why AI agents need real-time data &nbsp;&nbsp; The Next Web",
       "published_at": "2026-12-31T12:25:47+00:00",
       "collected_at": "2027-01-01T09:41:56+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "d5678be52dd982b7018d",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNkZOc0xXWG9WUWx5cVFpa1Y1MHlxTmsweF9CLXBIWjNTcEU1Snd5cmd2bHZldzlHc29CcGU5SFFsc3BGVVFlci02eEpvbFFIU1dPVXZVczZDeXZhSU9fVUpzbG5EelAyWlZFSW1JLWtEQ1lESUdyNHpDTnZzUDExTEJLTkw1cWwwM1p3OVJyS2pUV1FiaThsWEJsOGF3NUk5?oc=5",
+      "title": "My Phone Wish for 2027: An Off Switch for AI Agents - Tech Advisor",
+      "summary": "My Phone Wish for 2027: An Off Switch for AI Agents &nbsp;&nbsp; Tech Advisor",
+      "published_at": "2026-12-31T11:02:50+00:00",
+      "collected_at": "2027-01-02T09:03:05+00:00",
       "region": "global",
       "topic_tags": [
         "ai",
@@ -10159,6 +10662,46 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "d41f5bedf2b3742ccd20",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWE5EM3V6SDNYckUwSEhYaVEtbVRWZHNlZmFkc2hEMTJnNTZ2MG9GWWhId01GenlYSlM1LXN1Z0gyY2xoWmxXV05yV2dETTJsWGppbnFrNmtRVDNmM0FQbTZBemoxY2JRVXJVYVQ0QzBkWnYyMWhidGdEUkliRVZjUUVlUmtHODJINDRLVUU0VXV5cVdENV9ydG5UcUR1Q0wzallDbFpCcU5oRDlL?oc=5",
+      "title": "AI Agents, Cybersecurity, Robots, and Biotechnology: 5 Promising Stocks for 2027 - Oninvest",
+      "summary": "AI Agents, Cybersecurity, Robots, and Biotechnology: 5 Promising Stocks for 2027 &nbsp;&nbsp; Oninvest",
+      "published_at": "2026-12-31T08:55:22+00:00",
+      "collected_at": "2027-01-02T09:03:05+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "b608c3e38bfb264b21f2",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSVN0UHJGUGJPNC1OM2RRV3llNURJalAyM1VKVUIzWmZGZVBFclExT25yUWEyUWR2bEltU2M2N2NITTVpUkNvUjJBSXdJWVFyMkZ3VGV5Umo0LWJTRWl6YmdQQU04MkpvXzFUOVlwSzZoU2JRdWJzSVU0YlJhR0dfN210dXljV2QtOG1kSW1qUE10dU5RVVBQendmWTlYTlVtWTJmMg?oc=5",
+      "title": "AI agents, cybersecurity, robots, and biotech: 5 promising stocks for 2027 - Oninvest",
+      "summary": "AI agents, cybersecurity, robots, and biotech: 5 promising stocks for 2027 &nbsp;&nbsp; Oninvest",
+      "published_at": "2026-12-31T08:55:22+00:00",
+      "collected_at": "2027-01-02T09:03:05+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "75d17f5b3381111eae7d",
       "source_id": "google-news-ai-enterprise",
       "source_name": "Google News RSS — enterprise AI adoption",
@@ -10173,6 +10716,27 @@
       "topic_tags": [
         "ai",
         "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "5c2d677cfe638d1b400c",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNnBFdmt3cXJnTWVsNVRnV3VXNW92RUk5TXZ3VVV6bWc2dlg1dTNzck5TVWVncGFCV3hDNFFuR01xS0FZMVU2YkhLLWZ0QTA0dGFVeVBCODZxVi1tQTF0ZWpRWEg4VGtUb2lYNG9RaEtrMTFrR1hDdWI1VE9wTXFHa000ZzkzRXFNUDZORWpLTHFoXzl1LWlWUA?oc=5",
+      "title": "Zarqa Free Zone, \"a key trade, investment pillar\" - وكالة الانباء الاردنية",
+      "summary": "Zarqa Free Zone, \"a key trade, investment pillar\" &nbsp;&nbsp; وكالة الانباء الاردنية",
+      "published_at": "2026-12-31T06:40:33+00:00",
+      "collected_at": "2027-01-02T09:03:07+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -10230,6 +10794,26 @@
       "summary": "Galaxy Corporation to debut humanoid robot girl group at CES &nbsp;&nbsp; 매일경제",
       "published_at": "2026-12-31T05:48:58+00:00",
       "collected_at": "2026-12-31T09:20:07+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "eccc7818a01fe00bd318",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa1R4X3pKSWxtd0tUN1pDbnp0c2FUcF9xM2YzSjFzRTJOalF6RkxpUzRodGNPLWIyWVFKRFJyVmVIMGZaQzZjcFlKWU1ZRHI0X2RoRFFkbUY4YUxqUXpFNWZPWmZjaGJWcGlJeXFvWGFDNmdGMGQyQW9Zbm9kQ0pBYkZZRlc2YVozNWZhS0ZDSFpIbms?oc=5",
+      "title": "Tesla vs China in the final frontier in the humanoid robots race - Teslarati",
+      "summary": "Tesla vs China in the final frontier in the humanoid robots race &nbsp;&nbsp; Teslarati",
+      "published_at": "2026-12-31T05:34:34+00:00",
+      "collected_at": "2027-01-02T09:03:06+00:00",
       "region": "global",
       "topic_tags": [
         "robotics",
@@ -19623,6 +20207,26 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "6c5e0633a303f2bc0602",
+      "source_id": "google-news-robotics",
+      "source_name": "Google News RSS — industrial robotics and humanoid robots",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22industrial+robotics%22+OR+%22humanoid+robot%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XODFXeUpyTDVqXzA4blYtb2lxUENnYk40QnNzbWo0dU4tYjJDdktrTFZGSWRYb010UEtzc2FhdTI3cS1ZSWx0UlZ6RTdMQVlxcUFMckptZ0tRd3VSQ1Qyb9IBXEFVX3lxTE9FZnZDTmNsaGpHeDZ6SXI3UDRsb1pOc0FjQ3NWTjhtdWpsdmxzUjBBS3VyTlNWWldZU1NraGdBRFpGQjlSSGU1cVBqcE03bXE5UjZRME1NWFgtX0c4?oc=5",
+      "title": "Humanoid robot takes on first operating room duty in China - Modern Ghana",
+      "summary": "Humanoid robot takes on first operating room duty in China &nbsp;&nbsp; Modern Ghana",
+      "published_at": "2026-12-31T02:00:00+00:00",
+      "collected_at": "2027-01-02T09:03:06+00:00",
+      "region": "global",
+      "topic_tags": [
+        "robotics",
+        "manufacturing"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "ed88d7869e1622ee1fb5",
       "source_id": "google-news-ai-enterprise",
       "source_name": "Google News RSS — enterprise AI adoption",
@@ -19863,6 +20467,26 @@
       "verification_status": "not_reviewed"
     },
     {
+      "id": "f882553d23a9c5277608",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQlgzY0huNkZHcWgtNXhvODJuYk1FeXF2d3EtcUUxRFFhU2lOWi1PUkpoSC1KX2daaGhDSXJsS3p2MWdEQVRrazZtaWFGcUFqbWNjdjBFSEltaW9KUVhDMWJCRzIwa3ItbkVvbjZGQ2x5RndtUTkyLWVfU1R4QlRZU1hFcWxwX2RCeTBBMjYwbV9kY2x5N0pZM0Z5RnZDdE5TTTZveldNXzBrWm5ubTBQWkJWdW5KUQ?oc=5",
+      "title": "AI Agents To Solve Program Discovery Issues - And Then Some? 12/01/2026 - MediaPost",
+      "summary": "AI Agents To Solve Program Discovery Issues - And Then Some? 12/01/2026 &nbsp;&nbsp; MediaPost",
+      "published_at": "2026-12-30T20:08:05+00:00",
+      "collected_at": "2027-01-02T09:03:05+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
       "id": "c7373a23686d796ebee7",
       "source_id": "google-news-ai-enterprise",
       "source_name": "Google News RSS — enterprise AI adoption",
@@ -19917,6 +20541,27 @@
       "topic_tags": [
         "ai",
         "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "2efefb3de0c1dfcb7408",
+      "source_id": "google-news-crossborder",
+      "source_name": "Google News RSS — cross-border trade and export services",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22cross-border+e-commerce%22+OR+export+compliance+OR+trade+logistics+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40OUEwV2Z3WlVoYmRyTjJhMlB6VVZuQkxSYnpXaEpWbUtJX2Q3V3plbm83dW1DY0gxUVg2c3BJTlZYRzlGdldSanBoNGFBNkNxcG1McFZXXzE4N1A0cndZSWt4ai0xbFprSDdDUTBoMXpMZw?oc=5",
+      "title": "FEATURE: 10 Ways Ayeni's NEPC Is Building Nigeria’s Export Economy, by Kabir Abdulsalam - Economic Confidential",
+      "summary": "FEATURE: 10 Ways Ayeni's NEPC Is Building Nigeria’s Export Economy, by Kabir Abdulsalam &nbsp;&nbsp; Economic Confidential",
+      "published_at": "2026-12-30T17:50:43+00:00",
+      "collected_at": "2027-01-02T09:03:07+00:00",
+      "region": "global",
+      "topic_tags": [
+        "crossborder",
+        "trade",
+        "compliance"
       ],
       "reliability_tier": "secondary_media",
       "evidence_class": "lead_unverified",
@@ -20033,6 +20678,26 @@
       "summary": "Anthropic's $2 Trillion Valuation Faces a New Test as AI Agents Go to Work &nbsp;&nbsp; NewsBreak: Local News & Alerts",
       "published_at": "2026-12-30T16:14:24+00:00",
       "collected_at": "2027-01-01T09:41:56+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "ce12bcf30b1ff972977e",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ3hBSUJMZjZYR1V3TURqYThLWl9ma0M1U1VlUG9CUXBMLVJIWjRqOWw1Y3N0MldfSGE4aTZJa09ZX1R0NV8wR2hYZVQycmkxaHYxVzNDT2hWalZuYV9YV2xibTlVdWpzVlNaYkNBQ3RSN1MwUUVJVUlrd1JhbmZSY1V5Rmowb3lrRWZTY1A5eGNyWFNKVXpCbXRpRGN0cUVydk5QYk1saUl6amd2bHpyYWNVQjMyQ1B4QUhTYWcxSGxWRFNTQzZfSGRWc28tUFJOcmlj?oc=5",
+      "title": "Abilytics Unveils Throughline, a Governance Framework for Enterprise AI Agents - The Courier-Journal",
+      "summary": "Abilytics Unveils Throughline, a Governance Framework for Enterprise AI Agents &nbsp;&nbsp; The Courier-Journal",
+      "published_at": "2026-12-30T15:57:05+00:00",
+      "collected_at": "2027-01-02T09:03:05+00:00",
       "region": "global",
       "topic_tags": [
         "ai",
@@ -20654,6 +21319,26 @@
       "summary": "AI Agents for Business: MeetYu Mind Agents Do the Work Across 56 Apps While People Make the Decisions &nbsp;&nbsp; Oshkosh Northwestern",
       "published_at": "2026-12-30T06:07:07+00:00",
       "collected_at": "2027-01-01T09:41:56+00:00",
+      "region": "global",
+      "topic_tags": [
+        "ai",
+        "enterprise"
+      ],
+      "reliability_tier": "secondary_media",
+      "evidence_class": "lead_unverified",
+      "verification_status": "not_reviewed"
+    },
+    {
+      "id": "47dc246eb10e8e5e2585",
+      "source_id": "google-news-ai-enterprise",
+      "source_name": "Google News RSS — enterprise AI adoption",
+      "source_type": "rss",
+      "source_url": "https://news.google.com/rss/search?q=%22enterprise+AI%22+OR+%22AI+agents%22+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ2pOendidTlUdGFDYUgyMUZuT19NcmNsYmdBRFZkSnJ4VHY0eEFKZFcySllXY3JVZVpLRTBjQUdMQUxKWUZUV25ucFRrYjN4c3NkY1c4bms4aEhENnBuNGtFUDVBYXp3T1lzTjlnREt2dnhrSktYT0ZseTNfa29oYklsejNVVUljTzlpZFM3dXZ4c0Nn?oc=5",
+      "title": "South Korea’s FSC Plans Phased Sandbox Trials for Financial AI Agents - Unite.AI",
+      "summary": "South Korea’s FSC Plans Phased Sandbox Trials for Financial AI Agents &nbsp;&nbsp; Unite.AI",
+      "published_at": "2026-12-30T05:57:04+00:00",
+      "collected_at": "2027-01-02T09:03:05+00:00",
       "region": "global",
       "topic_tags": [
         "ai",
@@ -24385,720 +25070,6 @@
       "url": "https://arxiv.org/abs/2612.46770",
       "title": "Large language models reflect clinical relatedness and social stigma, not patient-perceived illness control",
       "summary": "arXiv:2612.46770v1 Announce Type: cross Abstract: Medical sociology distinguishes clinical pathology (disease), social judgment (sickness), and first-person experience (illness). Large language models (LLMs) can be prompted for these perspectives, yet whether role prompting captures social stigma or patient experience remains unclear. Ten LLMs chose which of two conditions was closer to a reference condition, with five text encoders as unprompted embedding baselines. Choices were compared with clinical relatedness, stigma (44 conditions), and patient Brief Illness Perception Questionnaire scores (47 conditions). For stigma and patient perceptions, LLM choices under clinician, public, and patient prompts were mapped into similarity spaces. Follow-up analyses added single-dimension prompts and direct ratings. Against 50% chance, LLM agreement was 73.4% to 76.8% for clinical relatedness, 60.9% to 73.0% for stigma (public prompt), and 52.6% to 57.0% for patient perceptions (patient prompt). Encoders showed a similar gradient (down to 52.5% to 55.8%), and every patient-perception 95% confidence interval included 50%. Public prompts raised stigma alignment over clinician prompts in half the LLMs ($R^2$ 0.608 to 0.683) and separated remitted from active states in most ($p < 0.05$). No patient prompt predicted personal or treatment control (single-dimension agreement 49.7% to 50.8%). Direct ratings tracked expected duration ($\\rho$ 0.723 to 0.756) and symptom identity (0.605 to 0.671), whereas personal and treatment control correlations adjusted for consequences, symptoms, and duration were non-significant (0.098 to 0.219). Public prompts can steer LLMs toward societal stigma, whereas patient prompts do not capture how much control patients report. Patient role prompts should n",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "d203e4dfd74e736a0d2a",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.46774",
-      "title": "Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations",
-      "summary": "arXiv:2612.46774v1 Announce Type: cross Abstract: Self-training from verifiable outcome rewards has substantially improved the reasoning capabilities of large language models, yet directly applying this paradigm to recursive self-improvement (RSI) of generalist Vision-Language-Action (VLA) policies often induces performance degradation and skill forgetting. We trace this collapse to two coupled mechanisms: binary outcomes confound valid prefixes with post-divergence errors, driving prefix erosion under clipped outcome-broadcast RL; meanwhile, self-collected wins skew toward easy tasks and bend shared velocity fields inside a single Action Expert. We propose SOLVER, a scale-free framework updating a single Action-Expert LoRA from binary outcomes without test-time overhead by uniting divergence splitting with a proprioceptive gripper guard, competence-gated velocity anchoring under a Flow-ODE Gr\\\"onwall bound, and multi-anchor polar-cone dual-QP consolidation. Across diverse VLA scales, manipulation suites, and zero-shot counterfactual transfer, SOLVER sustains monotonic recursive gains while curbing forgetting and compact-model collapse.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "e94494b71751ad64e40f",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.46803",
-      "title": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting",
-      "summary": "arXiv:2612.46803v1 Announce Type: cross Abstract: Recent robot agents react quickly once a person has spoken, but when the person speaks, and whether they speak at all, is taken as given. We let the robot change both with one sentence, because people can only object to a step that they know about. DuoRUA is a full-duplex robot-use agent that says its next step as soon as it is known, hears the answer while it talks and moves, and changes only the step that the answer refers to. Its mouth, ear and hand share one clock and one agenda of steps written by a vision-language model, in which every step has its own version and point of no return. We test it in simulation, with synthetic voices, simulated people and, in most tests, known object positions. After a wrong first choice, the sentence raises on-time success from 44.0% to 67.8%, about as much as a perfect ear does, because people speak up more often and earlier. Using the answer takes full duplex: when people talk over the robot, closing its microphone while it speaks costs 46.1 points, and a robot that listens only between steps never takes back a choice that it is already carrying out. The same layer makes Fast-RUA, an agent that drives the arm with its own code, interruptible: 44 of 120 changed requests end on time instead of 1. The announcement itself adds nothing there, because this agent stands still for over half of the time and people can object anyway. The early sentence pays when time is short, and faster agents will leave less of it.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "d86101baa040f788d6a4",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.46804",
-      "title": "Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective",
-      "summary": "arXiv:2612.46804v1 Announce Type: cross Abstract: Test-time scaling has been widely used to improve reasoning in large language models (LLMs) and multimodal LLMs. Existing studies mostly focus on scaling paradigms, whereas the effect of scaling configurations remains underexplored. In this paper, we systematically investigate majority voting scaling across 20 models, 5 prompting strategies, and 6 sampling parameter settings on 9 text-only benchmarks and 4 multimodal tasks. Our experiments reveal two counterintuitive phenomena: (1) configurations favored at small sample budgets can become suboptimal at larger budgets, and (2) under a fixed configuration, voting accuracy can exhibit non-monotonic or declining trends as the number of samples increases. We characterize these phenomena as Majority Voting Scaling Dynamics and develop a unified probabilistic framework to explain them. By modeling voting through the configuration-induced answer distribution, we show how its modal structure determines the asymptotic ceiling and long-run scaling behavior. We further derive exact exponential convergence rates and prove that uniformly distributing probability mass among erroneous answers maximizes voting accuracy at every sample budget. These results explain why early leaders can be overtaken and how questions converging at different speeds produce the non-monotonic majority voting accuracy curve on the full dataset. Furthermore, we propose Dirichlet-Inferred Prediction (DirIP) to forecast voting performance at scale from a small pilot run. DirIP estimates the underlying answer distribution using a conjugate Dirichlet prior and evaluates voting accuracy via multinomial Monte Carlo simulation with exact tie averaging. Our method reduces the overall mean absolute error from 0.713 to ",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "673ac76acbefd8a8c0c7",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.46805",
-      "title": "Discovering explicit mechanics formulations with agentic AI",
-      "summary": "arXiv:2612.46805v1 Announce Type: cross Abstract: Discovering explicit formulations in mechanics requires determining which physical mechanisms govern a response and how to represent their interactions mathematically. This work investigates whether artificial intelligence (AI) agents can undertake these scientific tasks across eight diverse mechanics problems through a common process of inquiry. Drawing on established domain knowledge and high-fidelity numerical evidence, the agents autonomously conduct controlled numerical experiments to diagnose omitted mechanisms, derive distinct mathematical formulations ranging from analytical relations to coupled boundary-value problems and state-evolution laws, and delineate their limits of validity. The resulting explicit formulations substantially outperform classical approximations, rival or surpass recent specialized methods and approach or match the accuracy of simulation-based methods across multiple regimes. These findings suggest that the process of model discovery itself can generalize across diverse physical regimes, revealing the potential of agentic AI to transform computational science from solving prescribed problems to constructing reusable scientific knowledge.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "45930888c8c2fae7c9c7",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.46806",
-      "title": "Tropical Cyclone Recurving Detection Using Deep Learning",
-      "summary": "arXiv:2612.46806v1 Announce Type: cross Abstract: This study investigates a deep learning-based temporal anomaly detection framework for identifying tropical cyclone recurving events from cyclone-centred infrared satellite imagery. A shared ImageNet-pretrained ResNet50 backbone extracts features from image pairs separated by three hours. The extracted features are concatenated, projected into a 2048-dimensional embedding space and $L_2$-normalized. Feature adaptation combines a compactness objective with an Elastic Weight Consolidation (EWC)-inspired regularizer to learn a normal-reference representation. Anomaly scores are then computed using the mean Euclidean distance to the two nearest reference embeddings. The framework is evaluated on twelve tropical cyclones, with four used for normal-reference training and eight for testing. For each test sequence, the maximum anomaly score is selected as a candidate temporal anchor and compared with the available reference recurving annotations. Exact temporal alignment is obtained for four cyclones, while seven exhibit a discrepancy of no more than three hours. These results indicate the potential of satellite-based temporal anomaly analysis using deep learning for retrospective recurving localization.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "e70362b875344d248ec1",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.46814",
-      "title": "Synapo: Contrastive Character Learning for Image-Based Phylogenetic Inference",
-      "summary": "arXiv:2612.46814v1 Announce Type: cross Abstract: Inferring evolutionary relationships from photographs requires more than visual similarity. Visual foundation models provide rich continuous features, but these representations are not explicitly trained to distinguish candidate tree topologies. Meanwhile, established maximum-likelihood tools infer evolutionary relationships from character states, requiring a suitable representation to connect continuous visual features to their discrete-state models. We introduce Synapo, a phylogenetic Boltzmann machine that learns discrete visual features, called characters, with soft state assignments. To learn characters that distinguish tree structures, we design a topology-contrastive loss that compares candidate-tree likelihoods and favors the relationships specified by training reference trees. Experiments on synthetic and real-world benchmarks show improvements over strong image-based baselines, with ablations and feature analyses examining the role of each design choice.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "4b94447b9c8a2ca0a77a",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.46833",
-      "title": "Political Cycles in AI Safety Research",
-      "summary": "arXiv:2612.46833v1 Announce Type: cross Abstract: Artificial intelligence (AI) safety is a global public good, and developers may fail to internalize negative AI safety externalities on third parties, leading to inefficiently low levels of AI safety research. This implies a role for state intervention; yet public support exposes AI safety research to political cycles. Administrations may give priority to dominance in an AI \"arms race\" over public safety. The current contribution studies how such political cycles affect AI safety research. In particular, we exploit a U.S. policy change in January 2025 as a natural experiment. We draw on a newly assembled corpus of 371,877 research papers on AI (from arXiv preprints) and trace the relative intensity of AI safety research in institutions with more versus less federal research funding, before and after the reform. While the number of safety papers continued to grow in every group we track, from 2025 on, the safety share fell by 0.86 percentage points more for papers at the 75th than at the 25th percentile of National Science Foundation (NSF) exposure, corresponding to about 6% of the pre-period mean. Moreover, the U.S. safety research share dropped by 3.0 percentage points relative to the U.K., amounting to about a fifth of the pre-period mean. Relative to Chinese universities, whose safety share kept rising, it dropped by 1.3 percentage points. We conduct an extensive analysis of the mechanisms and transmission channels. The results are consistent with researchers responding quickly and significantly to sudden changes in science policy.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "0501f76b2753ca90bcf9",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.46852",
-      "title": "Does Difficulty Survive Rewording? Formulation Sensitivity of LLM Difficulty Representations",
-      "summary": "arXiv:2612.46852v1 Announce Type: cross Abstract: Large language models (LLMs) have been shown to encode information about the difficulty of the problems they process. However, it remains unclear whether these representations capture the difficulty of the underlying problem or are sensitive to how that problem is formulated. In this work, we investigate the robustness of difficulty representations in LLMs under meaning-preserving paraphrases. Using 3,975 mathematical questions from the AMC subset of the Easy2Hard benchmark, we generate ten paraphrases per problem and train linear probes on layer-wise representations from eight instruction-tuned LLMs to predict ground-truth difficulty. We evaluate probe generalization across original and paraphrased formulations of the same problems. Our results show that difficulty remains decodable across formulations but is not formulation-invariant, despite the underlying problem remaining unchanged. We further investigate this sensitivity through semantic and lexical similarity, accuracy, and controlled benchmark exposure through fine-tuning. These findings imply that difficulty estimates derived from canonical benchmark wording may not carry over to differently worded requests, so difficulty-aware evaluation should be tested across formulations.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "fdc6b97e3339b6ded777",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.46860",
-      "title": "How Much of the Night Do You Need? Task-Specific Temporal Budgeting for Polysomnography Prediction with Foundation Models",
-      "summary": "arXiv:2612.46860v1 Announce Type: cross Abstract: Overnight polysomnography (PSG) captures physiological dynamics from micro-events of seconds to sleep architecture spanning hours, yet how much temporal context deep-learning predictions require, and how this varies across different tasks, remains unclear, with consequences for performance and computational cost. We study this systematically across seven clinical and demographic tasks in ~16,000 subjects from four National Sleep Research Resource cohorts, using a pretrained SleepFM encoder with three sequence heads (bidirectional LSTM, Transformer, mean pooling) at six context lengths (30 s to 240 min). Our results distinguish context-sensitive tasks, which demand longer temporal context, from those whose performance can be recovered using short contexts and inference-time aggregation, without extended modeling. Performance follows power-law scaling, letting expensive long-context accuracy be predicted from inexpensive short-context models with high fidelity, and clarifying when longer context justifies its cost.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "55801e828affdafefbea",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.46902",
-      "title": "Emergence of Consciousness Traits in a SLM",
-      "summary": "arXiv:2612.46902v1 Announce Type: cross Abstract: A small language model developed narrow forms of four traits of consciousness simply by learning to predict a simulated world, without ever being taught or rewarded for them. The four traits are access (using a fact from earlier), self-modelling (forecasting what its own actions change), metacognition (being less sure when things may have changed unseen, and choosing when to check) and integration (combining separate facts). We tested each trait only as an ability and claim nothing about subjective experience. First, we trained the model from scratch on web text filtered to remove anything that could teach it to imitate consciousness or its traits, such as fiction, dialogue, and writing about selves and feelings. Next, we trained it to forecast events and choose actions in a simulated environment. Nothing in this training described or rewarded a trait. The only reward was for accurate forecasts. Across five separate training runs, narrow forms of all four traits appeared every time. On tests of access, for example, the model passed 75%, compared with 9% for a forecaster that ignores the earlier fact. For metacognition, the model learned to check more often when checking could help, but it also checked somewhat more when it could not. Integration was the weakest of the four. Our main contribution is a logical account of what an environment must contain before each trait can improve forecasts, and of how each trait then develops.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "31466b25afb57ffd6e06",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.46914",
-      "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
-      "summary": "arXiv:2612.46914v1 Announce Type: cross Abstract: Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent's downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: every output component may be supported by a real retrieved fragment, yet the composed event does not correspond to any single event within one tenant boundary. The problem is compositional: fragment-level authorization and provenance do not imply event-level correctness. We present MnemBound, a controlled boundary-integrity benchmark for multi-tenant agent memory. Across 14,400 responses from two open-weights instruction-tuned models, boundary-preserving retrieval produces 0 of 2,400 boundary-invalid recalls, while cross-boundary retrieval produces 2,378 of 2,400 boundary-invalid recalls (99.1%). This is a failure rate conditional on exposure: it measures what the agent does once evidence from several tenants reaches its context, not how often deployed systems put it there. Neither cautious prompting nor per-tenant block rendering materially reduces the failure. We further show that opaque fragment provenance is insufficient for post-hoc verification: reliable verification requires a trusted signal of whether the supplying fragments share a boundary, which a store can provide without revealing tenant identity.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "9ae679af27505f4f5b63",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.46933",
-      "title": "Neural Network Programming Across Architectures and Modalities",
-      "summary": "arXiv:2612.46933v1 Announce Type: cross Abstract: A trained neural network contains many high-level functions that are difficult for humans to implement through conventional programming. A general mechanism for people to understand, extract, and invoke these functions directly has long been lacking. We propose a method for programming neural networks that uses techniques including unsupervised concept discovery and unpaired semantic alignment to help people understand a network's internal computations, construct new programs, and extend what the network can do. In robotics, a model trained only on individual skills used this method to perform two composite tasks unseen during training with a 94% success rate and no parameter updates. We discovered and invoked high-level functions within a world model, including one that determines whether a gripper is holding an object. When scenes changed, we used auxiliary visual observations to modify internal propositions, raising task success on LIBERO-Plus from 45.69% to 77.32%. In physical dynamics, simply combining a high-level function with binary search gave the model a new ability to compute the minimum force required to tip an object over. We also obtained promising results in audio, financial time series, and other domains. Building on these findings, we implemented NFunc, a neural network programming system that provides a common programming interface and runtime for describing, encapsulating, invoking, and composing neural functions. People can independently extract, invoke, and combine high-level functions within neural networks to give them capabilities beyond their training objectives. This opens a line of research into how AI capabilities can grow beyond increases in model scale.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "de7968419f1a46ed4f66",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.46940",
-      "title": "InStep: Inline Non-intrusive Step Token for Error Prediction",
-      "summary": "arXiv:2612.46940v1 Announce Type: cross Abstract: One wrong step can spoil a whole reasoning trace. Checking steps generally requires running a second model, a process reward model (PRM), over the finished trace. The hidden states of the model writing the trace carry signs of whether a step is correct, but they are made to predict the next token, not to judge the step. We present InStep (Inline Non-intrusive Step Token for Error Prediction), a lightweight probe that has the frozen model judge each step as soon as it is written. It adds two trained tokens per step, one that marks where the step starts and one from which the verdict is read, with 0.31M trained parameters. On the ReProbe benchmark, InStep beats every other probe and PRM on average, with 0.652 PR-AUC against 0.604 for ReProbe, which has 26 times more parameters. Up to the first error of a trace it is on par with the strongest 7B PRM, and after it, InStep leads the PRMs and ReProbe. It comes close to that PRM on ProcessBench's human labels. At test time, it selects answers as well as that PRM in a fraction of the time and gives the lowest risk when unreliable traces are set aside.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "6e57b64129f821b266cf",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.47016",
-      "title": "Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution",
-      "summary": "arXiv:2612.47016v1 Announce Type: cross Abstract: Streaming vision-language models (VLMs) must retain visual evidence online before a query arrives under strict persistent-byte and active-token bounds. Prevailing caches adapt token eviction, cumulative attention, or prototype merging without isolating write rules from spatio-temporal granularity, readout formatting, and frozen decoder ceilings. We formulate post-projector visual-token memory under a hard dual-budget contract ( 280,000 evaluations on Qwen2.5-VL-3B-Instruct spanning four-regime stress panels, EgoSchema-500, and StreamingBench-1375, three empirical laws emerge. First, eliminating sequential index truncation and hidden tanh saturation (93.75% -> 0.00%) lifts zero-parameter SEU-Prior to 43.75% (Main-96), 33.72% (T1-952), and 47.20% (EgoSchema-500); 10-seed counterfactual learning raises internal recurrence exactness (44.17% -> 65.83%) yet shifts QA by 16 tokens/slot, 7 -> 25 timepoints at 3.09 ms/frame) lifts all six policy families on EgoSchema-500 (+1.40 to +3.60 pp; exact-448-token check +3.00 pp), while improving discrete-slot policies (+1.00 to +10.77 pp) and degrading prototype mergers (KeyRec -2.05 pp, SelectStream -4.41 pp) on T1-952. Third, doubling storage (S=512 -> 1,024) raises cue retention (30.94% -> 40.83%) but drops QA by -7.61 pp via softmax dilution, whereas pure-visual MMR readout (128 tokens) gains +3.12 to +7.81 pp and in-budget relational text causes visual displacement (-14.58 pp) and numeric interference (-62.50 pp).",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "8ea1f491b5e53b2dca06",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.47036",
-      "title": "On JEPA Isotropy",
-      "summary": "arXiv:2612.47036v1 Announce Type: cross Abstract: We study the empirical risk minimization (ERM) of linear Joint-Embedding Predictive Architecture (JEPA) and identify its key conditions for optimality. By casting the embedding bottleneck as a rank constraint, we formulate JEPA as a reduced-rank regression problem and study ERM via standard oracle inequality. We show that JEPA's oracle risk decreases as its encoder retains more features until it saturates at the bottleneck. Complementarily, JEPA's excess risk is governed by the spectrum of its predictions. JEPA thus reaches optimality at a flat prediction spectrum without requiring an isotropic embedding. We term these conditions predictive isotropy and encoder isotropy, respectively. We establish that the former, enforced by a regularizer, subsumes canonical JEPA designs based on the latter. Experiments corroborate our theory, and our regularizer lowers the test risk and generalization gap of the existing paradigm.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "0b7778d2b0f964b21841",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.47037",
-      "title": "When Is Branching Structure Learnable? Detection and Assignment Thresholds from Sparse Longitudinal Data",
-      "summary": "arXiv:2612.47037v1 Announce Type: cross Abstract: Many sequential processes share an early course and then split into distinct branches. Algorithms that learn such branching structure are widely used, but it is not known how much data they need, or when a learned split could have been told apart from a single unbranched course. We answer this in the setting where each observation's position along the progression (its progression time) is known. We show that a matched-filter summary loses no information, so that the timing of observations matters only through a single per-unit exposure $R$, and the problem is governed by the signal-to-noise ratio $\\beta^2=\\delta^2R/\\sigma^2$, where $\\delta$ is the branch separation and $\\sigma$ the noise level. Learning the structure then splits into three tasks with different thresholds: detecting a branch needs $\\beta^2=\\Theta(\\sqrt{p/n})$, assigning most units needs $\\beta=\\Theta(1)$, and assigning every unit needs $\\beta^2\\approx2\\log n$. As the number of units $n$ grows, the first falls, the second is unchanged, and the third rises. We prove matching bounds for detection, an impossibility result and a spectral algorithm for assignment, and show that the impossibility results hold when progression time must be learned. Without a noise model, detection depends on how units deviate from the trunk, and when the deviations are only known to be unimodal it is no easier than assigning most units.With four observations per unit, archetypal analysis, Slingshot, and a deep clustering model report a branch in 45--100\\% of draws on no-branch controls from a turbofan simulator and lineage-traced cells, whereas our test reports none and detects the true branch with sufficiently many observations.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "b23100241cac9b331e43",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.47039",
-      "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
-      "summary": "arXiv:2612.47039v1 Announce Type: cross Abstract: Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamics, bounded unseen-asset stability, and spread-crossing execution realism. We introduce TickSSM 4, a compact L2+trade model family (Nano 178.6K, Micro 389.0K, and Base 1.43M requiring 11.4 to 72.0 KB of O(1) FP32 state), built around four components: a scale-invariant 10-level L2 + book-delta (\\Delta B_t) spatial encoder; a Bounded-Drive Oscillatory ZOH block pairing real exponential and 2x2 damped rotary complex modes under a convex tanh drive that provably guarantees |s_t^{(r)}| <= 1 and ||z_t^{(c)}||_2 <= \\sqrt{2} (cutting unseen-asset peak state norm 10.1x from 9.63 to 0.96); a residual hybrid GRU with exact Log-HAR anchoring; and an execution-aware multi-horizon head accelerated by fused FP32 Triton kernels (21x to 52x faster than PyTorch loops, 0.00 carry error). On 3.53M Near-OOT events (Jun 2025, unseen DOGE/XRP), all three tiers beat HAR-L2, 74-feature LightGBM-L2 (+670.8 bps), Ridge-L2, frozen 3.54M TickSSM 3 (-554.7 bps), and matched DeepLOB-GRU (+782.0 bps) on 60s net-of-spread PnL, reaching +1,015.0 bps (Base) and +992.1 bps (Nano INT8). Under 4 to 6 month Far-OOT stress (8.37M events, unseen SUI/AVAX), every baseline turns negative (-398 to -813 bps) while TickSSM 4 Base INT8 stays profitable (+344.4 bps, QLIKE 0.210). On 21-month OOT 60-day SUIUSDT, Base achieves +0.816 pooled VolIC and 0.346 QLIKE (3.42x lower than TickSSM 3).",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "040abcc27354f17b5969",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.47046",
-      "title": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
-      "summary": "arXiv:2612.47046v1 Announce Type: cross Abstract: Dynamic benchmarking is an essential research direction in the evaluation of large language models (LLMs) to avoid data contamination. Although existing works have proposed LLM-based methods for dynamic benchmarking, a unified paradigm for performance comparison among different LLMs remains lacking, which hinders researchers from model selection for specific domains and tasks. To address this challenge, we propose a comprehensive evaluation suite called DyBenchEval, including a novel seed dataset across 4 domains and 7 tasks as well as multi-aspect evaluation metrics. A cross data filling method is utilized for high-quality data augmentation with domain/task-level similarity, aiming to overcome the data scarcity problem. For automatic metrics, we consider coherence, correctness, and diversity of LLM-generated evaluation samples, simultaneously measuring the respective quality of generated questions / answers and the relationship between them. Extensive experimental results on DyBenchEval reveal deficiencies in 11 mainstream closed-source and open-source LLMs when dealing with dynamic benchmarking across different domains and tasks.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "82e7c37046c386ee9e43",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.47064",
-      "title": "Discovering Efficient Formulas from Code World Models",
-      "summary": "arXiv:2612.47064v1 Announce Type: cross Abstract: Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantum, and relativistic physical laws directly at runtime. Yet when closed-form expressions are unknown or unstable in single-precision shaders, coding models fall back to coarse numerical loops such as Newton iteration, Riemann quadrature, and fixed-step trajectory integration. These runtime loops inflate arithmetic cost. They also introduce discretization banding, horizon staircases, and secular trajectory drift. We study automatic discovery of closed-form analytical laws from executable world modeling codes. Our autonomous neuro-symbolic agent mines physical simulation loops from open-source worlds and synthesizes converged continuum reference solvers. It verifies dimensionless coordinate reductions via a nearest-neighbor sufficiency test, actively samples curved singular boundaries, and pairs symbolic regression with interval-arithmetic pole certification. Evaluated across 3,183 standalone single-HTML repositories and 32 physical kernels in eight domains, our discovered formulas cut arithmetic cost by over an order of magnitude while surpassing the continuum accuracy of the original finite-step loops on over half of all tasks. Dropping certified formulas back into complete standalone worlds delivers large runtime speedups and removes visual discretization defects.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "174accadd0086fab7fae",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.47083",
-      "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
-      "summary": "arXiv:2612.47083v1 Announce Type: cross Abstract: Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation awareness (EA) with standard interpretability tools. However, such tools are only useful if EA benchmarks capture a representation that is disentangled from input confounds such as prompt register, concentrated for easy control, shared across benchmarks to generalise to unfamiliar environments, and causally used by the model. We test this against register controls, which mimic the benchmarks' surface contrasts without evaluation vocabulary. Across two reasoning-model families, the controls rival the benchmarks in monitoring, geometry and, partly, steering, and benchmarks align more with them than with each other. Current EA benchmarks might thus measure their own contrasts rather than a shared phenomenon.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "ffb3ca752217b9a3d480",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.47086",
-      "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
-      "summary": "arXiv:2612.47086v1 Announce Type: cross Abstract: Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the early layers of one frozen language model to the upper layers of another through a single static affine map $z_t = Wx_t + b$. Using strictly causal cross-tokenizer alignment and full-vocabulary output KL distillation through the frozen reader, we bridge frozen models across distinct families, tokenizers, attention architectures, and scales up to 31B parameters without updating either backbone. Unlike prior stitches limited to perplexity or multiple-choice scoring, our relays generate autonomously at near-native quality on demanding reasoning benchmarks -- reaching 82.2% on GSM8K at 30B scale and 75.8% on MATH-500 across scales via pure distillation, while matching the 31B donor's single-order likelihood accuracy on GPQA Diamond (42.9%) -- and generalize zero-shot across languages and visual inputs. This framework contains Plato's Key as a single-position special case, redirecting factual recall zero-shot without swap supervision. Treating $W$ as a direct causal instrument reveals that end-to-end re-embedding through a rank-64 bottleneck (2.5% of 2,560 hidden width) already reaches 66.4% SQuAD and 58.6% GSM8K on matched within-family splits. Together with directional and task-stratified rank analyses, this motivates the Rank of the World conjecture: even if the shared Platonic representation of world structure is intrinsically nonlinear, it can be linearly embedded into a compact, task-stratified linear ambient subspace transf",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "49ef2112e0a7527323df",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.47105",
-      "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
-      "summary": "arXiv:2612.47105v1 Announce Type: cross Abstract: Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fixed post-action delays, making them inefficient and leaving the GPU underutilized. To address these bottlenecks, we introduce EchoCUA, a lossless acceleration system that reuses earlier responses to accelerate decoding and repurposes post-action waits for speculative early inference. During decoding, EchoCUA merges candidate continuations retrieved from earlier responses with those from a lightweight draft model into a speculation tree verified in a single forward pass. After each action, EchoCUA uses adaptive visual stabilization to release screenshots promptly while concurrently prefilling shared context and launching speculative inference on candidate screenshots. Experiments on OSWorld and MobileWorld show that EchoCUA achieves a 1.55x-3.09x decoding speedup and reduces end-to-end task time by 39.7-53.8% over the autoregressive baseline while preserving task success rate.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "09b7e98e82de80bebf1a",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.47111",
-      "title": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
-      "summary": "arXiv:2612.47111v1 Announce Type: cross Abstract: It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and understanding them. Terence Tao describes this as a transition from scarcity to abundance of proofs. The ensuing debates - whether technical, institutional or epistemological - mostly seek new shared values and practices, while barely touching a prior unexpressed question: what mathematics is. We suggest thinking of mathematics as an ellipse with two foci. One focus, production, cares about expanding the corpus of formalized knowledge. Another focus, understanding, cares about appropriating and reinterpreting it for peers in mathematics or in other disciplines, for society and for the generations to come. We propose a brief historical summary to argue that, for centuries, the two foci coincided in practice: mathematics looked like a circle with the humans at its center. Mathematical formalism, developed at the beginning of the modern era to free the human mind from calculation, opened the way to separating the two foci, which nonetheless remained almost overlapped. AI pulls the foci clearly apart. Mathematics does not split into two disciplines: it can be described as one curve, with two visibly distinguished foci. More precisely, we argue that mathematical objects exist on the trajectory drawn by the two foci: their mode of being requires two distinct and equally legitimate kinds of work, each with its own felicity conditions.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "a8cfa7bf41981addb72d",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.47113",
-      "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
-      "summary": "arXiv:2612.47113v1 Announce Type: cross Abstract: This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments. In the proposed architecture, selected users act as edge servers (SEs) that collaboratively assist others alongside a central server (CS). A joint optimization problem is formulated to integrate model training with resource allocation while accounting for data freshness and spatial correlation among user tasks. The correlation-aware formulation penalizes outdated and redundant data, leading to improved robustness against non-i.i.d. distributions. To solve the NP-hard problem efficiently, a projected gradient descent (PGD) method is developed. The simulation results demonstrate that the proposed cooperative approach achieves a balanced delay of 0.042 s, close to edge-only computing (0.033 s) and 30% lower than the CS-only mode, while improving clustering accuracy to 99.2% (up to 15% higher than the baseline). Moreover, it reduces the central server load by nearly half, ensuring scalability and latency compliance within 3GPP limits. These findings confirm that cooperation between SEs and the CS substantially enhances reliability and performance in distributed Edge-AI systems.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "6f5aaacabfd39e3fe50b",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.47136",
-      "title": "Grounding Video Understanding in 4D Motion Evidence",
-      "summary": "arXiv:2612.47136v1 Announce Type: cross Abstract: Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this challenge, we propose a training-free framework that grounds video understanding in motion evidence from a frozen 4D perception model. Our query grounding localizes the relevant objects over time, while object-initialized point tracking establishes correspondences across frames. These correspondences support measuring the motion of these objects and how it changes over the video. We further incorporate camera motion and organize these complementary observations into query-grounded motion evidence. By connecting geometric measurements to the objects and events in the question, this evidence provides VLMs with an explicit basis for motion reasoning alongside the video's visual context. Experiments across five video benchmarks and five VLMs demonstrate substantial gains in motion understanding and reasoning, outperforming visual prompting and supervised fine-tuning on average. Averaged over these models, accuracy increases from 31.27% to 40.15% on TOMATO, and macro AP on CameraBench increases from 33.70% to 60.21%. Further analyses show that explicit directional meaning and quantitative magnitude are complementary, highlighting the importance of how geometric information is organized for language-based reasoning. The project page is available at https://xuejunzhang2002.github.io/4d-motion-evidence/",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "aef4a9ab4767d2eb6333",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.47153",
-      "title": "Trojan Workers in Decentralized LLM Inference",
-      "summary": "arXiv:2612.47153v1 Announce Type: cross Abstract: Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easily catch fake workers. We test whether a Trojan worker can evade those monitors and still achieve defensive disruption. We run an exact local simulation of layer-sharded inference on two open-weight models (Ministral-3-8B and Qwen3-4B) and evaluate generated Python programs in an isolated unit-test sandbox. Our stealthy Trojan worker estimates the next token from its single layer's hidden state alone, then nudges activations strictly along directions typical of normal runs and within normal magnitude bounds. Our single-layer Trojan strategy succeeds at both evading statistical anomaly monitors and altering generated code. Aligning edits with normal activation directions drops per-token detection AUROC from near-perfect on random or norm-matched noise down to near-chance, avoiding rollback alarms so most tokens still flow through the Trojan worker. These stealthy edits alter generated Python programs on roughly half to over two-thirds of affected tasks and break working solutions, though aggregate pass@1 stays flat on compact 4B-8B models because breaking working programs is offset by flipping failing outputs into passing. Overall, single-layer monitor evasion with active output perturbation is achievable in layer-sharded swarms, leaving net functional sabotage to be tested on larger models or with coordinated multi-layer workers",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "40ebb464052543ec7d28",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.47157",
-      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
-      "summary": "arXiv:2612.47157v1 Announce Type: cross Abstract: Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically benchmark two embedding pipelines across seven federated aggregation strategies (FedAvg, SCAFFOLD, FedProx, FedNova, FedAdam, FedYogi, and FedAdagrad): a baseline combining independent unimodal encoders (DenseNet-121 and BioBERT) and a medical vision-language model (LLaVA-Med) for joint image-text encoding. Both pipelines use frozen encoders and federated training of lightweight classification heads, keeping patient data local. Experiments under subject-wise client partitions demonstrate that joint vision-language representations consistently outperform independent unimodal features across federated settings. FedAvg achieves the best performance with LLaVA-Med (98.53% micro F1, 97.63% macro F1, and 98.68% AUROC), while SCAFFOLD achieves the best baseline performance (94.15% micro F1, 90.20% macro F1, and 89.26% AUROC). These findings demonstrate the effectiveness of domain-specific joint vision-language representations for privacy-conscious, report-informed federated multilabel thoracic disease classification.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "84e00e60cf08082fabcf",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.47164",
-      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-      "summary": "arXiv:2612.47164v1 Announce Type: cross Abstract: Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO. WoRV-0 uses about 1/82 of the robot training GPU-hours and 1/84 of the model time per LIBERO-PRO episode reported for PEAR. Our model weights, code, and data are available at https://worv-ai.github.io/worv-0",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "43133705416cc4813ae3",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.47170",
-      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-      "summary": "arXiv:2612.47170v1 Announce Type: cross Abstract: Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection regret (how much worse the pick is than the best policy under a human reference), and the uncertainty of both the regret and the reference. We apply it to eight open-weight evaluator configurations on two real-robot benchmarks. On ArmnetBench, two evaluators whose rank-correlation intervals overlap (+0.52 and +0.43) pick the winner and a policy 12.5 success points worse. Neither correlation is significant under an exact permutation test, and counting suboptimal rollouts as successes swaps them and keeps both picks. A scorer that prefers shorter clips detects success better than every evaluator, yet its pick costs 18.2 points. On RoboArena, we use double-blind human comparisons over 5,106 episodes of seven policies. Every evaluator with a positive rank correlation picks the reference winner or a near-tied runner-up when it sees the exterior camera, so these picks cost little. Of 36 published evaluator-reality correlations over four or more policies, 25 cannot rule out zero. Each finding rests on one benchmark, and the RoboArena cost analyses are exploratory. We release the code, the human reference, and a report-card script at https://github.com/dongdongbh/selection-regret.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "cdb15452d7cc4fdf501b",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2612.47187",
-      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
-      "summary": "arXiv:2612.47187v1 Announce Type: cross Abstract: Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive biases. We study how to preserve these functions while sharing information across representations. We consider two temporally paired representations of a physical process: high-dimensional perceptual observations and analytic states that capture physical regularities. We learn the perceptual dynamics from data and specify the analytic dynamics through explicit rules. We propose bidirectional function alignment, coupling the two predictors through independently trained adapters. Each adapter allows one predictor to use the other's history to correct errors it would otherwise make in isolation. Given an initial sequence of paired observations and states, the two predictors generate their respective trajectories without further observations. Each prediction then becomes part of the history on which both predictors rely. We analyze when a shared feature space constrains joint prediction and how errors propagate through this feedback loop. Across four settings ranging from controlled simulations to real-world storm nowcasting, the aligned predictors achieve lower mean and final-step errors in both domains than two unified baselines. By disabling each direction in turn, we show that a predictor can benefit from the corrections it supplies. ",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "4151d7c0e7d768ce5877",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2106.01686",
-      "title": "AliCG: Fine-grained and Evolvable Conceptual Graph Construction for Semantic Search at Alibaba",
-      "summary": "arXiv:2106.01686v4 Announce Type: replace Abstract: Conceptual graphs, which is a particular type of Knowledge Graphs, play an essential role in semantic search. Prior conceptual graph construction approaches typically extract high-frequent, coarse-grained, and time-invariant concepts from formal texts. In real applications, however, it is necessary to extract less-frequent, fine-grained, and time-varying conceptual knowledge and build taxonomy in an evolving manner. In this paper, we introduce an approach to implementing and deploying the conceptual graph at Alibaba. Specifically, We propose a framework called AliCG which is capable of a) extracting fine-grained concepts by a novel bootstrapping with alignment consensus approach, b) mining long-tail concepts with a novel low-resource phrase mining approach, c) updating the graph dynamically via a concept distribution estimation method based on implicit and explicit user behaviors. We have deployed the framework at Alibaba UC Browser. Extensive offline evaluation as well as online A/B testing demonstrate the efficacy of our approach.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "e3c7563ac70cd3c6c51c",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2403.04311",
-      "title": "Alto: Orchestrating Distributed Compound AI Systems with Nested Ancestry",
-      "summary": "arXiv:2403.04311v4 Announce Type: replace Abstract: Compound AI applications chain together subcomponents such as generative language models, document retrievers, and embedding models. Applying traditional systems optimizations such as parallelism and pipelining is challenging because compound AI components require complex aggregation. We present Alto, a framework that automatically optimizes execution of compound AI queries through pipelining and parallelism. Alto introduces a new abstraction called nested ancestry, a metadata hierarchy that allows the system to correctly track and aggregate partial outputs produced by pipelined or parallel execution. Alto automatically computes this metadata from program structure: developers express complex dataflow patterns without manually working out the details of routing and aggregation. Implementations of six applications in Alto closely match or outperform manually parallelized baselines, reducing latency in five cases by 5% to 25%.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "b600c3a2a3deb1e6838d",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2412.12063",
-      "title": "Revelations: A Decidable Class of POMDPs with Omega-Regular Objectives",
-      "summary": "arXiv:2412.12063v2 Announce Type: replace Abstract: Partially observable Markov decision processes (POMDPs) form a prominent model for uncertainty in sequential decision making. We are interested in constructing algorithms with theoretical guarantees to determine whether the agent has a strategy ensuring a given specification with probability 1. This well-studied problem is known to be undecidable already for very simple omega-regular objectives, because of the difficulty of reasoning about uncertain events. We introduce a revelation mechanism which restricts information loss by requiring that, infinitely often and almost surely, the agent has full information about the current state. Our main technical results are to construct exact algorithms for two classes of POMDPs called weakly and strongly revealing. Importantly, the decidable cases reduce to the analysis of a finite belief-support Markov decision process. This yields a conceptually simple and exact algorithm for a large class of POMDPs. We implement the approach and evaluate it on benchmark POMDPs.",
-      "published_at": "2026-12-30T05:00:00+00:00",
-      "collected_at": "2026-12-30T09:16:07+00:00",
-      "region": "global",
-      "topic_tags": [
-        "ai",
-        "agents",
-        "research"
-      ],
-      "reliability_tier": "primary_research",
-      "evidence_class": "lead_unverified",
-      "verification_status": "not_reviewed"
-    },
-    {
-      "id": "3f66ddc18a286099b4c9",
-      "source_id": "arxiv-cs-ai-rss",
-      "source_name": "arXiv RSS — Artificial Intelligence research",
-      "source_type": "rss",
-      "source_url": "https://rss.arxiv.org/rss/cs.AI",
-      "url": "https://arxiv.org/abs/2507.04513",
-      "title": "Churn-Aware Recommendation Planning under Aggregated Preferences",
-      "summary": "arXiv:2507.04513v2 Announce Type: replace Abstract: We study a sequential decision-making problem motivated by recent regulatory and technological shifts that limit access to individual user data in recommender systems (RSs), leaving only population-level preference information. This privacy-aware setting poses fundamental challenges in planning under uncertainty: Effective personalization requires exploration to infer user preferences, yet unsatisfactory recommendations risk immediate user churn. To address this, we introduce the Rec-APC model, in which an anonymous user is drawn from a known prior over latent user types (e.g., personas or clusters), and the decision-maker sequentially selects items to recommend. Feedback is binary -- positive responses refine the posterior via Bayesian updates, while negative responses result in the termination of the session. We prove that optimal policies converge to pure exploitation in finite time and propose a branch-and-bound algorithm to efficiently compute them. Experiments on synthetic and MovieLens data confirm rapid convergence and demonstrate that our method outperforms the POMDP solver SARSOP, particularly when the number of user types is large or comparable to the number of content categories. Our results highlight the applicability of this approach and inspire new ways to improve decision-making under the constraints imposed by aggregated preference data.",
       "published_at": "2026-12-30T05:00:00+00:00",
       "collected_at": "2026-12-30T09:16:07+00:00",
       "region": "global",
